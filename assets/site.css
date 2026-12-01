@@ -326,3 +326,102 @@ table.status th { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0
 .harness-fig .landscape { display: block; }
 .harness-fig .portrait { display: none; max-width: 26rem; }
 @media (max-width: 40rem) { .harness-fig .landscape { display: none; } .harness-fig .portrait { display: block; } }
+
+/* ---------- V3 (November 2026): Overview, Reading Desk and Research, primarily typographic ----------
+   Scoped to main.v3 so that the other pages are unchanged. Rules, not boxes; whitespace, not cards. */
+main.v3 { padding-top: 3.4rem; }
+main.v3 section { margin-top: 4.6rem; padding-top: 2.2rem; }
+main.v3 h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
+
+.hero { margin: 0 0 0.5rem; }
+.hero h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.5rem); margin: 0 0 0.4rem; }
+.hero .subtitle { font-size: clamp(1.15rem, 1.02rem + 0.6vw, 1.42rem); font-style: italic; color: var(--muted); margin: 0 0 2.4rem; max-width: 44rem; }
+.hero .question { font-size: clamp(1.22rem, 1.06rem + 0.85vw, 1.62rem); line-height: 1.42; font-weight: 600; max-width: 42rem;
+  margin: 0 0 1.6rem; padding: 0.2rem 0 0.2rem 1.25rem; border-left: 4px solid var(--gold); }
+.hero .affiliation { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); margin: 0; }
+.hero .intro { font-size: 1.12rem; line-height: 1.6; max-width: 42rem; }
+
+/* Two columns of short statements, each under a thin gold rule; one column on small screens. */
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 3.4rem; margin: 1.8rem 0 0; max-width: 56rem; }
+.principles > div { border-top: 2px solid var(--gold); padding-top: 0.85rem; }
+.principles h3 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+.principles p { margin: 0; }
+.principles p + p { margin-top: 0.7rem; }
+
+/* The two research programmes: complementary, distinguished by their rule colour. */
+.programmes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 3.4rem; margin: 1.6rem 0 0; max-width: 60rem; }
+.programmes > div { border-left: 3px solid var(--accent); padding: 0.1rem 0 0.2rem 1.25rem; }
+.programmes > div.humebot { border-left-color: var(--gold); }
+.programmes h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.programmes p { margin: 0 0 0.7rem; }
+
+/* A link that invites the next step: an arrow and a weight, not a button. */
+.more { font-family: var(--sans); font-weight: 600; font-size: 0.97rem; }
+.more::after { content: " \2192"; }
+
+/* The governing principle as the page's central statement. */
+.statement { margin: 0.4rem 0 0; padding: 0; max-width: 46rem; font-size: clamp(1.32rem, 1.1rem + 1.05vw, 1.86rem); line-height: 1.42; font-style: italic; }
+.statement p { margin: 0; max-width: none; }
+/* the paragraph that explains the governing principle */
+.statement + p { margin-top: 1.3rem; }
+
+
+/* The invitation to the demonstration: the one tinted panel on the page. */
+.invite { background: var(--panel); border-top: 3px solid var(--gold); padding: 1.6rem 1.6rem 1.7rem; max-width: 52rem; }
+main.v3 section.invite { border-top: 3px solid var(--gold); padding-top: 1.6rem; }
+.invite h2 { margin-top: 0; }
+.invite p { margin: 0 0 1.1rem; }
+a.cta { display: inline-block; font-family: var(--sans); font-weight: 600; font-size: 1rem; text-decoration: none; color: var(--paper);
+  background: var(--accent); padding: 0.62rem 1.15rem; border-radius: 3px; }
+a.cta:hover { text-decoration: underline; text-decoration-color: var(--paper); }
+a.cta::after { content: " \2192"; }
+
+/* Development status and contact: compact, side by side at the foot of the page. */
+.closing { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.4rem 3.4rem; max-width: 60rem; }
+.closing h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+.closing p, .closing address { font-family: var(--sans); font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.6rem; }
+.closing .links { font-size: 0.92rem; }
+
+/* The three activities of the Reading Desk: the heading and the principle it serves on the left, the text on the right. */
+.activity { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: 0.4rem 3rem; align-items: start; }
+.activity header h2 { margin: 0 0 0.4rem; }
+.activity .serves { font-family: var(--sans); font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 0;
+  padding-top: 0.5rem; border-top: 2px solid var(--gold); max-width: 14rem; }
+.activity .body > p:first-child { margin-top: 0.2rem; }
+.activity .caution { font-style: italic; }
+
+/* The four research areas: each opens with its question. */
+.areas { margin: 1.4rem 0 0; }
+.area { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: 0.4rem 3rem; padding: 1.9rem 0; border-top: 1px solid var(--rule); }
+.area:first-child { border-top: none; padding-top: 0.6rem; }
+.area h3 { margin: 0; font-size: 1.15rem; }
+.area .ask { font-size: 1.14rem; font-style: italic; margin: 0 0 0.7rem; }
+.area p { margin: 0 0 0.7rem; }
+
+/* Findings: a tinted band with three statements. */
+.findings { background: var(--panel); padding: 1.6rem 1.6rem 1.4rem; max-width: 56rem; }
+main.v3 section.findings { border-top: 3px solid var(--accent); }
+.findings dl { margin: 1rem 0 0; }
+.findings h3 { margin: 1.4rem 0 0; }
+.findings h3 + dl { margin-top: 0.6rem; }
+.findings h3 + p { margin-top: 0.5rem; }
+.findings dt { font-weight: 700; font-size: 1.08rem; margin-top: 1.2rem; }
+.findings dt:first-child { margin-top: 0; }
+.findings dd { margin: 0.3rem 0 0; max-width: 44rem; }
+
+/* The publication list. */
+.publist { list-style: none; padding: 0; margin: 1.4rem 0 0; max-width: 48rem; }
+.publist > li { max-width: none; padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+.publist .num { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.publist h3 { margin: 0.15rem 0 0.4rem; font-size: 1.15rem; }
+.publist p { margin: 0.3rem 0 0; }
+.publist .meta { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); }
+.publist .meta a { font-weight: 600; }
+
+@media (max-width: 46rem) {
+  .principles, .programmes { grid-template-columns: 1fr; }
+  .activity, .area { grid-template-columns: 1fr; gap: 0.3rem 0; }
+  .activity .serves { margin-bottom: 0.6rem; }
+  .invite, .findings { padding-left: 1.1rem; padding-right: 1.1rem; }
+  main.v3 section { margin-top: 3.4rem; }
+}

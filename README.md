@@ -1,6 +1,7 @@
 # humebot-site
 
-This repository contains **only the public HumeBot project website**. It is a small static site:
+This repository contains **only the public website of the Modern Philosophy Reading Desk** (published as the HumeBot
+project website until November 2026; the repository keeps its original name and address). It is a small static site:
 - HTML and CSS only, with one inline SVG diagram in two layouts;
 - no build step, framework or scripts on the site; `tools/harness_diagram.py` (standard-library Python, run by hand) regenerates the diagram's SVG files in `assets/diagram/`; the six PDF reports in `reports/` are built by hand from their Markdown sources with `tools/reports/build_reports.py` (Python with `markdown`, `pypdf` and Playwright's Chrome);
 - no analytics, cookies or forms.
@@ -25,25 +26,24 @@ repository is copied here wholesale.
 - **HumeBot is an academic project.** The site must not imply University sponsorship, official status, endorsement,
   external funding or partnerships. It uses no University names, marks or logos beyond plain reference.
 
-## Structure (V2, November 2026)
+## Structure (Version 3)
 
 | file | purpose |
 |---|---|
-| `index.html` | Home: what HumeBot is, why it exists, the governing educational principle |
-| `how-it-works.html` | How It Works: the three stages, verification, typed responses, the instructor's view, the proposed hosting arrangement |
-| `demo.html` | Demo: the narrated development preview, Demo V1 (13 November 2026), with links to the MP4, the transcript and the background page, the educational vision and a development-status summary |
-| `demo-details.html` | About the Demo: what the film shows, recorded AI responses and synthetic participants, verification limits, provenance, feature status, and the earlier recording of the development build |
-| `demo-transcript.html` | The Demo's descriptive transcript |
-| `reports.html` | Reports: the index of the six-report collection |
-| `reports/` | The six project reports as tagged PDFs (Version 1.0), their Markdown sources (`reports/src/`) and figures |
-| `tools/reports/` | The report builder (`build_reports.py`: Markdown → HTML → tagged PDF with headless Chrome), the shared print stylesheet and the figure generators |
-| `open-weight-research.html` | Open-Weight Model Research, linked from Reports |
-| `about.html`, `evidence.html`, `status.html`, `university-it.html` | Superseded-page notices for pages retired in November 2026, each linking to the current page |
-| `assets/` | Stylesheet and favicon |
-| `assets/screenshots/` | Screenshots of the development build from V1, synthetic data only |
-| `assets/demo-v1/` | Demo V1 (MP4, 13 November 2026), its poster, captions (WebVTT and SRT) and descriptive transcript (Markdown) |
-| `assets/demo/` | The earlier recording of the development build (WebM, no sound), its poster, captions (WebVTT) and key-moment screenshots, synthetic data only; shown on `demo-details.html` |
-| `assets/diagram/`, `tools/harness_diagram.py` | The How It Works diagram (landscape and portrait SVG) and the script that generates it |
+| `index.html` | Overview: the research question, the governing principle, the two ideas that organize the research, the two research programmes, status |
+| `reading-desk.html` | Reading Desk: the educational conception of the environment, the six-philosopher collection, the instructor's role, status |
+| `how-it-works.html` | HumeBot: the continuing research programme, the normative harness (Enquiry I–IX) and its diagram, findings and research status |
+| `demo.html`, `demo-transcript.html` | Demonstration: the HumeBot Demonstration film of November 2026, its captions and descriptive transcript |
+| `demo-details.html` | About the HumeBot Demonstration film, with the 8 November recording of the development build |
+| `reports.html` | Research: the two programmes, findings, four areas of Reading Desk research, the six HumeBot Research Reports with dated notes |
+| `report-notes.html` | Editorial notes on the six HumeBot Research Reports |
+| `sources.html` | Scholarly texts and sources: editions, copies and page-image sources of the course's works |
+| `readiness.html` | Development and classroom readiness |
+| `reports/`, `tools/reports/` | The six HumeBot Research Reports (Version 1.0 PDFs, unchanged), their sources and the report builder |
+| `open-weight-research.html` | Open-Weight Model Research, a dated research record, linked from HumeBot and Research |
+| `about.html`, `evidence.html`, `status.html`, `university-it.html` | Superseded-page notices |
+| `assets/demo-v1/`, `assets/demo/` | The HumeBot Demonstration film and the 8 November recording |
+| `assets/diagram/`, `tools/harness_diagram.py` | The harness diagram and the script that regenerates it |
 
 ## History
 
@@ -57,5 +57,9 @@ repository is copied here wholesale.
   recording moved to a new background page; a descriptive transcript page added.
 - **2026-11-13 (V2.6).** The conceptual demonstration replaced by Demo V1, a narrated development preview of HumeBot's
   architecture and the Reading Desk; the Demo, transcript and background pages rewritten for it.
+
+- **2026-11-30 (V3).** The site becomes the website of the Modern Philosophy Reading Desk: Overview, Reading Desk,
+  HumeBot, Demonstration and Research, with supporting pages for sources, editorial notes and readiness. HumeBot is kept
+  as a continuing research programme, and the HumeBot Demonstration film is retained.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reports — HumeBot</title>
-  <meta name="description" content="Six reports on the HumeBot project: its technical architecture, educational design, verified Hume corpus, open-weight model research, experimental evaluation, and classroom readiness.">
+  <title>Research — Modern Philosophy Reading Desk</title>
+  <meta name="description" content="Two programmes of research into AI and philosophical inquiry: HumeBot, on what an AI interpretation owes to the text, and the Modern Philosophy Reading Desk, on how substantive assistance relates to students' own reading and development.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/reports.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -14,69 +14,174 @@
 
   <header class="site">
     <div class="bar">
-      <a class="brand" href="index.html">HumeBot<span>Evidence-accountable philosophical inquiry</span></a>
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
       <nav aria-label="Site">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="demo.html">Demo</a></li>
-          <li><a href="reports.html" aria-current="page">Reports</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="reading-desk.html">Reading Desk</a></li>
+          <li><a href="how-it-works.html">HumeBot</a></li>
+          <li><a href="demo.html">Demonstration</a></li>
+          <li><a href="reports.html" aria-current="page">Research</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" class="v3">
 
-    <p class="kicker">Reports</p>
-    <h1>The HumeBot reports</h1>
-    <p class="lede">HumeBot is a research project exploring how language models can support the study of philosophical texts while making their use of textual evidence transparent and verifiable. These six reports describe the application's design, its scholarly and educational foundations, the results of its experimental evaluations, and the requirements for responsible classroom use.</p>
-    <p>Each report is written for a particular readership and stands on its own, naming the others where they go further. Together they describe a working research application that has not been approved or deployed for student use. The reports are documents of a faculty-led project at the University of Minnesota Morris, not University publications.</p>
+    <div class="hero">
+      <h1>Research</h1>
+      <p class="subtitle">Two programmes of research into AI and philosophical inquiry</p>
+      <p class="intro">The project investigates what responsible AI-assisted philosophical inquiry requires. HumeBot examines the epistemic responsibilities of AI-generated philosophical interpretations. The Modern Philosophy Reading Desk investigates how substantive AI assistance might contribute to students' own philosophical inquiry, understanding and intellectual development.</p>
+    </div>
 
-    <ol class="reports" aria-label="The six reports">
-      <li id="deployment">
-        <h2>1. Technical Architecture and University Deployment</h2>
-        <p>What has been built, and how the University could operate it: the Reading Desk application, the software harness that constructs and verifies every quotation around the language model, how data and identity are handled, and what a deployment on University infrastructure would require. Written for IT and cloud-services colleagues.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_1_Technical_Architecture_and_University_Deployment_v1_0.pdf">Read Report 1 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-      <li id="design">
-        <h2>2. Educational Design and Philosophical Principles</h2>
-        <p>Why build HumeBot rather than simply call a capable language model with Hume's text? The governing educational principle, the eight commitments that follow from the practices of historical philosophy, the difference between an accurate citation and a correct interpretation, the instructor's authority, and a case study on Hume's problem of induction. Written for philosophers, faculty and educational researchers.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_2_Educational_Design_and_Philosophical_Principles_v1_0.pdf">Read Report 2 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-      <li id="corpus">
-        <h2>3. The Verified Hume Corpus and Scholarly Infrastructure</h2>
-        <p>How Hume's text is established, verified and cited: the choice of the 1777 edition, the transcription method and what it does and does not establish, the current corpus of Sections I–IX of the <cite>Enquiry</cite> and its status, the citation infrastructure that lets software check exactness and location but not interpretation, and the scholarly layers that are specified but not yet built. Written for textual scholars and digital-humanities researchers.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_3_Verified_Hume_Corpus_and_Scholarly_Infrastructure_v1_0.pdf">Read Report 3 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-      <li id="models">
-        <h2>4. Open-Weight Models and Post-Training</h2>
-        <p>Why the project studied open-weight language models on the University's research computing, what the development work found about where such a model succeeds and fails at reading Hume, why an investigation into post-training stopped before any training, and how comparisons with frontier models bear on the choice of model. Written for AI researchers and research-computing colleagues.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_4_Open_Weight_Models_and_Post_Training_v1_0.pdf">Read Report 4 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-      <li id="evaluation">
-        <h2>5. Experimental Evaluation, Frontier Models and Efficiency</h2>
-        <p>The principal quantitative report. It states what the experiments established about the reliability of the text students would see, what they investigated without demonstrating about the quality of the interpretations, and what the system costs. Sample sizes, the limits of AI-assisted review and the status of the formal qualification attempt are stated throughout. Written for researchers and evaluators.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_5_Experimental_Evaluation_Frontier_Models_and_Efficiency_v1_0.pdf">Read Report 5 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-      <li id="decisions">
-        <h2>6. Classroom Readiness and Institutional Decisions</h2>
-        <p>What has been accomplished toward a university instructional resource, what remains before students could use it, and which decisions belong to the faculty lead and which to the University. Written for faculty, administrators and educational technologists.</p>
-        <p class="pdf"><a href="reports/HumeBot_Report_6_Classroom_Readiness_and_Institutional_Decisions_v1_0.pdf">Read Report 6 (PDF)</a> · Version 1.0 · November 2026</p>
-      </li>
-    </ol>
-
-    <section id="about-the-reports" aria-labelledby="about-h">
-      <h2 id="about-h">About these reports</h2>
-      <p>The reports were written in November 2026 from the project's own records and reflect the project as it stood on 8 November 2026. The PDFs are tagged for accessibility and carry bookmarks for their sections. An earlier page on the project's <a href="open-weight-research.html">open-weight model research</a> remains available; Report 4 gives the fuller account.</p>
-      <p class="small"><em>HumeBot is a working development prototype, tested with fictional accounts and recorded answers. It has not been approved or deployed for student use, no language model has been qualified for teaching, and it is not an official University service.</em></p>
+    <section id="humebot" aria-labelledby="humebot-h">
+      <h2 id="humebot-h">HumeBot: the accountability of an AI interpretation</h2>
+      <p>HumeBot is a research system for one text, Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>. Its research covers how an AI system should analyse a philosophical question, select evidence and compose an explanation; how software can check quotations and citations against a controlled text; open-weight and frontier language models; and the reproducibility of experiments.</p>
+      <p><a class="more" href="how-it-works.html">Explore HumeBot research</a> · <a class="more" href="open-weight-research.html">Open-weight model research</a></p>
     </section>
+
+    <section id="findings" class="findings" aria-labelledby="findings-h">
+      <h2 id="findings-h">HumeBot: methodological insights and experimental findings</h2>
+      <h3>Methodological distinctions</h3>
+      <dl>
+        <dt>Checking a quotation is not validating an interpretation.</dt>
+        <dd>Software can establish that a quotation matches a controlled text at its cited location. That is evidence a reader needs. It does not, by itself, establish that the passage supports the interpretation for which it is cited.</dd>
+        <dt>Selecting evidence and explaining it are distinct problems.</dt>
+        <dd>Identifying relevant passages does not guarantee that a system will reconstruct an argument accurately or explain its significance adequately.</dd>
+        <dt>Textual accountability and interpretive reliability call for distinct forms of evaluation.</dt>
+        <dd>Whether quotations and citations are accurate can be checked against a text. Whether an explanation represents an author's arguments faithfully is a further question, requiring philosophical evaluation.</dd>
+      </dl>
+      <h3>Experimental findings</h3>
+      <p>In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. None of the investigated changes established a reliable improvement in the faithfulness of explanations to Hume's arguments, and the experiments did not establish that the harness produced more faithful interpretations than direct prompting with the same text.</p>
+      <p>These findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that grounding explanations in primary texts cannot improve interpretive reliability. They illustrate why textual accountability and interpretive reliability require distinct forms of evaluation.</p>
+    </section>
+
+    <section id="areas" aria-labelledby="areas-h">
+      <h2 id="areas-h">The Reading Desk: four areas of research</h2>
+      <div class="areas">
+        <div class="area" id="education">
+          <h3>Philosophical education</h3>
+          <div>
+            <p class="ask">How can substantive AI assistance contribute to independent philosophical understanding?</p>
+            <p>Philosophical understanding involves more than recognizing a clear explanation. It involves being able to reconstruct arguments, examine their reasons and evidence, and consider objections. AI assistance may support these activities or substitute for them, depending on the task and the student's engagement with the explanation. The research examines how learning from substantive explanations can be compatible with developing independent philosophical judgment.</p>
+          </div>
+        </div>
+        <div class="area" id="responsibility">
+          <h3>Epistemic responsibility</h3>
+          <div>
+            <p class="ask">What makes an AI-generated philosophical interpretation intellectually accountable?</p>
+            <p>An interpretation of a historical philosophical text should be supported by identifiable evidence, offer reasons that readers can examine, acknowledge interpretive uncertainty where appropriate and remain open to challenge. Responsibility for its quality stays with those who provide it. The research also considers how AI-generated interpretations can be made examinable without making students' private intellectual work routinely visible.</p>
+          </div>
+        </div>
+        <div class="area" id="texts">
+          <h3>Scholarly textual foundations</h3>
+          <div>
+            <p class="ask">How can interpretations be made answerable to identifiable historical texts?</p>
+            <p>Textual accountability presupposes knowing which text is being cited and how it has been represented. Historical printings, controlled transcriptions, edited reading texts and fixed research corpora serve different scholarly and educational purposes. The research examines how edition identity, provenance, editorial decisions and stable citations make textual evidence available for critical examination. <a href="sources.html">Scholarly texts and sources</a></p>
+          </div>
+        </div>
+        <div class="area" id="evaluation-research">
+          <h3>Educational evaluation</h3>
+          <div>
+            <p class="ask">How can we determine whether AI-assisted inquiry contributes to students' intellectual development?</p>
+            <p>The quality of students' intellectual outputs, their own philosophical activity and the development of lasting intellectual capacities are related but distinct educational achievements. Evidence concerning one does not necessarily establish the others. The research explores how these achievements might be investigated in philosophy courses, subject to appropriate authorization, and what evidence would support or challenge the educational design.</p>
+          </div>
+        </div>
+      </div>
+      <p class="small">Detailed research reports on these four areas are being prepared for publication.</p>
+    </section>
+
+    <section id="standing" aria-labelledby="standing-h">
+      <h2 id="standing-h">Research and development status</h2>
+      <ul>
+        <li><strong>Completed investigations.</strong> The HumeBot experiments on Hume's <cite>Enquiry</cite>, reported in the six HumeBot Research Reports below.</li>
+        <li><strong>Scholarly preparation.</strong> Reading texts of the course's works by six philosophers, based on transcriptions of historical printings with recorded sources. The transcriptions were checked by AI against the page images and have not been comprehensively verified by a person.</li>
+        <li><strong>Software development.</strong> A working reading and teaching environment, implemented and tested as software using a synthetic course.</li>
+        <li><strong>Prospective classroom use.</strong> Not yet authorized. Teaching with the Reading Desk would need the University's authorization.</li>
+        <li><strong>Prospective educational research.</strong> A methodological prospectus for studying students' learning has been drafted. No detailed study protocol has been established or authorized, and no study has begun.</li>
+        <li><strong>Outstanding.</strong> The qualification of any AI answering system for student use, expert assessment of interpretive quality, human verification of the course texts, and the study of educational effectiveness.</li>
+      </ul>
+    </section>
+
+        <section id="reports" aria-labelledby="reports-h">
+      <h2 id="reports-h">HumeBot Research Reports</h2>
+      <p>Six reports document the original HumeBot research programme and its methodological, computational and pedagogical foundations.</p>
+      <div class="notice" role="note" id="about-the-reports">
+        <p><strong>Reports of an earlier stage.</strong> Published in November 2026, these reports preserve the scope and findings of the project at that stage: they describe HumeBot as it stood on 8 November 2026. The subsequent development of the Modern Philosophy Reading Desk extends this research without treating the original Hume-specific experimental results as established findings about other philosophers. The original report editions are preserved unchanged; <a href="report-notes.html">dated editorial notes</a> record subsequent methodological and developmental changes.</p>
+      </div>
+
+      <ol class="publist" aria-label="The six HumeBot research reports">
+        <li id="deployment">
+          <p class="num">HumeBot Research Report 1</p>
+          <h3>Technical Architecture and University Deployment</h3>
+          <p>Examines the architecture of the original system, its textual verification infrastructure, data governance, and requirements for institutional deployment.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_1_Technical_Architecture_and_University_Deployment_v1_0.pdf">Read HumeBot Research Report 1 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-1">Editorial note</a></p>
+        </li>
+        <li id="design">
+          <p class="num">HumeBot Research Report 2</p>
+          <h3>Educational Design and Philosophical Principles</h3>
+          <p>Develops the project's governing educational principle, the epistemic norms of philosophical interpretation, the role of the instructor, and the distinction between accurate citation and defensible philosophical explanation. Includes a case study on Hume's problem of induction.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_2_Educational_Design_and_Philosophical_Principles_v1_0.pdf">Read HumeBot Research Report 2 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-2">Editorial note</a></p>
+        </li>
+        <li id="corpus">
+          <p class="num">HumeBot Research Report 3</p>
+          <h3>The Verified Hume Corpus and Scholarly Infrastructure</h3>
+          <p>Examines the preparation of Hume's texts, historical editions, transcription methods, scholarly provenance, citation infrastructure, and the scope and limitations of automated textual verification.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_3_Verified_Hume_Corpus_and_Scholarly_Infrastructure_v1_0.pdf">Read HumeBot Research Report 3 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-3-5">Editorial note</a></p>
+        </li>
+        <li id="models">
+          <p class="num">HumeBot Research Report 4</p>
+          <h3>Open-Weight Models and Post-Training</h3>
+          <p>Investigates the use of open-weight language models for philosophical interpretation, the relationship between evidence selection and explanation, and the methodological questions surrounding philosopher-specific adaptation and post-training.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_4_Open_Weight_Models_and_Post_Training_v1_0.pdf">Read HumeBot Research Report 4 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-3-5">Editorial note</a></p>
+        </li>
+        <li id="evaluation">
+          <p class="num">HumeBot Research Report 5</p>
+          <h3>Experimental Evaluation, Frontier Models and Efficiency</h3>
+          <p>Presents the project's quantitative investigations into textual accountability, interpretive reliability, frontier-model comparisons, computational costs, and the limitations of experimental evaluation.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_5_Experimental_Evaluation_Frontier_Models_and_Efficiency_v1_0.pdf">Read HumeBot Research Report 5 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-3-5">Editorial note</a></p>
+        </li>
+        <li id="decisions">
+          <p class="num">HumeBot Research Report 6</p>
+          <h3>Classroom Readiness and Institutional Decisions</h3>
+          <p>Examines the relationship between research development and classroom implementation, including faculty responsibilities, institutional requirements, and the conditions that must be satisfied before educational deployment.</p>
+          <p class="meta"><a href="reports/HumeBot_Report_6_Classroom_Readiness_and_Institutional_Decisions_v1_0.pdf">Read HumeBot Research Report 6 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-6">Editorial note</a></p>
+        </li>
+      </ol>
+      <p class="small">This research benefited from computational resources provided by the Minnesota Supercomputing Institute (MSI) at the University of Minnesota. Access to the ALCF Inference Endpoints Service was made possible through MSI's partnership with Argonne under the Lighthouse Initiative. This research used resources of the Argonne Leadership Computing Facility, which is a U.S. Department of Energy Office of Science User Facility operated under contract DE-AC02-06CH11357.</p>
+      <p class="small">The PDFs are tagged for accessibility and carry bookmarks for their sections. <a href="report-notes.html">Editorial notes and subsequent developments</a></p>
+    </section>
+
+    <section id="continuing" aria-labelledby="continuing-h">
+      <h2 id="continuing-h">Continuing research</h2>
+      <ul>
+        <li>research on the engineering of philosophical answering, in collaboration with an engineering colleague;</li>
+        <li>the assessment of interpretive quality by scholars of the philosophers concerned;</li>
+        <li>human verification of the course texts;</li>
+        <li>methods for studying philosophical reading and intellectual development where AI assistance is available.</li>
+      </ul>
+    </section>
+
+    <div class="closing">
+      <section id="development" aria-labelledby="development-h">
+        <h2 id="development-h">Development status</h2>
+        <p>No students have yet used the Reading Desk, no AI answering system is qualified for student use, and classroom use has not been authorized. Educational effectiveness has not yet been studied.</p>
+        <p>The Modern Philosophy Reading Desk is a faculty-led research project, not an official University service.</p>
+      </section>
+      <section id="supporting" aria-labelledby="supporting-h">
+        <h2 id="supporting-h">Supporting information</h2>
+        <p class="links"><a href="sources.html">Scholarly texts and sources</a></p>
+        <p class="links"><a href="readiness.html">Development and classroom readiness</a></p>
+        <p class="links"><a href="report-notes.html">Editorial notes on the reports</a></p>
+      </section>
+    </div>
 
   </main>
 
   <footer class="site">
     <div class="bar">
-      <p><strong>HumeBot</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
       <p>Reviewed November 2026. This site sets no cookies and uses no analytics.</p>
     </div>
   </footer>

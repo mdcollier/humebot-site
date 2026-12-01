@@ -109,3 +109,14 @@ When a source document changes, update the affected sections by hand and record 
 - 2026-11-13: V2.6 published on the faculty lead's authorization: Demo V1, the narrated development preview, replaces the
   conceptual demonstration on the Demo page; the transcript and background pages rewritten for it; the earlier recording
   of the development build kept on the background page. Other pages and the six PDFs unchanged.
+- 2026-11-30: Version 3 published on the faculty lead's authorization. The site becomes the website of the
+  Modern Philosophy Reading Desk: five pages (Overview, Reading Desk, HumeBot, Demonstration, Research) and three
+  supporting pages (Scholarly Texts and Sources, Editorial Notes on the Reports, Development and Classroom Readiness).
+  The page text was written from the project's research and governing records as they stood on 29 November 2026 and
+  checked against them. Sources for Version 3: the project's governing document and decision records; the
+  text-preparation records for the course's works (editions, copies and page-image sources); the six HumeBot Research
+  Reports; and the project's research on the Reading Desk, whose detailed reports are being prepared for publication
+  and are not reproduced here. The HumeBot Demonstration film of 13 November 2026 is kept, with its transcript, on the
+  Demonstration and HumeBot pages; a Reading Desk demonstration is in preparation and is not published. The six
+  Version 1.0 report PDFs and the film are unchanged. Not published, by design: research reports in preparation,
+  demonstration material in preparation, and the project's internal decision and review records.

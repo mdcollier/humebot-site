@@ -23,8 +23,10 @@ repository is copied here wholesale.
   decoding keys.
 - **Screenshots and recordings** only if they show synthetic data and have been reviewed for release.
 - No credentials, tokens or configuration secrets belong here.
-- **HumeBot is an academic project.** The site must not imply University sponsorship, official status, endorsement,
-  external funding or partnerships. It uses no University names, marks or logos beyond plain reference.
+- **HumeBot is an academic project.** The website must not imply external research funding, project sponsorship,
+  institutional endorsement, official University status or formal research partnerships beyond those established by
+  the project record. Accurate acknowledgments of computational resources and institutional access arrangements are
+  appropriate. It uses no University names, marks or logos beyond plain reference.
 
 ## Structure (Version 3)
 

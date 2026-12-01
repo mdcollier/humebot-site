@@ -360,10 +360,10 @@ main.v3 h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
 .more::after { content: " \2192"; }
 
 /* The governing principle as the page's central statement. */
-.statement { margin: 0.4rem 0 0; padding: 0; max-width: 46rem; font-size: clamp(1.32rem, 1.1rem + 1.05vw, 1.86rem); line-height: 1.42; font-style: italic; }
+.statement { margin: 0.7rem 0 0; padding: 0.2rem 0 0.2rem 1.25rem; border-left: 4px solid var(--gold); max-width: 44rem; font-size: clamp(1.12rem, 1.05rem + 0.4vw, 1.3rem); line-height: 1.5; font-style: normal; }
 .statement p { margin: 0; max-width: none; }
 /* the paragraph that explains the governing principle */
-.statement + p { margin-top: 1.3rem; }
+section > .statement + p:first-of-type { margin-top: 24px; }
 
 
 /* The invitation to the demonstration: the one tinted panel on the page. */

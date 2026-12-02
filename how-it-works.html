@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HumeBot — Modern Philosophy Reading Desk</title>
-  <meta name="description" content="HumeBot is the project's original research programme on AI-generated interpretations of a historical philosophical text: answering architecture, textual accountability and interpretive evaluation, language models and adaptation, reproducibility and efficiency, and its principal findings.">
+  <meta name="description" content="HumeBot is the project's original research program on AI-generated interpretations of a historical philosophical text: answering architecture, textual accountability and interpretive evaluation, language models and adaptation, reproducibility and efficiency, and its principal findings.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/how-it-works.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -13,28 +13,45 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="bar">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
-      <nav aria-label="Site">
+    <div class="bar identity">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk <span>Responsible AI for philosophical reading and inquiry</span></a>
+      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
+    </div>
+    <nav aria-label="Site">
+      <div class="bar">
         <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="reading-desk.html">Reading Desk</a></li>
-          <li><a href="how-it-works.html" aria-current="page">HumeBot</a></li>
-          <li><a href="demo.html">Demonstrations</a></li>
-          <li><a href="reports.html">Research</a></li>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="reading-desk.html">Reading Desk</a></li>
+            <li><a href="how-it-works.html" aria-current="page">HumeBot</a></li>
+            <li><a href="demo.html">Demonstrations</a></li>
+            <li><a href="reports.html">Research</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="v3">
+
+    <div class="hero">
+      <h1>HumeBot</h1>
+      <p class="question">What does an AI-generated interpretation of a historical philosophical text owe to the text?</p>
+      <div class="intro-text">
+      <p>HumeBot is the project's original research program. It investigates AI-generated historical-philosophical interpretations through a controlled corpus of Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>.</p>
+      <p>Its design follows the scholarly norms of historical philosophy. Claims about Hume's position must answer to his text, and quotations and citations must be accurate: this is textual accountability. Whether an interpretation adequately represents Hume's arguments is a further question, of interpretive adequacy, which requires philosophical evaluation.</p>
+      <p>HumeBot provides a concentrated research environment for investigating philosophical answering. The <a href="reading-desk.html">Modern Philosophy Reading Desk</a> extends the investigation to the educational role of substantive assistance across a course covering six philosophers. HumeBot's architecture is not presented as the settled answering architecture for all six.</p>
+      </div>
+      <p class="resources"><span class="resources-label">Demonstration:</span> <a href="demo.html#humebot-film">HumeBot</a> · November 2026 · 6 minutes 29 seconds · a historical record of the research</p>
+      <nav class="page-index" aria-label="On this page">
+        <p class="page-index-label">On this page</p>
+        <ul>
+          <li><a href="#objectives">What HumeBot investigates</a></li>
+          <li><a href="#harness">The normative harness</a></li>
+          <li><a href="#reliability">Principal research findings</a></li>
+          <li><a href="#status">Continuing investigations</a></li>
+          <li><a href="#publications">Research reports</a></li>
         </ul>
       </nav>
     </div>
-  </header>
-
-  <main id="main">
-
-    <p class="kicker">Research programme</p>
-    <h1>HumeBot</h1>
-    <p class="lede"><strong>What does an AI-generated interpretation of a historical philosophical text owe to the text?</strong></p>
-    <p>HumeBot is the project's original research programme. It investigates AI-generated historical-philosophical interpretations through a controlled corpus of Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>.</p>
-    <p>Its design follows the scholarly norms of historical philosophy. Claims about Hume's position must answer to his text, and quotations and citations must be accurate: this is textual accountability. Whether an interpretation adequately represents Hume's arguments is a further question, of interpretive adequacy, which requires philosophical evaluation.</p>
-    <p>HumeBot provides a concentrated research environment for investigating philosophical answering. The <a href="reading-desk.html">Modern Philosophy Reading Desk</a> extends the investigation to the educational role of substantive assistance across a course covering six philosophers. HumeBot's architecture is not presented as the settled answering architecture for all six.</p>
 
     <section id="objectives" aria-labelledby="objectives-h">
       <h2 id="objectives-h">What HumeBot investigates</h2>
@@ -49,13 +66,11 @@
     <section id="harness" aria-labelledby="harness-h">
       <h2 id="harness-h">The normative harness</h2>
       <p>For Sections I–IX of the <cite>Enquiry</cite>, HumeBot works in three stages:</p>
-      <ol class="questions">
+      <ol class="stages-row">
         <li><strong>Analyze</strong> the philosophical question.</li>
         <li><strong>Select</strong> passages intended to support the explanation.</li>
         <li><strong>Generate</strong> the philosophical explanation.</li>
       </ol>
-      <p>The normative harness is software surrounding the language model that enforces specified requirements for textual evidence, quotations, citations and the presentation of interpretations. Quotations are constructed from a controlled text rather than generated from model memory. The system checks the required textual correspondence and citation locations, and answers that fail verification are withheld, within the documented scope of the investigated research system. The language model generates the interpretation; the harness does not guarantee its philosophical adequacy.</p>
-
       <figure class="harness-fig" aria-labelledby="harness-cap">
         <div class="landscape">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" role="img" aria-labelledby="hc-title hc-desc">
@@ -218,19 +233,31 @@
         </div>
         <figcaption id="harness-cap">A current explanatory representation of HumeBot's research architecture for <cite>Enquiry</cite> I–IX. Verification concerns the quotations and citations, not the soundness of the interpretation. The controlled corpus is a transcription of the 1777 pages, checked by AI and not yet comprehensively verified by a person (<a href="sources.html">Scholarly texts and sources</a>). The diagram published in November 2026 is preserved in the <a href="report-notes.html#harness-diagram">editorial notes</a>.</figcaption>
       </figure>
+      <div class="two-col">
+        <div>
+          <h3>Implemented textual verification</h3>
+          <p>The normative harness is software surrounding the language model that enforces specified requirements for textual evidence, quotations, citations and the presentation of interpretations. Quotations are constructed from a controlled text rather than generated from model memory. The system checks the required textual correspondence and citation locations, and answers that fail verification are withheld, within the documented scope of the investigated research system.</p>
+        </div>
+        <div>
+          <h3>What verification does not establish</h3>
+          <p>The language model generates the interpretation; the harness does not guarantee its philosophical adequacy.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="reliability" class="findings" aria-labelledby="reliability-h">
+    <section id="reliability" aria-labelledby="reliability-h">
       <h2 id="reliability-h">Principal research findings</h2>
-      <dl>
+      <h3 class="label">Observed experimental findings</h3>
+      <dl class="paired">
         <dt>Textual accountability</dt>
         <dd>In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. This result held across the models tested.</dd>
         <dt>Interpretive reliability</dt>
         <dd>The experiments did not establish that the harness produced more faithful interpretations of Hume than direct prompting with the same text. None of the investigated changes in model, prompt, context, evidence route or instructor guidance established a reliable improvement in interpretive fidelity.</dd>
       </dl>
       <p>These findings illustrate why textual accountability and interpretive reliability require distinct forms of evaluation. Accurate quotation and citation do not establish that an interpretation adequately represents a philosopher's arguments.</p>
+      <h3 class="label">Limitations of the investigations</h3>
       <p>The interpretive findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that textual grounding cannot improve interpretive reliability.</p>
-      <p><a href="reports.html#evaluation">HumeBot Research Report 5</a></p>
+      <p class="resources"><span class="resources-label">Report:</span> <a href="reports.html#evaluation">HumeBot Research Report 5: Experimental Evaluation, Frontier Models and Efficiency</a></p>
     </section>
 
     <section id="status" aria-labelledby="status-h">
@@ -244,11 +271,23 @@
       <p>These studies used Hume's <cite>Enquiry</cite> only, and their findings are not claims about other philosophers. No answering system has yet been qualified for student use.</p>
     </section>
 
+    <section id="publications" aria-labelledby="publications-h">
+      <h2 id="publications-h">Research reports</h2>
+      <p>The HumeBot research of November 2026 is documented in six published reports. Those most relevant to this page:</p>
+      <ul class="report-links">
+        <li><a href="reports.html#deployment">HumeBot Research Report 1: Technical Architecture and University Deployment</a></li>
+        <li><a href="reports.html#corpus">HumeBot Research Report 3: The Verified Hume Corpus and Scholarly Infrastructure</a></li>
+        <li><a href="reports.html#models">HumeBot Research Report 4: Open-Weight Models and Post-Training</a></li>
+        <li><a href="reports.html#evaluation">HumeBot Research Report 5: Experimental Evaluation, Frontier Models and Efficiency</a></li>
+      </ul>
+      <p class="resources"><a href="reports.html#reports">All six reports</a> · <a href="open-weight-research.html">Open-weight model research</a> · <a href="report-notes.html">Editorial notes and subsequent developments</a></p>
+    </section>
+
   </main>
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
     </div>
   </footer>
 </body>

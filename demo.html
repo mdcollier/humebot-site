@@ -13,31 +13,39 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="bar">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
-      <nav aria-label="Site">
-        <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="reading-desk.html">Reading Desk</a></li>
-          <li><a href="how-it-works.html">HumeBot</a></li>
-          <li><a href="demo.html" aria-current="page">Demonstrations</a></li>
-          <li><a href="reports.html">Research</a></li>
-        </ul>
-      </nav>
+    <div class="bar identity">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk <span>Responsible AI for philosophical reading and inquiry</span></a>
+      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
     </div>
+    <nav aria-label="Site">
+      <div class="bar">
+        <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="reading-desk.html">Reading Desk</a></li>
+            <li><a href="how-it-works.html">HumeBot</a></li>
+            <li><a href="demo.html" aria-current="page">Demonstrations</a></li>
+            <li><a href="reports.html">Research</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main id="main">
+  <main id="main" class="demos">
 
-    <p class="kicker">Demonstrations</p>
     <h1>Research demonstrations</h1>
-    <p class="lede">The two demonstrations illustrate complementary aspects of the research programme. The Modern Philosophy Reading Desk demonstration presents the educational environment, while the original HumeBot demonstration examines the textual accountability of AI-generated philosophical explanations.</p>
-    <p class="small demo-links"><a href="#reading-desk-film">The Modern Philosophy Reading Desk (4:44)</a> · <a href="#humebot-film">HumeBot (6:29)</a></p>
+    <p class="lede">The Modern Philosophy Reading Desk demonstration presents our educational environment for philosophical inquiry. The earlier HumeBot demonstration documents the methodological research underlying its approach to AI-generated philosophical explanations.</p>
+    <nav class="page-index films-index" aria-label="Films on this page">
+      <p class="page-index-label">Films on this page</p>
+      <ol>
+        <li><a href="#reading-desk-film">The Modern Philosophy Reading Desk</a> <span class="film-index-meta">December 2026 · 4:44</span></li>
+        <li><a href="#humebot-film">HumeBot</a> <span class="film-index-meta">November 2026 · 6:29</span></li>
+      </ol>
+    </nav>
 
-    <section id="reading-desk-film" aria-labelledby="reading-desk-film-h">
-      <h2 id="reading-desk-film-h">The Modern Philosophy Reading Desk: Responsible AI in Philosophical Education</h2>
-      <p class="small">December 2026 · 4 minutes 44 seconds</p>
-      <p>The film shows the Reading Desk as an environment for philosophical inquiry, organized by four principles: student agency, transparency and accountability, contestability, and intellectual ownership. A student reading Hume on causation annotates the text, formulates a question, examines a recorded philosophical explanation and its evidence, engages with an instructor's argument reconstruction and a classmate's reply, and keeps the resulting work in a Philosophy Notebook.</p>
+    <section id="reading-desk-film" class="film featured" aria-labelledby="reading-desk-film-h">
+      <h2 id="reading-desk-film-h" class="film-title">The Modern Philosophy Reading Desk</h2>
+      <p class="film-subtitle">Responsible AI in Philosophical Education</p>
+      <p class="film-meta">December 2026 · 4 minutes 44 seconds</p>
       <figure class="video">
         <video controls playsinline preload="none" width="1920" height="1080" poster="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01_poster.jpg" aria-label="The Modern Philosophy Reading Desk demonstration (December 2026)">
           <source src="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01.mp4" type="video/mp4">
@@ -45,37 +53,46 @@
           <p>Your browser cannot play this video. <a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01.mp4">Open the narrated MP4</a> or read the <a href="reading-desk-demo-transcript.html">descriptive transcript</a>.</p>
         </video>
       </figure>
-      <p class="small demo-links"><a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01.mp4">Narrated MP4 (4:44)</a> · <a href="reading-desk-demo-transcript.html">Descriptive transcript</a> · <a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01_captions.srt">Captions (SRT)</a></p>
-      <div class="notice" role="note">
-        <p>The demonstration uses an illustrative course and student contributions. The HumeBot explanation is a recorded research example rather than a live response.</p>
+      <p class="film-resources"><a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01.mp4">Narrated MP4 (4:44)</a> · <a href="reading-desk-demo-transcript.html">Descriptive transcript</a> · <a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01_captions.srt">Captions (SRT)</a></p>
+      <p class="editorial-note">The demonstration uses an illustrative course and student contributions. The HumeBot explanation is a recorded research example rather than a live response.</p>
+
+      <div class="four-principles">
+        <p class="principles-lead">The film is organized by four principles:</p>
+        <ul>
+          <li>Student agency</li>
+          <li>Transparency and accountability</li>
+          <li>Contestability</li>
+          <li>Intellectual ownership</li>
+        </ul>
       </div>
+      <p class="film-description">The film shows the Reading Desk as an environment for philosophical inquiry. A student reading Hume on causation annotates the text, formulates a question, examines a recorded philosophical explanation and its evidence, engages with an instructor's argument reconstruction and a classmate's reply, and keeps the resulting work in a Philosophy Notebook.</p>
     </section>
 
-    <section id="humebot-film" aria-labelledby="humebot-film-h">
-      <h2 id="humebot-film-h">The HumeBot Demonstration</h2>
-      <p class="small">November 2026 · 6 minutes 29 seconds</p>
-      <p>The original film illustrates the project's investigation into textually accountable philosophical answering. It follows a synthetic student's question about Hume's problem of induction, showing how an explanation can be supported by identifiable passages, how quotations and citations can be verified against a controlled text, and how readers can examine the evidence offered for an interpretation. Verifying textual evidence does not by itself establish that an interpretation is philosophically sound.</p>
+    <section id="humebot-film" class="film" aria-labelledby="humebot-film-h">
+      <h2 id="humebot-film-h" class="film-title">HumeBot</h2>
+      <p class="film-subtitle">Textual accountability in philosophical explanations</p>
+      <p class="film-meta">November 2026 · 6 minutes 29 seconds</p>
+      <p class="editorial-note"><strong>Historical context:</strong> This November 2026 demonstration documents the HumeBot research that provided the methodological foundations for the Modern Philosophy Reading Desk. It includes recorded AI explanations, synthetic student interactions, and experimental and proposed features. Some of these features have since changed or were not implemented.</p>
+      <p class="feature-status"><a class="more" href="demo-details.html#features-h">Feature status in November 2026</a></p>
       <figure class="video">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_poster.jpg" aria-label="The HumeBot Demonstration (November 2026)">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_title_poster.jpg" aria-label="The HumeBot Demonstration (November 2026)">
           <source src="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4" type="video/mp4">
           <track kind="captions" src="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_captions.vtt" srclang="en" label="English captions" default>
           <p>Your browser cannot play this video. <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4">Open the narrated MP4</a> or read the <a href="demo-transcript.html">descriptive transcript</a>.</p>
         </video>
       </figure>
-      <p class="small demo-links"><a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4">Narrated MP4 (6:29)</a> · <a href="demo-transcript.html">Descriptive transcript</a> · <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_captions.srt">Captions (SRT)</a> · <a href="demo-details.html">About the film: its recorded answers, synthetic participants and feature status</a></p>
-      <div class="notice" role="note">
-        <p><strong>Historical context.</strong> Produced in November 2026, the film combines experimental capabilities implemented at the time with proposed pedagogical designs, some of which have subsequently changed or were not implemented. The AI explanation is a recorded research answer, and the student interaction is synthetic. The film documents the earlier research rather than the current Reading Desk application. Its <a href="demo-details.html#features-h">feature-status lists</a> describe the state of development in November 2026.</p>
-      </div>
+      <p class="film-resources"><a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4">Narrated MP4 (6:29)</a> · <a href="demo-transcript.html">Descriptive transcript</a> · <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_captions.srt">Captions (SRT)</a> · <a href="demo-details.html">About the film: its recorded answers, synthetic participants and feature status</a></p>
+      <p class="film-description">The original film illustrates the project's investigation into textually accountable philosophical answering. It follows a synthetic student's question about Hume's problem of induction, showing how an explanation can be supported by identifiable passages, how quotations and citations can be verified against a controlled text, and how readers can examine the evidence offered for an interpretation. Verifying textual evidence does not by itself establish that an interpretation is philosophically sound.</p>
     </section>
 
-    <p class="small demo-links"><a href="readiness.html">Development and classroom readiness</a></p>
+    <p class="resources"><a href="readiness.html">Development and classroom readiness</a></p>
 
   </main>
 
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
     </div>
   </footer>
 </body>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research — Modern Philosophy Reading Desk</title>
-  <meta name="description" content="Two programmes of research into AI and philosophical inquiry: HumeBot, on what an AI interpretation owes to the text, and the Modern Philosophy Reading Desk, on how substantive assistance relates to students' own reading and development.">
+  <meta name="description" content="Two programs of research into AI and philosophical inquiry: HumeBot, on what an AI interpretation owes to the text, and the Modern Philosophy Reading Desk, on how substantive assistance relates to students' own reading and development.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/reports.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -13,38 +13,61 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="bar">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
-      <nav aria-label="Site">
-        <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="reading-desk.html">Reading Desk</a></li>
-          <li><a href="how-it-works.html">HumeBot</a></li>
-          <li><a href="demo.html">Demonstrations</a></li>
-          <li><a href="reports.html" aria-current="page">Research</a></li>
-        </ul>
-      </nav>
+    <div class="bar identity">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk <span>Responsible AI for philosophical reading and inquiry</span></a>
+      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
     </div>
+    <nav aria-label="Site">
+      <div class="bar">
+        <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="reading-desk.html">Reading Desk</a></li>
+            <li><a href="how-it-works.html">HumeBot</a></li>
+            <li><a href="demo.html">Demonstrations</a></li>
+            <li><a href="reports.html" aria-current="page">Research</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
   <main id="main" class="v3">
 
     <div class="hero">
       <h1>Research</h1>
-      <p class="subtitle">Two programmes of research into AI and philosophical inquiry</p>
+      <p class="subtitle">Two programs of research into AI and philosophical inquiry</p>
       <p class="intro">The project investigates what responsible AI-assisted philosophical inquiry requires. HumeBot examines the epistemic responsibilities of AI-generated philosophical interpretations. The Modern Philosophy Reading Desk investigates how substantive AI assistance might contribute to students' own philosophical inquiry, understanding and intellectual development.</p>
+      <nav class="page-index" aria-label="On this page">
+        <p class="page-index-label">On this page</p>
+        <ul>
+          <li><a href="#humebot">HumeBot</a></li>
+          <li><a href="#findings">Methodological insights and experimental findings</a></li>
+          <li><a href="#areas">The Reading Desk: four areas of research</a></li>
+          <li><a href="#standing">Research and development status</a></li>
+          <li><a href="#reports">HumeBot Research Reports</a></li>
+          <li><a href="#continuing">Continuing research</a></li>
+        </ul>
+        <p class="page-index-label">The six HumeBot Research Reports</p>
+        <ol class="report-index">
+          <li><a href="#deployment">Report 1: Technical Architecture and University Deployment</a></li>
+          <li><a href="#design">Report 2: Educational Design and Philosophical Principles</a></li>
+          <li><a href="#corpus">Report 3: The Verified Hume Corpus and Scholarly Infrastructure</a></li>
+          <li><a href="#models">Report 4: Open-Weight Models and Post-Training</a></li>
+          <li><a href="#evaluation">Report 5: Experimental Evaluation, Frontier Models and Efficiency</a></li>
+          <li><a href="#decisions">Report 6: Classroom Readiness and Institutional Decisions</a></li>
+        </ol>
+      </nav>
     </div>
 
     <section id="humebot" aria-labelledby="humebot-h">
       <h2 id="humebot-h">HumeBot: the accountability of an AI interpretation</h2>
-      <p>HumeBot is a research system for one text, Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>. Its research covers how an AI system should analyse a philosophical question, select evidence and compose an explanation; how software can check quotations and citations against a controlled text; open-weight and frontier language models; and the reproducibility of experiments.</p>
+      <p>HumeBot is a research system for one text, Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>. Its research covers how an AI system should analyze a philosophical question, select evidence and compose an explanation; how software can check quotations and citations against a controlled text; open-weight and frontier language models; and the reproducibility of experiments.</p>
       <p><a class="more" href="how-it-works.html">Explore HumeBot research</a> · <a class="more" href="open-weight-research.html">Open-weight model research</a></p>
     </section>
 
-    <section id="findings" class="findings" aria-labelledby="findings-h">
+    <section id="findings" aria-labelledby="findings-h">
       <h2 id="findings-h">HumeBot: methodological insights and experimental findings</h2>
-      <h3>Methodological distinctions</h3>
-      <dl>
+      <h3 class="label">Methodological distinctions</h3>
+      <dl class="insights">
         <dt>Checking a quotation is not validating an interpretation.</dt>
         <dd>Software can establish that a quotation matches a controlled text at its cited location. That is evidence a reader needs. It does not, by itself, establish that the passage supports the interpretation for which it is cited.</dd>
         <dt>Selecting evidence and explaining it are distinct problems.</dt>
@@ -52,7 +75,7 @@
         <dt>Textual accountability and interpretive reliability call for distinct forms of evaluation.</dt>
         <dd>Whether quotations and citations are accurate can be checked against a text. Whether an explanation represents an author's arguments faithfully is a further question, requiring philosophical evaluation.</dd>
       </dl>
-      <h3>Experimental findings</h3>
+      <h3 class="label">Experimental findings</h3>
       <p>In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. None of the investigated changes established a reliable improvement in the faithfulness of explanations to Hume's arguments, and the experiments did not establish that the harness produced more faithful interpretations than direct prompting with the same text.</p>
       <p>These findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that grounding explanations in primary texts cannot improve interpretive reliability. They illustrate why textual accountability and interpretive reliability require distinct forms of evaluation.</p>
     </section>
@@ -104,10 +127,10 @@
       </ul>
     </section>
 
-        <section id="reports" aria-labelledby="reports-h">
+    <section id="reports" aria-labelledby="reports-h">
       <h2 id="reports-h">HumeBot Research Reports</h2>
-      <p>Six reports document the original HumeBot research programme and its methodological, computational and pedagogical foundations.</p>
-      <div class="notice" role="note" id="about-the-reports">
+      <p>Six reports document the original HumeBot research program and its methodological, computational and pedagogical foundations.</p>
+      <div class="editorial-note" role="note" id="about-the-reports">
         <p><strong>Reports of an earlier stage.</strong> Published in November 2026, these reports preserve the scope and findings of the project at that stage: they describe HumeBot as it stood on 8 November 2026. The subsequent development of the Modern Philosophy Reading Desk extends this research without treating the original Hume-specific experimental results as established findings about other philosophers. The original report editions are preserved unchanged; <a href="report-notes.html">dated editorial notes</a> record subsequent methodological and developmental changes.</p>
       </div>
 
@@ -149,7 +172,7 @@
           <p class="meta"><a href="reports/HumeBot_Report_6_Classroom_Readiness_and_Institutional_Decisions_v1_0.pdf">Read HumeBot Research Report 6 (PDF)</a> · November 2026 · Version 1.0 · <a href="report-notes.html#note-6">Editorial note</a></p>
         </li>
       </ol>
-      <p class="small">This research benefited from computational resources provided by the Minnesota Supercomputing Institute (MSI) at the University of Minnesota. Access to the ALCF Inference Endpoints Service was made possible through MSI's partnership with Argonne under the Lighthouse Initiative. This research used resources of the Argonne Leadership Computing Facility, which is a U.S. Department of Energy Office of Science User Facility operated under contract DE-AC02-06CH11357.</p>
+      <p class="small acknowledgment">This research benefited from computational resources provided by the Minnesota Supercomputing Institute (MSI) at the University of Minnesota. Access to the ALCF Inference Endpoints Service was made possible through MSI's partnership with Argonne under the Lighthouse Initiative. This research used resources of the Argonne Leadership Computing Facility, which is a U.S. Department of Energy Office of Science User Facility operated under contract DE-AC02-06CH11357.</p>
       <p class="small">The PDFs are tagged for accessibility and carry bookmarks for their sections. <a href="report-notes.html">Editorial notes and subsequent developments</a></p>
     </section>
 
@@ -181,7 +204,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
       <p>Reviewed November 2026. This site sets no cookies and uses no analytics.</p>
     </div>
   </footer>

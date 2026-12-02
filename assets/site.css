@@ -81,19 +81,19 @@ nav a:hover, nav a:focus-visible, nav a[aria-current="page"] { color: var(--ink)
 
 /* ---------- main column ---------- */
 
-main { max-width: var(--wide); margin: 0 auto; padding: 2.6rem 1.25rem 4rem; }
+main { max-width: var(--wide); margin: 0 auto; padding: 2.3rem 1.25rem 4rem; }
 
 p, li { max-width: var(--measure); }
 
-h1 { font-size: clamp(2.1rem, 1.6rem + 2.4vw, 3rem); line-height: 1.12; margin: 0 0 0.9rem; font-weight: 700; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.7rem); line-height: 1.12; margin: 0 0 0.9rem; font-weight: 700; letter-spacing: -0.01em; }
 h2 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 0.9rem; font-weight: 700; }
 h3 { font-size: 1.12rem; line-height: 1.3; margin: 1.6rem 0 0.4rem; font-weight: 700; }
 
 .kicker { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.6rem; }
-.lede { font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.32rem); line-height: 1.5; max-width: 44rem; margin: 0 0 1.4rem; }
+.lede { font-size: clamp(1.1rem, 1.02rem + 0.4vw, 1.25rem); line-height: 1.5; max-width: 44rem; margin: 0 0 1.2rem; }
 
 /* Each major section is separated by a hairline, with room to breathe. */
-section { margin-top: 3.4rem; padding-top: 1.6rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+section { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
 section > p:first-of-type { margin-top: 0; }
 
 /* ---------- the principle ---------- */
@@ -113,17 +113,18 @@ section > p:first-of-type { margin-top: 0; }
 
 /* ---------- notices ---------- */
 
-.notice {
-  background: var(--accent-soft);
-  border-left: 4px solid var(--accent);
-  padding: 0.85rem 1.15rem;
-  margin: 1.4rem 0;
-  max-width: 44rem;
+/* Editorial notes: ordinary small text, no shaded box (December 2026). */
+.notice, .editorial-note {
+  margin: 1.1rem 0;
+  max-width: 46rem;
   font-family: var(--sans);
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
 }
-.notice p { margin: 0; }
+.notice p, .editorial-note p { margin: 0; }
+.notice p + p, .editorial-note p + p { margin-top: 0.5rem; }
+.notice strong, .editorial-note strong { color: var(--ink); font-weight: 600; }
 
 .small { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
 .nowrap { white-space: nowrap; }
@@ -329,15 +330,15 @@ table.status th { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0
 
 /* ---------- V3 (November 2026): Overview, Reading Desk and Research, primarily typographic ----------
    Scoped to main.v3 so that the other pages are unchanged. Rules, not boxes; whitespace, not cards. */
-main.v3 { padding-top: 3.4rem; }
-main.v3 section { margin-top: 4.6rem; padding-top: 2.2rem; }
-main.v3 h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
+main.v3 { padding-top: 2.4rem; }
+main.v3 section { margin-top: 3.3rem; padding-top: 1.7rem; }
+main.v3 h2 { font-size: 1.5rem; margin-bottom: 1rem; }
 
 .hero { margin: 0 0 0.5rem; }
-.hero h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.5rem); margin: 0 0 0.4rem; }
-.hero .subtitle { font-size: clamp(1.15rem, 1.02rem + 0.6vw, 1.42rem); font-style: italic; color: var(--muted); margin: 0 0 2.4rem; max-width: 44rem; }
-.hero .question { font-size: clamp(1.22rem, 1.06rem + 0.85vw, 1.62rem); line-height: 1.42; font-weight: 600; max-width: 42rem;
-  margin: 0 0 1.6rem; padding: 0.2rem 0 0.2rem 1.25rem; border-left: 4px solid var(--gold); }
+.hero h1 { margin: 0 0 0.4rem; }
+.hero .subtitle { font-size: clamp(1.12rem, 1.02rem + 0.5vw, 1.35rem); font-style: italic; color: var(--muted); margin: 0 0 1.4rem; max-width: 44rem; }
+.hero .question { font-size: clamp(1.2rem, 1.06rem + 0.7vw, 1.52rem); line-height: 1.42; font-weight: 600; max-width: 42rem;
+  margin: 0 0 1.3rem; padding: 0.2rem 0 0.2rem 1.25rem; border-left: 4px solid var(--gold); }
 .hero .affiliation { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); margin: 0; }
 .hero .intro { font-size: 1.12rem; line-height: 1.6; max-width: 42rem; }
 
@@ -350,9 +351,8 @@ main.v3 h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
 
 /* The two research programmes: complementary, distinguished by their rule colour. */
 .programmes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 3.4rem; margin: 1.6rem 0 0; max-width: 60rem; }
-.programmes > div { border-left: 3px solid var(--accent); padding: 0.1rem 0 0.2rem 1.25rem; }
-.programmes > div.humebot { border-left-color: var(--gold); }
-.programmes h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.programmes > div { border-top: 2px solid var(--gold); padding: 0.85rem 0 0; }
+.programmes h3 { margin: 0 0 0.5rem; font-size: 1.32rem; color: var(--accent); }
 .programmes p { margin: 0 0 0.7rem; }
 
 /* A link that invites the next step: an arrow and a weight, not a button. */
@@ -399,8 +399,7 @@ a.cta::after { content: " \2192"; }
 .area p { margin: 0 0 0.7rem; }
 
 /* Findings: a tinted band with three statements. */
-.findings { background: var(--panel); padding: 1.6rem 1.6rem 1.4rem; max-width: 56rem; }
-main.v3 section.findings { border-top: 3px solid var(--accent); }
+.findings { max-width: 56rem; }
 .findings dl { margin: 1rem 0 0; }
 .findings h3 { margin: 1.4rem 0 0; }
 .findings h3 + dl { margin-top: 0.6rem; }
@@ -428,8 +427,190 @@ main.v3 section.findings { border-top: 3px solid var(--accent); }
 
 /* The Reading Desk page: each feature's screenshot below its text; tall screenshots at a narrower measure. */
 main.v3 .activity + .shot { margin-top: 1.5rem; }
-.hero .shot { margin-top: 2.2rem; }
+.hero .shot { margin-top: 1.8rem; }
 .hero .shots-note { margin: 1.2rem 0 0; max-width: 40rem; }
 .shot.narrow a, .shot.narrow img { max-width: 40rem; }
 /* An SVG shown as an image cannot follow the page's colour scheme: keep it on its own light paper. */
 .shot img.on-paper { background: #fcfbf8; }
+
+/* ---------- Design refinement, Phase 1 (December 2026) ----------
+   The shared header: an identity row (the title, a short gold rule and the subtitle, as on the film title cards;
+   the Responsible AI Lab link at the right) above a separate navigation row. */
+header.site .bar.identity { align-items: flex-end; padding-top: 1.15rem; padding-bottom: 0.9rem; }
+header.site .brand { font-size: 1.52rem; line-height: 1.15; font-weight: 600; color: var(--accent); letter-spacing: 0; }
+header.site .brand span { font-family: var(--serif); font-style: italic; font-size: 1rem; font-weight: 400; letter-spacing: 0; text-transform: none;
+  color: var(--muted); margin-top: 0.45rem; }
+header.site .brand span::before { content: ""; display: block; width: 2.4rem; height: 2px; background: var(--gold); margin: 0 0 0.45rem; }
+header.site .lab { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); text-decoration-color: var(--rule); margin-bottom: 0.1rem; }
+header.site .lab:hover { color: var(--ink); text-decoration-color: currentColor; }
+header.site nav { border-top: 1px solid var(--rule); }
+header.site nav .bar { padding-top: 0; padding-bottom: 0; }
+header.site nav ul { gap: 0 1.7rem; }
+header.site nav a { display: inline-block; padding: 0.62rem 0 0.56rem; margin-bottom: -1px; font-size: 0.92rem; }
+
+/* The Demonstrations page: each film opens like its title card; the featured film is full width. */
+main.demos { padding-top: 2rem; }
+main.demos .lede { max-width: 54rem; margin-bottom: 1rem; }
+main.demos section.film { margin-top: 3.6rem; padding-top: 2.4rem; }
+main.demos section.featured { margin-top: 1.4rem; padding-top: 1.1rem; }
+main.demos .film-title { font-size: clamp(1.55rem, 1.3rem + 0.9vw, 1.95rem); line-height: 1.15; font-weight: 600; color: var(--accent); margin: 0; }
+main.demos .film-subtitle { position: relative; font-size: clamp(1.08rem, 1rem + 0.35vw, 1.22rem); font-style: italic; line-height: 1.4; margin: 0.65rem 0 0; padding-top: 0.65rem; }
+main.demos .film-subtitle::before { content: ""; position: absolute; left: 0; top: 0; width: 3rem; height: 2px; background: var(--gold); }
+main.demos .film-meta { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); margin: 0.35rem 0 0; }
+main.demos .video { max-width: none; margin-top: 1.15rem; }
+main.demos .film-resources { font-family: var(--sans); font-size: 0.92rem; margin: 0.75rem 0 0; max-width: none; }
+/* Editorial notes: ordinary small text, no box. */
+main.demos .editorial-note { margin: 0.55rem 0 0; }
+main.demos .film-meta + .editorial-note { margin-top: 1.2rem; }
+main.demos .feature-status { margin: 0.7rem 0 0; }
+main.demos .feature-status .more { font-size: 1rem; }
+/* The four principles: a line of names between hairlines; no cards, icons or tints. */
+main.demos .four-principles { margin: 2.2rem 0 0; padding: 1.1rem 0 1.2rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+main.demos .principles-lead { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); margin: 0 0 0.75rem; }
+main.demos .four-principles ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+main.demos .four-principles li { max-width: none; font-size: clamp(1.1rem, 1rem + 0.45vw, 1.3rem); line-height: 1.3; padding: 0.1rem 1.2rem; border-left: 1px solid var(--rule); }
+main.demos .four-principles li:first-child { padding-left: 0; border-left: none; }
+main.demos .film-description { margin: 1.4rem 0 0; }
+
+@media (max-width: 40rem) {
+  header.site .brand { font-size: 1.38rem; }
+  header.site .bar.identity { padding-top: 1.1rem; padding-bottom: 0.9rem; }
+  header.site nav ul { gap: 0 1.15rem; }
+  main.demos { padding-top: 1.9rem; }
+  main.demos section.film { margin-top: 2.8rem; padding-top: 1.8rem; }
+}
+@media (max-width: 46rem) {
+  main.demos .four-principles ul { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0.7rem; }
+  main.demos .four-principles li:nth-child(odd) { padding-left: 0; border-left: none; }
+}
+@media (max-width: 24rem) {
+  main.demos .four-principles ul { grid-template-columns: 1fr; }
+  main.demos .four-principles li { padding-left: 0; border-left: none; }
+}
+
+/* ---------- Coordinated refinement (December 2026): shared components ----------
+   Page indexes, resource lines, research questions, figures, findings and the readiness reference. */
+
+/* A compact index of the page's sections, between two hairlines. */
+.page-index { margin: 1.3rem 0 0; padding: 0.65rem 0 0.75rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 0.9rem; line-height: 1.5; max-width: 60rem; }
+.page-index-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.3rem; }
+.page-index ul, .page-index ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.page-index li { max-width: none; }
+.page-index ul + .page-index-label { margin-top: 0.75rem; }
+.page-index ol.report-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem 2rem; }
+.film-index-meta { color: var(--muted); margin-left: 0.3rem; }
+/* On the Demonstrations page the index is one line: its label, then the two films. */
+.films-index { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1.5rem; padding: 0.55rem 0; }
+.films-index .page-index-label { margin: 0; }
+
+/* A line of research resources (reports, films, related pages). */
+.resources { font-family: var(--sans); font-size: 0.92rem; margin: 1rem 0 0; max-width: none; }
+.resources-label { color: var(--muted); }
+.report-links { padding-left: 1.15rem; margin: 0.8rem 0 0; }
+.report-links li { margin: 0.3rem 0; }
+
+/* Labels that separate parts of a section: small capitals, not another heading size. */
+h3.label { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 1.7rem 0 0.6rem; }
+section > h2 + h3.label { margin-top: 0.4rem; }
+
+/* Figures: detailed screenshots at the full column, contextual ones smaller; a full-size link in every caption. */
+.shot.detail a, .shot.detail img { max-width: 100%; }
+.shot.medium a, .shot.medium img { max-width: 46rem; }
+.shot.context a, .shot.context img { max-width: 32rem; }
+.shot figcaption { max-width: 46rem; }
+a.fullsize { white-space: nowrap; }
+main.v3 .activity + .shot { margin-top: 1.2rem; }
+/* The first section after a page index needs no second rule. */
+.page-index + section, .hero:has(.page-index) + section { border-top: none; margin-top: 2.2rem; padding-top: 0; }
+main.v3 .closing h2 { font-size: 1.2rem; }
+
+/* The Overview: the hero carries the title as on the film title cards; the home header is one row. */
+header.site.home .bar { align-items: center; padding-top: 0; padding-bottom: 0; }
+header.site.home nav { border-top: none; }
+main.home .hero h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.4rem); font-weight: 600; color: var(--accent); margin-bottom: 0; }
+main.home .hero .subtitle { position: relative; margin-top: 0.9rem; padding-top: 0.95rem; margin-bottom: 1.9rem; }
+main.home .hero .subtitle::before { content: ""; position: absolute; left: 0; top: 0; width: 3.4rem; height: 3px; background: var(--gold); }
+.program-role { font-family: var(--sans); font-size: 0.76rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.45rem; }
+.programmes .program-question { font-style: italic; font-size: 1.08rem; line-height: 1.5; }
+.film-links { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 2.2rem; max-width: 44rem; }
+.film-links li { max-width: none; }
+.film-links a { display: block; text-decoration: none; }
+.film-links img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.film-link-title { display: block; margin-top: 0.6rem; font-weight: 600; font-size: 1.12rem; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 0.06em; }
+.film-links a:hover .film-link-title { text-decoration-thickness: 0.13em; }
+.film-link-meta { display: block; font-family: var(--sans); font-size: 0.88rem; color: var(--muted); margin-top: 0.15rem; }
+
+/* HumeBot: the three stages directly under the diagram; what is implemented beside what is not established. */
+.hero .intro-text p { max-width: var(--measure); }
+.stages-row { list-style: none; counter-reset: stage-row; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem 2rem; padding: 0; margin: 1.1rem 0 0; max-width: 60rem; }
+.stages-row li { counter-increment: stage-row; max-width: none; border-top: 2px solid var(--accent); padding-top: 0.5rem; }
+.stages-row li::before { content: counter(stage-row) "  "; font-family: var(--sans); font-weight: 700; color: var(--accent); }
+.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem 3rem; margin: 1.9rem 0 0; max-width: 60rem; }
+.two-col h3 { margin: 0 0 0.4rem; }
+.two-col p { margin: 0; }
+dl.paired { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; margin: 0.3rem 0 1.2rem; max-width: 60rem; }
+dl.paired dt { font-size: 1.2rem; font-weight: 600; color: var(--accent); border-top: 2px solid var(--gold); padding-top: 0.55rem; }
+dl.paired dd { margin: 0.4rem 0 0; }
+dl.paired dt:nth-of-type(1) { grid-column: 1; grid-row: 1; } dl.paired dd:nth-of-type(1) { grid-column: 1; grid-row: 2; }
+dl.paired dt:nth-of-type(2) { grid-column: 2; grid-row: 1; } dl.paired dd:nth-of-type(2) { grid-column: 2; grid-row: 2; }
+
+/* Research: methodological insights as a list of propositions; the four research questions given prominence. */
+dl.insights { margin: 0.2rem 0 0; max-width: 46rem; }
+dl.insights dt { font-size: 1.1rem; font-weight: 600; margin-top: 1.1rem; }
+dl.insights dt:first-child { margin-top: 0; }
+dl.insights dd { margin: 0.25rem 0 0; }
+.area h3 { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 0.35rem; }
+.area .ask { font-style: normal; font-weight: 600; font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.3rem); line-height: 1.4; color: var(--accent); margin: 0 0 0.7rem; }
+.area { padding: 1.5rem 0; }
+.publist > li { padding: 1.05rem 0; }
+.acknowledgment { margin-top: 1.4rem; }
+
+/* Readiness: a reference document. Terms at the left, provisions at the right, hairlines between rows. */
+dl.status-summary, dl.provisions { grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr); gap: 0 2rem; max-width: 58rem; margin-top: 0.6rem; }
+dl.status-summary dt, dl.status-summary dd, dl.provisions dt, dl.provisions dd { border-top: 1px solid var(--rule); padding: 0.6rem 0; }
+dl.status-summary dt, dl.provisions dt { font-weight: 600; }
+dl.status-summary { font-size: 1.02rem; }
+.req-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 3rem; max-width: 58rem; margin: 1rem 0 0; }
+.req-groups h3, #requirements > h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+#requirements > h3 { margin-top: 1.6rem; }
+.req-groups ul, #requirements > ul { padding-left: 1.1rem; margin: 0; }
+.req-groups li, #requirements > ul li { margin: 0.2rem 0; }
+.status-list li { margin: 0.6rem 0; }
+
+@media (max-width: 46rem) {
+  .film-links, .stages-row, .two-col, dl.paired, .req-groups, .page-index ol.report-index { grid-template-columns: 1fr; }
+  dl.paired dt:nth-of-type(n), dl.paired dd:nth-of-type(n) { grid-column: 1; grid-row: auto; }
+  dl.paired dt:nth-of-type(2) { margin-top: 1rem; }
+  dl.status-summary, dl.provisions { grid-template-columns: minmax(0, 1fr); }
+  dl.status-summary dt, dl.provisions dt { padding-bottom: 0; }
+  dl.status-summary dd, dl.provisions dd { border-top: none; padding-top: 0.2rem; }
+}
+@media (max-width: 40rem) {
+  header.site.home .bar { flex-direction: column; align-items: flex-start; gap: 0; padding-top: 0.6rem; }
+  main.v3 section { margin-top: 2.6rem; padding-top: 1.4rem; }
+}
+
+/* ---------- Final refinements (December 2026) ---------- */
+/* Overview: the two programs' labels, headings, questions and links share rows (subgrid where supported). */
+@supports (grid-template-rows: subgrid) {
+  .programmes { grid-template-rows: repeat(5, auto); row-gap: 0; }
+  .programmes > div { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; }
+}
+.programmes > div > p:last-child { margin-bottom: 0; }
+@media (max-width: 46rem) { .programmes > div + div { margin-top: 1.8rem; } }
+
+/* Reading Desk: contextual screenshots beside their prose; detailed ones stay full width below. */
+@media (min-width: 52rem) {
+  section.side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 27rem); column-gap: 3rem; align-items: start; }
+  section.side .activity { grid-template-columns: 1fr; gap: 0; }
+  section.side .activity header h2 { margin-bottom: 0.8rem; }
+  section.side .activity + .shot { margin-top: 0.3rem; }
+  section.side .shot a, section.side .shot img { max-width: 100%; }
+  .hero.side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 27rem); column-gap: 3rem; align-items: start; }
+  .hero.side > * { grid-column: 1; }
+  .hero.side > .hero-text { grid-row: 1; }
+  .hero.side > .shot { grid-column: 2; grid-row: 1; margin-top: 0.6rem; }
+  .hero.side > .shot a, .hero.side > .shot img { max-width: 100%; }
+  .hero.side > .page-index, .hero.side > .shots-note { grid-column: 1 / -1; }
+}

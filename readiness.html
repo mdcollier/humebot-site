@@ -13,18 +13,21 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="bar">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
-      <nav aria-label="Site">
-        <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="reading-desk.html">Reading Desk</a></li>
-          <li><a href="how-it-works.html">HumeBot</a></li>
-          <li><a href="demo.html">Demonstrations</a></li>
-          <li><a href="reports.html">Research</a></li>
-        </ul>
-      </nav>
+    <div class="bar identity">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk <span>Responsible AI for philosophical reading and inquiry</span></a>
+      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
     </div>
+    <nav aria-label="Site">
+      <div class="bar">
+        <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="reading-desk.html">Reading Desk</a></li>
+            <li><a href="how-it-works.html">HumeBot</a></li>
+            <li><a href="demo.html">Demonstrations</a></li>
+            <li><a href="reports.html">Research</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
   <main id="main">
@@ -32,46 +35,106 @@
     <p class="kicker">Supporting page</p>
     <h1>Development and Classroom Readiness</h1>
     <p class="lede">What has been implemented, what has not been established, and what would be required before the Reading Desk could be used in a classroom.</p>
+    <nav class="page-index" aria-label="On this page">
+      <p class="page-index-label">On this page</p>
+      <ul>
+        <li><a href="#summary">Development at a glance</a></li>
+        <li><a href="#current">1. Current development status</a></li>
+        <li><a href="#boundaries">2. Educational design and intellectual privacy</a></li>
+        <li><a href="#requirements">3. Requirements for classroom use</a></li>
+        <li><a href="#identity">4. Institutional standing</a></li>
+      </ul>
+    </nav>
+
+    <section id="summary" class="summary" aria-labelledby="summary-h">
+      <h2 id="summary-h">Development at a glance</h2>
+      <dl class="terms status-summary">
+        <dt>Reading and teaching environment</dt>
+        <dd>Implemented and tested in development using a synthetic course. Not yet used by students.</dd>
+        <dt>Philosophical answering</dt>
+        <dd>Research ongoing. No philosopher-specific answering system has yet been qualified or authorized for classroom use.</dd>
+        <dt>Scholarly texts</dt>
+        <dd>AI-assisted textual checking completed. Human scholarly verification remains outstanding.</dd>
+        <dt>Classroom deployment</dt>
+        <dd>Proposed for Spring 2027 in Philosophy 3151, subject to University authorization.</dd>
+        <dt>Educational effectiveness</dt>
+        <dd>Not yet studied.</dd>
+      </dl>
+    </section>
 
     <section id="current" aria-labelledby="current-h">
-      <h2 id="current-h">Where the project stands</h2>
+      <h2 id="current-h">1. Current development status</h2>
       <p>The Reading Desk's reading and teaching environment has been built and tested as software. It has not been tested with students, and no student has used it. Research on AI-generated philosophical explanations is continuing, and whether the environment helps students learn has not yet been studied.</p>
       <p>We plan to introduce the Modern Philosophy Reading Desk in Spring 2027 at the University of Minnesota Morris, in Philosophy 3151: History of Modern Philosophy. A planned introduction is not an authorization: classroom use still depends on the approvals and requirements set out below.</p>
-      <ul>
+      <ul class="status-list">
         <li><strong>A development system with synthetic data.</strong> The Reading Desk runs as a development system with a synthetic course and synthetic participants. The demonstrations on this website use that synthetic course.</li>
-        <li><strong>No live AI answering.</strong> No AI system answers students' questions in the Reading Desk. Two things are outstanding and they are distinct: no answering system has been qualified, which is a matter of scholarly evaluation, and classroom use has not been authorized, which is a matter for the University. The recorded HumeBot answers about Hume's <cite>Enquiry</cite> appear only in synthetic demonstrations, labelled as research examples. AI-generated philosophical explanation is an ongoing area of research. No philosopher-specific answering system has yet been qualified and authorized for classroom use.</li>
+        <li><strong>No live AI answering.</strong> No AI system answers students' questions in the Reading Desk. Two things are outstanding and they are distinct: no answering system has been qualified, which is a matter of scholarly evaluation, and classroom use has not been authorized, which is a matter for the University. The recorded HumeBot answers about Hume's <cite>Enquiry</cite> appear only in synthetic demonstrations, labeled as research examples. AI-generated philosophical explanation is an ongoing area of research. No philosopher-specific answering system has yet been qualified and authorized for classroom use.</li>
         <li><strong>Texts not comprehensively verified by a person.</strong> The course texts have been checked by AI against images of their printed pages; human scholarly verification remains outstanding (see <a href="sources.html">Scholarly Texts and Sources</a>).</li>
-        <li><strong>Not yet established:</strong> the educational effectiveness of the environment. The project has not evaluated whether the Reading Desk improves students' understanding, critical thinking or independent inquiry. Classroom use and educational research are different steps. Teaching with the Reading Desk would need the University's authorization of a deployment. Studying its effects on students would need, in addition, the institutional review that research with students requires. Neither has occurred. Implementation and testing are not educational validation.</li>
+        <li><strong>Not yet established:</strong> the educational effectiveness of the environment. The project has not evaluated whether the Reading Desk improves students' understanding, critical thinking or independent inquiry. Implementation and testing are not educational validation.</li>
       </ul>
     </section>
 
     <section id="boundaries" aria-labelledby="boundaries-h">
-      <h2 id="boundaries-h">Design boundaries</h2>
-      <ul>
-        <li><strong>No paper writing.</strong> The Desk does not generate essays, outlines or theses, and it does not replace the course's learning management system for assignments, submissions or grading.</li>
-        <li><strong>Private inquiry is not routinely visible.</strong> By design, an instructor's ordinary view shows no named history of students' reading, private notes or questions. A student's work becomes visible to the course when the student deliberately shares it. A private exchange with an AI system could otherwise be inspected only if the student deliberately submits it for review through an authorized procedure, or through a separately authorized, purpose-limited and logged institutional audit. A deliberately submitted exchange may be formally evaluated by a designated, authorized reviewer, and the evaluation keeps the exchange private. Operational audit access does not permit expert evaluation. Research use and model training require separate approval in every case.</li>
-      </ul>
+      <h2 id="boundaries-h">2. Educational design and intellectual privacy</h2>
+      <dl class="terms provisions">
+        <dt>Student intellectual ownership</dt>
+        <dd><strong>No paper writing.</strong> The Desk does not generate essays, outlines or theses, and it does not replace the course's learning management system for assignments, submissions or grading.</dd>
+        <dt>Privacy of reading and inquiry</dt>
+        <dd><strong>Private inquiry is not routinely visible.</strong> By design, an instructor's ordinary view shows no named history of students' reading, private notes or questions.</dd>
+        <dt>Deliberate sharing</dt>
+        <dd>A student's work becomes visible to the course when the student deliberately shares it. Students may withdraw a reading they have shared, ending ordinary access to it by classmates and instructors. Withdrawal cannot undo what an authorized recipient has already read, copied or exported.</dd>
+        <dt>Authorized review and institutional audit</dt>
+        <dd>A private exchange with an AI system could otherwise be inspected only if the student deliberately submits it for review through an authorized procedure, or through a separately authorized, purpose-limited and logged institutional audit. A deliberately submitted exchange may be formally evaluated by a designated, authorized reviewer, and the evaluation keeps the exchange private. Operational audit access does not permit expert evaluation.</dd>
+        <dt>Research use and model training</dt>
+        <dd>Research use and model training require separate approval in every case.</dd>
+      </dl>
     </section>
 
     <section id="requirements" aria-labelledby="requirements-h">
-      <h2 id="requirements-h">Before any classroom use</h2>
-      <p>The Reading Desk has not been approved or deployed for student use. Before any classroom use, it requires the University's authorization of a deployment, and:</p>
+      <h2 id="requirements-h">3. Requirements for classroom use</h2>
+      <p>The Reading Desk has not been approved or deployed for student use. Before any classroom use, it requires:</p>
+      <div class="req-groups">
+        <div>
+          <h3>Institutional authorization and governance</h3>
+          <ul>
+            <li>the University's authorization of a deployment</li>
+            <li>institutional retention and disposal arrangements</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Technical infrastructure and security</h3>
+          <ul>
+            <li>institutional sign-in and enrollment</li>
+            <li>malware scanning of uploaded documents</li>
+            <li>gateway, memory and temporary-storage limits, and a size limit for teaching packages</li>
+            <li>production backup and restoration</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Privacy and accessibility</h3>
+          <ul>
+            <li>privacy, security and accessibility review</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Scholarly and educational qualification</h3>
+          <ul>
+            <li>human scholarly verification of the course texts</li>
+          </ul>
+        </div>
+      </div>
+      <h3>Additionally, for live AI answering</h3>
       <ul>
-        <li>institutional sign-in and enrolment;</li>
-        <li>malware scanning of uploaded documents;</li>
-        <li>gateway, memory and temporary-storage limits, and a size limit for teaching packages;</li>
-        <li>production backup and restoration;</li>
-        <li>institutional retention and disposal arrangements;</li>
-        <li>privacy, security and accessibility review;</li>
-        <li>human scholarly verification of the course texts;</li>
-        <li>the qualification of any AI answering.</li>
+        <li>the qualification of any AI answering</li>
       </ul>
       <p>No real student data will be used without the University's written approval.</p>
+      <h3>Classroom teaching and research with students</h3>
+      <p>Classroom use and educational research are different steps. Teaching with the Reading Desk would need the University's authorization of a deployment. Studying its effects on students would need, in addition, the institutional review that research with students requires. Neither has occurred.</p>
       <p>These requirements are discussed in <a href="reports.html#deployment">HumeBot Research Report 1</a> and <a href="reports.html#decisions">HumeBot Research Report 6</a>, with later developments in the <a href="report-notes.html">editorial notes</a>.</p>
     </section>
 
     <section id="identity" aria-labelledby="identity-h">
-      <h2 id="identity-h">Institutional standing</h2>
+      <h2 id="identity-h">4. Institutional standing</h2>
       <p>The Modern Philosophy Reading Desk is a faculty-led research project at the University of Minnesota Morris. It is not an official University service, and its reports are documents of the project, not University publications.</p>
     </section>
 
@@ -79,7 +142,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
     </div>
   </footer>
 </body>

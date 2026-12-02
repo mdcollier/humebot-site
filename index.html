@@ -17,22 +17,22 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site">
+  <header class="site home">
     <div class="bar">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk<span>Responsible AI for philosophical reading and inquiry</span></a>
       <nav aria-label="Site">
         <ul>
-          <li><a href="index.html" aria-current="page">Overview</a></li>
-          <li><a href="reading-desk.html">Reading Desk</a></li>
-          <li><a href="how-it-works.html">HumeBot</a></li>
-          <li><a href="demo.html">Demonstrations</a></li>
-          <li><a href="reports.html">Research</a></li>
+            <li><a href="index.html" aria-current="page">Overview</a></li>
+            <li><a href="reading-desk.html">Reading Desk</a></li>
+            <li><a href="how-it-works.html">HumeBot</a></li>
+            <li><a href="demo.html">Demonstrations</a></li>
+            <li><a href="reports.html">Research</a></li>
         </ul>
       </nav>
+      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
     </div>
   </header>
 
-  <main id="main" class="v3">
+  <main id="main" class="v3 home">
 
     <div class="hero">
       <h1>Modern Philosophy Reading Desk</h1>
@@ -47,12 +47,36 @@
       <p>The project investigates both questions, drawing on the readings of an undergraduate course on Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill. It begins from the intellectual activity rather than the technology.</p>
     </section>
 
+    <section id="programmes" aria-labelledby="programmes-h">
+      <h2 id="programmes-h">Two complementary research programs</h2>
+      <div class="programmes">
+        <div class="rd">
+          <p class="program-role">Philosophical education and inquiry</p>
+          <h3>The Modern Philosophy Reading Desk</h3>
+          <p class="program-question">How can AI assistance enrich students' philosophical inquiry and help them develop their own philosophical understanding and judgment?</p>
+          <p>The Reading Desk is an educational environment for studying six modern philosophers, organized around reading and examining their primary texts.</p>
+          <p><a class="more" href="reading-desk.html">Explore the Reading Desk</a></p>
+        </div>
+        <div class="humebot">
+          <p class="program-role">Computational and scholarly research</p>
+          <h3>HumeBot</h3>
+          <p class="program-question">What does an AI-generated interpretation of a historical philosophical text owe to the text?</p>
+          <p>HumeBot investigates this for one work, Hume's <cite>Enquiry concerning Human Understanding</cite>, through a research system whose quotations and citations are checked against a controlled text.</p>
+          <p><a class="more" href="how-it-works.html">Explore HumeBot research</a></p>
+        </div>
+      </div>
+    </section>
+
     <section id="why" aria-labelledby="why-h">
       <h2 id="why-h">Our governing principle</h2>
       <blockquote class="statement">
         <p>Educational AI should be designed around the epistemic norms of the activity it is meant to support, rather than around a generic conception of a helpful conversational assistant.</p>
       </blockquote>
       <p>For the study of a philosophical text, those norms are familiar to anyone who teaches the subject. A claim about what an author held has to answer to what the author wrote. An interpretation is offered with reasons, and the reasons can be examined. No reader, however expert, is beyond challenge. Students can learn from the explanations of others, but they must ultimately develop their own understanding and philosophical judgments.</p>
+      <figure class="shot medium">
+        <a href="assets/screenshots/reading-desk/rd-reader-note.png" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-reader-note.png" width="1152" height="648" alt="The reader at Hume's Enquiry, paragraph 7.26, with the words &ldquo;we have no idea of connexion or power at all, and that these words are absolutely without any meaning&rdquo; highlighted. Beside the text, the private notes panel shows a saved note on those words: &ldquo;If Hume denies that we have an idea of power, how can he define a cause?&rdquo;"></a>
+        <figcaption>A passage of Hume's <cite>Enquiry</cite> (EHU 7.26) in the Reading Desk, with a student's private note beside it: &ldquo;If Hume denies that we have an idea of power, how can he define a cause?&rdquo; The image shows the development version with an illustrative demonstration course. <a class="fullsize" href="assets/screenshots/reading-desk/rd-reader-note.png">Full-size image</a></figcaption>
+      </figure>
     </section>
 
     <section id="principles" aria-labelledby="principles-h">
@@ -70,34 +94,27 @@
       </div>
     </section>
 
-    <section id="programmes" aria-labelledby="programmes-h">
-      <h2 id="programmes-h">Two complementary research programmes</h2>
-      <div class="programmes">
-        <div class="humebot">
-          <h3>HumeBot</h3>
-          <p>What does an AI-generated interpretation of a historical philosophical text owe to the text? HumeBot investigates this for one work, Hume's <cite>Enquiry concerning Human Understanding</cite>, through a research system whose quotations and citations are checked against a controlled text.</p>
-          <p><a class="more" href="how-it-works.html">Explore HumeBot research</a></p>
-        </div>
-        <div>
-          <h3>The Modern Philosophy Reading Desk</h3>
-          <p>How can AI assistance enrich students' philosophical inquiry and help them develop their own philosophical understanding and judgment? The Reading Desk is an educational environment for studying six modern philosophers, organized around reading and examining their primary texts.</p>
-          <p><a class="more" href="reading-desk.html">Explore the Reading Desk</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section id="demonstration" class="invite" aria-labelledby="demonstration-h">
+    <section id="demonstration" aria-labelledby="demonstration-h">
       <h2 id="demonstration-h">The research in practice</h2>
-      <p>Two demonstrations illustrate complementary aspects of the research programme. The HumeBot film examines the textual accountability of AI-generated philosophical explanations. The Modern Philosophy Reading Desk film shows how philosophical assistance can be situated within a broader educational environment.</p>
-      <p><a class="cta" href="demo.html">View the demonstrations</a></p>
+      <p>Two demonstrations illustrate complementary aspects of the research program. The HumeBot film examines the textual accountability of AI-generated philosophical explanations. The Modern Philosophy Reading Desk film shows how philosophical assistance can be situated within a broader educational environment.</p>
+      <ul class="film-links">
+        <li>
+          <a href="demo.html#reading-desk-film"><img src="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-01_poster.jpg" width="1920" height="1080" loading="lazy" alt="" role="presentation"><span class="film-link-title">The Modern Philosophy Reading Desk</span></a>
+          <span class="film-link-meta">Demonstration · December 2026 · 4 minutes 44 seconds</span>
+        </li>
+        <li>
+          <a href="demo.html#humebot-film"><img src="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_title_poster.jpg" width="1920" height="1080" loading="lazy" alt="" role="presentation"><span class="film-link-title">HumeBot</span></a>
+          <span class="film-link-meta">Demonstration · November 2026 · 6 minutes 29 seconds</span>
+        </li>
+      </ul>
     </section>
 
-        <div class="closing">
+    <div class="closing">
       <section id="status" aria-labelledby="status-h">
         <h2 id="status-h">Development status</h2>
         <p>The Reading Desk's reading and teaching environment has been implemented and tested as software using a demonstration course. We plan to introduce the Modern Philosophy Reading Desk in Spring 2027 at the University of Minnesota Morris, in Philosophy 3151: History of Modern Philosophy.</p>
         <p>Research continues on AI-generated philosophical explanations and the educational role of the integrated environment. Classroom deployment and AI answering remain subject to the necessary institutional approvals and scholarly qualification.</p>
-        <p class="links"><a class="more" href="readiness.html">Development and classroom readiness</a> · <a class="more" href="reports.html">The research programme</a></p>
+        <p class="links"><a class="more" href="readiness.html">Development and classroom readiness</a> · <a class="more" href="reports.html">The research program</a></p>
       </section>
       <section id="contact" aria-labelledby="contact-h">
         <h2 id="contact-h">Contact</h2>
@@ -113,7 +130,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026</p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
       <p>This site sets no cookies and uses no analytics. Earlier versions of this site, published as HumeBot, remain in its <a href="https://github.com/mdcollier/humebot-site">public repository's history</a>.</p>
     </div>
   </footer>

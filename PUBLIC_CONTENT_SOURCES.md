@@ -134,3 +134,18 @@ When a source document changes, update the affected sections by hand and record 
   the Overview introduces the two films, and the Overview and the readiness page record the planned Spring 2027
   introduction. The six Version 1.0 report PDFs, the HumeBot Demonstration film and the November
   2026 diagram file are unchanged.
+- 2026-12-02: Design refinement published on the faculty lead's authorization. Changes:
+  - Presentation throughout: a shared header and footer with a link to the UMN-Morris Responsible AI Lab, section
+    indexes, editorial notes in place of shaded boxes, and revised page layouts.
+  - The readiness page reorganized as a reference document. Its summary wording and a provision on withdrawing a shared
+    reading were approved by the faculty lead, consistent with the project's governing decision on withdrawal.
+  - American spelling in current prose.
+
+  The HumeBot Demonstration now has a new poster, `assets/demo-v1/HumeBot_Demo_V1_2026-11-13_title_poster.jpg`:
+  - It is a rendering of the film's own opening title, "HumeBot", with the subtitle "Textual accountability in
+    philosophical explanations", in the typography of the Reading Desk demonstration's approved title card.
+  - It is not a frame of the film.
+  - The previous poster file is kept unchanged.
+
+  Unchanged: the November 2026 film, its captions and its descriptive transcript; the Reading Desk demonstration and
+  its accessibility resources; the six Version 1.0 report PDFs; the November 2026 diagram file; and the current harness diagram.

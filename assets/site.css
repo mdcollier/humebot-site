@@ -425,3 +425,11 @@ main.v3 section.findings { border-top: 3px solid var(--accent); }
   .invite, .findings { padding-left: 1.1rem; padding-right: 1.1rem; }
   main.v3 section { margin-top: 3.4rem; }
 }
+
+/* The Reading Desk page: each feature's screenshot below its text; tall screenshots at a narrower measure. */
+main.v3 .activity + .shot { margin-top: 1.5rem; }
+.hero .shot { margin-top: 2.2rem; }
+.hero .shots-note { margin: 1.2rem 0 0; max-width: 40rem; }
+.shot.narrow a, .shot.narrow img { max-width: 40rem; }
+/* An SVG shown as an image cannot follow the page's colour scheme: keep it on its own light paper. */
+.shot img.on-paper { background: #fcfbf8; }

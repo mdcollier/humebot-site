@@ -3,7 +3,7 @@
 This repository contains **only the public website of the Modern Philosophy Reading Desk** (published as the HumeBot
 project website until November 2026; the repository keeps its original name and address). It is a small static site:
 - HTML and CSS only, with one inline SVG diagram in two layouts;
-- no build step, framework or scripts on the site; `tools/harness_diagram.py` (standard-library Python, run by hand) regenerates the diagram's SVG files in `assets/diagram/`; the six PDF reports in `reports/` are built by hand from their Markdown sources with `tools/reports/build_reports.py` (Python with `markdown`, `pypdf` and Playwright's Chrome);
+- no build step, framework or scripts on the site; `tools/harness_diagram_current.py` (standard-library Python, run by hand) generates the current HumeBot diagram inlined in `how-it-works.html`, and `tools/harness_diagram.py` regenerated the November 2026 diagram kept in `assets/diagram/`; the six PDF reports in `reports/` are built by hand from their Markdown sources with `tools/reports/build_reports.py` (Python with `markdown`, `pypdf` and Playwright's Chrome);
 - no analytics, cookies or forms.
 
 Open `index.html` locally to preview it, or serve the directory with any static file server.
@@ -28,24 +28,28 @@ repository is copied here wholesale.
   the project record. Accurate acknowledgments of computational resources and institutional access arrangements are
   appropriate. It uses no University names, marks or logos beyond plain reference.
 
-## Structure (Version 3)
+## Structure (Version 4)
 
 | file | purpose |
 |---|---|
-| `index.html` | Overview: the research question, the governing principle, the two ideas that organize the research, the two research programmes, status |
-| `reading-desk.html` | Reading Desk: the educational conception of the environment, the six-philosopher collection, the instructor's role, status |
-| `how-it-works.html` | HumeBot: the continuing research programme, the normative harness (Enquiry I–IX) and its diagram, findings and research status |
-| `demo.html`, `demo-transcript.html` | Demonstration: the HumeBot Demonstration film of November 2026, its captions and descriptive transcript |
+| `index.html` | Overview: the research question, the governing principle, the two ideas that organize the research, the two research programmes, the research in practice, status |
+| `reading-desk.html` | Reading Desk: an illustrated account of the environment's principal features, with screenshots of the development application, privacy commitments and status |
+| `how-it-works.html` | HumeBot: the original research programme, what it investigates, the normative harness and its current diagram, principal findings, research status |
+| `demo.html` | Demonstrations: the Modern Philosophy Reading Desk demonstration (December 2026) and the HumeBot Demonstration (November 2026) |
+| `reading-desk-demo-transcript.html`, `demo-transcript.html` | Descriptive transcripts of the two films |
 | `demo-details.html` | About the HumeBot Demonstration film, with the 8 November recording of the development build |
 | `reports.html` | Research: the two programmes, findings, four areas of Reading Desk research, the six HumeBot Research Reports with dated notes |
-| `report-notes.html` | Editorial notes on the six HumeBot Research Reports |
+| `report-notes.html` | Editorial notes on the six HumeBot Research Reports, with the November 2026 harness diagram |
 | `sources.html` | Scholarly texts and sources: editions, copies and page-image sources of the course's works |
 | `readiness.html` | Development and classroom readiness |
 | `reports/`, `tools/reports/` | The six HumeBot Research Reports (Version 1.0 PDFs, unchanged), their sources and the report builder |
 | `open-weight-research.html` | Open-Weight Model Research, a dated research record, linked from HumeBot and Research |
 | `about.html`, `evidence.html`, `status.html`, `university-it.html` | Superseded-page notices |
+| `assets/reading-desk-demo/` | The Reading Desk demonstration film, its captions and poster |
+| `assets/screenshots/reading-desk/` | Screenshots of the development application on the Reading Desk page, synthetic data only |
 | `assets/demo-v1/`, `assets/demo/` | The HumeBot Demonstration film and the 8 November recording |
-| `assets/diagram/`, `tools/harness_diagram.py` | The harness diagram and the script that regenerates it |
+| `assets/diagram/`, `tools/harness_diagram.py` | The harness diagram as published in November 2026 and the script that generated it |
+| `tools/harness_diagram_current.py` | The script that generates the current HumeBot diagram |
 
 ## History
 
@@ -63,5 +67,11 @@ repository is copied here wholesale.
 - **2026-11-30 (V3).** The site becomes the website of the Modern Philosophy Reading Desk: Overview, Reading Desk,
   HumeBot, Demonstration and Research, with supporting pages for sources, editorial notes and readiness. HumeBot is kept
   as a continuing research programme, and the HumeBot Demonstration film is retained.
+
+- **2026-12-01 (Version 4).** The Reading Desk demonstration added, and the Demonstration page renamed
+  Demonstrations, presenting both films; the Reading Desk page rewritten as an illustrated account of the environment's
+  features; the HumeBot page streamlined, with a current diagram of the research architecture (the November 2026 diagram
+  is kept in the editorial notes); the Overview's demonstration section replaced by a short introduction to the two films;
+  the planned Spring 2027 introduction recorded on the Overview, Reading Desk and readiness pages.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

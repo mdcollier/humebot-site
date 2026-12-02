@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Reading Desk — Modern Philosophy Reading Desk</title>
-  <meta name="description" content="The Modern Philosophy Reading Desk: an environment for philosophical reading and independent inquiry in a course on six modern philosophers. How it is meant to be used, and where its development stands.">
+  <meta name="description" content="The Modern Philosophy Reading Desk: an illustrated account of the environment for philosophical reading and independent inquiry in a course on six modern philosophers, and where its development stands.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/reading-desk.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -20,7 +20,7 @@
           <li><a href="index.html">Overview</a></li>
           <li><a href="reading-desk.html" aria-current="page">Reading Desk</a></li>
           <li><a href="how-it-works.html">HumeBot</a></li>
-          <li><a href="demo.html">Demonstration</a></li>
+          <li><a href="demo.html">Demonstrations</a></li>
           <li><a href="reports.html">Research</a></li>
         </ul>
       </nav>
@@ -33,97 +33,127 @@
       <h1>The Reading Desk</h1>
       <p class="subtitle">An environment for philosophical reading and independent inquiry</p>
       <p class="intro">The Modern Philosophy Reading Desk is designed around what students of philosophy actually do: read closely, reconstruct arguments, ask questions, weigh interpretations and form judgments of their own. It begins with the primary texts and not with a chatbot.</p>
-      <p class="intro">This page describes how the environment is meant to be used. It is a development application, and no student has yet used it.</p>
+      <figure class="shot narrow">
+        <a href="assets/screenshots/reading-desk/rd-philosophers.jpg"><img src="assets/screenshots/reading-desk/rd-philosophers.jpg" width="1500" height="1721" alt="The Reading Desk's Philosophers page: portraits of Thomas Hobbes, John Locke, George Berkeley, Francis Hutcheson, David Hume and John Stuart Mill, each with dates and a named philosophy bot beneath (HobbesBot, LockeBot, BerkeleyBot, HutchesonBot, HumeBot, MillBot)."></a>
+        <figcaption>The six philosophers and their associated philosophy bots in the Modern Philosophy Reading Desk.</figcaption>
+      </figure>
+      <p class="small shots-note">The application images on this page show the development version of the Reading Desk with an illustrative demonstration course and illustrative student contributions.</p>
     </div>
 
-    <section id="collection" class="activity" aria-labelledby="collection-h">
-      <header>
-        <h2 id="collection-h">Six philosophers, one course</h2>
-        <p class="serves">The teaching collection</p>
-      </header>
-      <div class="body">
-        <p>The readings have been selected and organized for an undergraduate course in modern philosophy: Hobbes on the passions and the state of nature, Locke on personal identity, property and toleration, Berkeley's <cite>Principles</cite> and Third Dialogue, Hutcheson on beauty and virtue, Hume on induction, morals and religion, and Mill on utility and liberty.</p>
-        <p>Each reading text is based on a transcription of a historical printing, with its edition and source recorded. Where a reading text departs from the printing, by correcting a misprint or adopting an author's amendment, the departure is recorded. <a href="sources.html">Scholarly texts and sources</a></p>
+    <section id="collection" aria-labelledby="collection-h">
+      <div class="activity">
+        <header>
+          <h2 id="collection-h">The modern philosophy course</h2>
+        </header>
+        <div class="body">
+          <p>The Reading Desk contains the assigned primary texts of an undergraduate course in modern philosophy, covering Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill. Readings are organized by the instructor, with documented historical editions and editorial sources. <a href="sources.html">Scholarly texts and sources</a></p>
+        </div>
       </div>
+      <figure class="shot">
+        <a href="assets/screenshots/reading-desk/rd-course-home.png"><img src="assets/screenshots/reading-desk/rd-course-home.png" width="1440" height="810" loading="lazy" alt="The course home of Modern Philosophy: 25 modules in three parts (Epistemology and Metaphysics, Value Theory, Political Theory), with the first modules of Part I and their assigned readings from Locke and Berkeley."></a>
+        <figcaption>The course home: three parts, each made of modules with their assigned readings.</figcaption>
+      </figure>
     </section>
 
-    <section id="read" class="activity" aria-labelledby="read-h">
-      <header>
-        <h2 id="read-h">Reading first</h2>
-        <p class="serves">The student's own work</p>
-      </header>
-      <div class="body">
-        <p>A student opens the assigned text, reads it, marks what is puzzling and writes private notes beside particular passages. Questions form in the reading.</p>
-        <p>The environment encourages students to engage with the primary text before consulting an AI explanation. This sequence is encouraged rather than compulsory, and students may consult an explanation at any point. Access to philosophical assistance does not depend on completing a prescribed activity or recording evidence of prior reading.</p>
+    <section id="read" aria-labelledby="read-h">
+      <div class="activity">
+        <header>
+          <h2 id="read-h">Reading, annotation and questions</h2>
+        </header>
+        <div class="body">
+          <p>Each reading opens in a reader that keeps the primary text in its context, paragraph by paragraph, with the page references of its historical edition. Students can select a passage, write private notes beside it and formulate philosophical questions of their own, which stay connected to the passage and can be found there again.</p>
+          <p>The environment encourages students to engage with the primary texts before consulting AI assistance, but it does not enforce a compulsory sequence.</p>
+        </div>
       </div>
+      <figure class="shot">
+        <a href="assets/screenshots/reading-desk/rd-reader-note.png"><img src="assets/screenshots/reading-desk/rd-reader-note.png" width="1152" height="648" loading="lazy" alt="The reader at Hume's Enquiry, paragraph 7.26, with the words &ldquo;we have no idea of connexion or power at all, and that these words are absolutely without any meaning&rdquo; highlighted. Beside the text, the private notes panel shows a saved note on those words: &ldquo;If Hume denies that we have an idea of power, how can he define a cause?&rdquo;"></a>
+        <figcaption>A passage of Hume's <cite>Enquiry</cite> (EHU 7.26) with a private note beside it.</figcaption>
+      </figure>
     </section>
 
-    <section id="examine" class="activity" aria-labelledby="examine-h">
-      <header>
-        <h2 id="examine-h">A question and an explanation</h2>
-        <p class="serves">Substantive assistance</p>
-      </header>
-      <div class="body">
-        <p>Suppose a student reading Hume's <cite>Enquiry</cite> stops at the claim that all reasoning about matters of fact rests on cause and effect, and wonders: do we have reason to believe the sun will rise tomorrow?</p>
-        <p>In the intended design, the student puts the question in their own words and receives a substantive philosophical explanation rather than merely a hint. Claims about Hume's position are supported by textual evidence that the student can open and examine in context. General philosophical knowledge may inform the explanation, but it does not count as textual evidence for a claim about Hume's position. The explanation is offered for critical examination. Does the evidence support the interpretation? Is there another way to understand the argument?</p>
-        <p class="caution">An exact quotation does not make an interpretation sound, and a clear explanation is not yet the student's understanding.</p>
-        <p>At present such explanations exist only in a research system for part of Hume's <cite>Enquiry</cite>. No AI system has been qualified to answer students' questions.</p>
+    <section id="explanations" aria-labelledby="explanations-h">
+      <div class="activity">
+        <header>
+          <h2 id="explanations-h">Philosophy bots and textual evidence</h2>
+        </header>
+        <div class="body">
+          <p>The Reading Desk brings together philosophy bots designed to explain the arguments of particular philosophers, drawing on their primary texts. Their purpose is to provide substantive philosophical assistance while enabling students to examine the textual evidence supporting an interpretation.</p>
+          <p>Readers can open cited passages in their textual context and examine the reasons offered in support of an interpretation.</p>
+          <p class="caution">Accurate quotation and citation do not establish that an interpretation is reliable. Whether the evidence supports it remains for the reader to judge.</p>
+          <p>The example below is a recorded HumeBot research answer, shown as the application presents it, with the evidence for one of its statements open beside it.</p>
+        </div>
       </div>
+      <figure class="shot">
+        <a href="assets/screenshots/reading-desk/rd-explanation-evidence.png"><img src="assets/screenshots/reading-desk/rd-explanation-evidence.png" width="1280" height="995" loading="lazy" alt="A recorded HumeBot answer, labelled &ldquo;HumeBot, recorded answer: a research example, not approved for classroom use&rdquo;. Its research question asks whether Hume's conclusion that we have no idea of connexion or power is his settled verdict or a stage in the argument. On the left, the answer's sentences with their paragraph citations; on the right, Textual Support for sentence 1 shows EHU 7.27 with the cited words underlined in Hume's paragraph."></a>
+        <figcaption>A HumeBot explanation with its supporting textual evidence displayed alongside it. The reader can examine the cited words in Hume's text.</figcaption>
+      </figure>
     </section>
 
-    <section id="discuss" class="activity" aria-labelledby="discuss-h">
-      <header>
-        <h2 id="discuss-h">Judgment and discussion</h2>
-        <p class="serves">Independent judgment</p>
-      </header>
-      <div class="body">
-        <p>Understanding what Hume argued is not the same as deciding whether he was right. Philosophical education involves both. Students can bring their questions and interpretations into discussion with classmates and the instructor, examining competing readings and arguments in relation to the passages at issue.</p>
-        <p>Learning from a good explanation is not a failure of independence. What matters is how the student examines the reasons and evidence it offers and develops a philosophical judgment of their own.</p>
+    <section id="discuss" aria-labelledby="discuss-h">
+      <div class="activity">
+        <header>
+          <h2 id="discuss-h">Philosophical discussion</h2>
+        </header>
+        <div class="body">
+          <p>Discussion takes place around particular passages and questions. Students may deliberately share contributions with classmates and the instructor, making their interpretations available for examination and reply.</p>
+        </div>
       </div>
+      <figure class="shot">
+        <a href="assets/screenshots/reading-desk/rd-discussion.png"><img src="assets/screenshots/reading-desk/rd-discussion.png" width="1154" height="800" loading="lazy" alt="A passage of Hume's Enquiry, paragraph 7.9, with &ldquo;we are every moment conscious of internal power&rdquo; selected. Beside it, the passage's course discussion: an objection that lifting something heavy seems to be an experience of exerting power, and a classmate's reply asking whether the feeling of effort is the same thing as experiencing the power that produces the movement."></a>
+        <figcaption>A passage beside its course discussion: an objection and a classmate's reply.</figcaption>
+      </figure>
     </section>
 
-    <section id="notebook" class="activity" aria-labelledby="notebook-h">
-      <header>
-        <h2 id="notebook-h">Across a course</h2>
-        <p class="serves">Cumulative work</p>
-      </header>
-      <div class="body">
-        <p>Philosophical understanding can develop across a course, as students return to earlier questions, encounter new arguments and reconsider their judgments. A private Philosophy Notebook lets a student keep notes, questions and passages together, return to an earlier thought, connect one reading with another and revise a judgment.</p>
-        <p>The Reading Desk supports philosophical reading and inquiry rather than the production of assessed papers. Students may draw on their accumulated notes, questions and reflections when undertaking their course assignments, but the organization and writing of their papers remain their own intellectual work.</p>
+    <section id="notebook" aria-labelledby="notebook-h">
+      <div class="activity">
+        <header>
+          <h2 id="notebook-h">The Philosophy Notebook</h2>
+        </header>
+        <div class="body">
+          <p>The Philosophy Notebook brings together a student's selected notes, questions, passages and reflections across the course. It provides a private intellectual record that students can revisit, connect and develop as their philosophical understanding changes.</p>
+          <p>Entries are kept by the course's parts, each with its source: a passage of a primary text, the student's own note, or an AI-generated statement identified as such. Students can revisit their earlier thinking, connect ideas across philosophers and draw upon their accumulated work as a basis for their own independent philosophical writing.</p>
+          <p>The Reading Desk does not outline, organize or draft assessed papers, and it does not synthesize a student's work for them.</p>
+        </div>
       </div>
+      <figure class="shot narrow">
+        <a href="assets/screenshots/reading-desk/rd-notebook.png"><img src="assets/screenshots/reading-desk/rd-notebook.png" width="1152" height="1212" loading="lazy" alt="My notebook: private, organized by the course's three parts. Entries: the question &ldquo;Does Hume deny that causal powers exist, or only that we have an idea of them?&rdquo;, sourced to an AI-generated statement by HumeBot; the question &ldquo;Is Hume denying that anything really causes anything else?&rdquo;, sourced to the student's note on EHU 7.26; and a question comparing Berkeley's distinction between passive ideas and active minds with Hume's account of power."></a>
+        <figcaption>A Philosophy Notebook with entries on Hume and Berkeley, each with its source.</figcaption>
+      </figure>
     </section>
 
-    <section id="teaching" class="activity" aria-labelledby="teaching-h">
-      <header>
-        <h2 id="teaching-h">The instructor's role</h2>
-        <p class="serves">Curricular authority</p>
-      </header>
-      <div class="body">
-        <p>The instructor chooses the readings, orders the course, writes the teaching materials and leads discussion. Instructor materials are kept distinct from AI-generated interpretations, and an instructor's authority over the course is not a claim to be right about every reading.</p>
-        <p>The instructor's ordinary view does not include a named history of students' reading, private notes or questions. Students decide which parts of their intellectual work they wish to share.</p>
-        <p>A private exchange with an AI system may be examined only if the student submits it for review, or through a separately authorized, purpose-limited and logged institutional audit. Neither form of access itself authorizes the use of the exchange for research or model training.</p>
+    <section id="teaching" aria-labelledby="teaching-h">
+      <div class="activity">
+        <header>
+          <h2 id="teaching-h">Instructor materials</h2>
+        </header>
+        <div class="body">
+          <p>Instructors can organize readings and introduce their own philosophical materials, including lecture notes, interpretations and argument reconstructions. These materials become resources for students' inquiries and can themselves be examined, questioned and discussed.</p>
+          <p>Instructor materials are identified as the instructor's own and remain distinct from AI-generated explanations.</p>
+        </div>
       </div>
+      <figure class="shot narrow">
+        <a href="assets/screenshots/reading-desk/rd-reconstruction.png"><img src="assets/screenshots/reading-desk/rd-reconstruction.png" width="780" height="878" loading="lazy" alt="The instructor's reconstruction as students see it, headed &ldquo;Instructor's reconstruction — a proposed starting point, open to challenge&rdquo;: &ldquo;Hume's negative argument concerning induction&rdquo; by Demo Instructor, labelled as instructor-authored, offered for examination and criticism, and not a quotation from Hume. Two inferences side by side. First inference: A1, &ldquo;The sun has always risen in the past&rdquo;; A2, a missing premise, with the proposal &ldquo;The laws of nature are uniform&rdquo;; A3, &ldquo;Therefore, the sun will rise tomorrow.&rdquo; Second inference: B1, &ldquo;Nature has always been uniform in the past&rdquo;; B2, a missing premise, with the same proposed assumption; B3, &ldquo;Therefore, nature will be uniform in the future.&rdquo; Each line has links to respond to it or to write a private note on it."></a>
+        <figcaption>An instructor's reconstruction of Hume's negative argument concerning induction, as students see it. Each line can be questioned, discussed or given a private note.</figcaption>
+      </figure>
     </section>
 
     <section id="aims" aria-labelledby="aims-h">
-      <h2 id="aims-h">What the design is for</h2>
-      <p>Producing good philosophical work, engaging in worthwhile philosophical inquiry and developing lasting philosophical abilities are related but distinct educational achievements.</p>
-      <p>The Reading Desk is designed to support students' own intellectual activity and the development of their philosophical understanding and judgment. Philosophical inquiry is also worth undertaking for its own sake, independently of its contribution to later performance.</p>
-      <p>Whether the environment achieves these educational aims remains an open research question. <a class="more" href="reports.html">The research programme</a></p>
+      <h2 id="aims-h">Educational purpose and intellectual privacy</h2>
+      <p>The Reading Desk is designed to support students' own philosophical inquiry and the development of their understanding and judgment. Producing good philosophical work, engaging in worthwhile inquiry and developing lasting philosophical abilities are distinct educational achievements. Philosophical inquiry is also worth undertaking for its own sake.</p>
+      <p>Private notes, questions and named reading histories are not routinely available to instructors. Students decide which parts of their intellectual work to share. <a href="readiness.html#boundaries">Privacy and access provisions</a></p>
     </section>
 
     <section id="demonstration" class="invite" aria-labelledby="demonstration-h">
-      <h2 id="demonstration-h">Demonstration</h2>
-      <p>A demonstration of the Reading Desk is in preparation. An earlier film follows a synthetic student's question about Hume's problem of induction through HumeBot's textually accountable explanation.</p>
-      <p><a class="cta" href="demo.html">View the demonstration</a></p>
+      <h2 id="demonstration-h">The Reading Desk demonstration</h2>
+      <p>A film of 4 minutes 44 seconds follows a student's inquiry into Hume's account of causation through the environment described on this page.</p>
+      <p><a class="cta" href="demo.html#reading-desk-film">Watch the demonstration</a></p>
     </section>
 
         <div class="closing">
       <section id="status" aria-labelledby="status-h">
         <h2 id="status-h">Development status</h2>
-        <p>The Reading Desk's reading and teaching environment has been implemented and tested as software, using a synthetic course.</p>
-        <p>Further research will investigate the quality of AI-generated philosophical explanations and the educational value of the integrated environment.</p>
-        <p>No students have yet used the Reading Desk, no AI answering system is qualified for student use, and classroom use has not been authorized. Educational effectiveness has not yet been studied.</p>
+        <p>The reading, annotation, discussion, notebook and teaching environment has been implemented and tested as software using a demonstration course. We plan to introduce the Modern Philosophy Reading Desk in Spring 2027 at the University of Minnesota Morris, in Philosophy 3151: History of Modern Philosophy.</p>
+        <p>Classroom deployment and AI answering remain subject to the necessary institutional approvals and scholarly qualification. The educational effectiveness of the environment has not yet been studied.</p>
       </section>
       <section id="further" aria-labelledby="further-h">
         <h2 id="further-h">Further information</h2>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HumeBot — Modern Philosophy Reading Desk</title>
-  <meta name="description" content="HumeBot is the project's research programme on the epistemic and computational foundations of philosophical answering: answering architecture, evidence selection and deterministic verification, open-weight models, reproducibility, comparisons with frontier models and efficiency.">
+  <meta name="description" content="HumeBot is the project's original research programme on AI-generated interpretations of a historical philosophical text: answering architecture, textual accountability and interpretive evaluation, language models and adaptation, reproducibility and efficiency, and its principal findings.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/how-it-works.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -20,7 +20,7 @@
           <li><a href="index.html">Overview</a></li>
           <li><a href="reading-desk.html">Reading Desk</a></li>
           <li><a href="how-it-works.html" aria-current="page">HumeBot</a></li>
-          <li><a href="demo.html">Demonstration</a></li>
+          <li><a href="demo.html">Demonstrations</a></li>
           <li><a href="reports.html">Research</a></li>
         </ul>
       </nav>
@@ -32,63 +32,38 @@
     <p class="kicker">Research programme</p>
     <h1>HumeBot</h1>
     <p class="lede"><strong>What does an AI-generated interpretation of a historical philosophical text owe to the text?</strong></p>
-    <p>HumeBot began the project in 2026 as an AI system for explaining Hume's <cite>Enquiry concerning Human Understanding</cite>. It continues as a distinct research programme, working with a controlled text of Sections I–IX of the <cite>Enquiry</cite>.</p>
-    <p>Its design is informed by the scholarly norms of historical philosophy. Claims about Hume's position must be answerable to his text, and quotations and citations must be accurate. Whether the resulting interpretation adequately represents Hume's arguments is a further question requiring philosophical evaluation.</p>
+    <p>HumeBot is the project's original research programme. It investigates AI-generated historical-philosophical interpretations through a controlled corpus of Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>.</p>
+    <p>Its design follows the scholarly norms of historical philosophy. Claims about Hume's position must answer to his text, and quotations and citations must be accurate: this is textual accountability. Whether an interpretation adequately represents Hume's arguments is a further question, of interpretive adequacy, which requires philosophical evaluation.</p>
+    <p>HumeBot provides a concentrated research environment for investigating philosophical answering. The <a href="reading-desk.html">Modern Philosophy Reading Desk</a> extends the investigation to the educational role of substantive assistance across a course covering six philosophers. HumeBot's architecture is not presented as the settled answering architecture for all six.</p>
 
     <section id="objectives" aria-labelledby="objectives-h">
       <h2 id="objectives-h">What HumeBot investigates</h2>
       <ul>
-        <li><strong>Philosophical answering architecture:</strong> how an AI system should analyse a philosophical question, gather evidence and compose an explanation.</li>
-        <li><strong>Evidence selection and deterministic verification:</strong> which passages an explanation should rest on, and how software can check its quotations and citations.</li>
-        <li><strong>Open-weight language models:</strong> models whose weights can be downloaded, held fixed and run in controlled research environments, enabling more systematic investigation of model behaviour.</li>
-        <li><strong>Post-training and philosopher-specific adaptation:</strong> whether a model could be adapted to the norms of reading a particular philosopher's texts.</li>
-        <li><strong>Experimental reproducibility:</strong> fixed configurations, recorded inputs and repeatable runs.</li>
-        <li><strong>Comparisons with proprietary frontier models:</strong> how the performance of open-weight research configurations compares with that of leading proprietary models.</li>
-        <li><strong>Computational efficiency and local inference:</strong> the costs, resource requirements and practical feasibility of running philosophical answering systems independently.</li>
+        <li><strong>Philosophical answering architecture:</strong> question analysis, evidence selection and substantive philosophical explanation (<a href="reports.html#deployment">HumeBot Research Report 1</a>).</li>
+        <li><strong>Textual accountability and interpretive evaluation:</strong> deterministic quotation and citation verification, evidential adequacy and philosophical reliability (<a href="reports.html#evaluation">Report 5</a>).</li>
+        <li><strong>Language models and adaptation:</strong> open-weight models, proprietary frontier-model comparisons and philosopher-specific post-training (<a href="reports.html#models">Report 4</a>; <a href="open-weight-research.html">open-weight model research</a>).</li>
+        <li><strong>Reproducibility and computational efficiency:</strong> controlled configurations, repeatable experiments, research computing, resource requirements and local inference (<a href="reports.html#models">Report 4</a>).</li>
       </ul>
-    </section>
-
-    <section id="relationship" aria-labelledby="relationship-h">
-      <h2 id="relationship-h">HumeBot and the Reading Desk</h2>
-      <p>The two programmes are complementary. The <a href="reading-desk.html">Modern Philosophy Reading Desk</a> investigates AI-assisted philosophical reading, interpretation, teaching and independent inquiry across six philosophers. HumeBot provides a concentrated research setting for investigating the epistemic and computational foundations of philosophical answering, including open-weight models.</p>
-      <p>HumeBot's recorded answers appear in the Reading Desk only in synthetic demonstrations, as research examples to be read critically. No AI system answers students' questions in the Reading Desk, and HumeBot's architecture is not presented as the settled answering architecture for the Desk's six philosophers: how philosophical answering should work across them is a subject of ongoing research.</p>
-    </section>
-
-    <section id="demonstration" aria-labelledby="demonstration-h">
-      <h2 id="demonstration-h">The HumeBot Demonstration</h2>
-      <p>The original HumeBot demonstration follows a synthetic student's question about Hume's problem of induction, illustrating how an AI-generated philosophical explanation can be made answerable to Hume's text.</p>
-      <p class="small"><em><strong>Historical context.</strong> Produced in November 2026, the film combines experimental capabilities implemented at the time with proposed pedagogical designs, some of which have subsequently changed or were not implemented. The AI explanation is a recorded research answer, and the student interaction is synthetic. The film documents the earlier research rather than the current Reading Desk application.</em></p>
-      <figure class="video">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_poster.jpg" aria-label="The HumeBot Demonstration (November 2026)">
-          <source src="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4" type="video/mp4">
-          <track kind="captions" src="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_captions.vtt" srclang="en" label="English captions" default>
-          <p>Your browser cannot play this video. <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4">Open the narrated MP4</a> or read the <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_descriptive_transcript.md">descriptive transcript</a>.</p>
-        </video>
-      </figure>
-      <p class="small demo-links"><a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13.mp4">Narrated MP4 (6:29)</a> · <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_descriptive_transcript.md">Descriptive transcript (Markdown)</a> · <a href="assets/demo-v1/HumeBot_Demo_V1_2026-11-13_captions.srt">Captions (SRT)</a> · <a href="demo-details.html">About the film: its recorded answers, synthetic participants and feature status</a></p>
-      <p class="small">Its subject is textual grounding, transparency, verification and interpretive accountability in philosophical answering. A demonstration of the Reading Desk is in preparation (<a href="demo.html">Demonstration</a>).</p>
     </section>
 
     <section id="harness" aria-labelledby="harness-h">
       <h2 id="harness-h">The normative harness</h2>
-      <p>For Sections I–IX of the <cite>Enquiry</cite>, HumeBot uses three stages:</p>
+      <p>For Sections I–IX of the <cite>Enquiry</cite>, HumeBot works in three stages:</p>
       <ol class="questions">
-        <li><strong>Analyze.</strong> Identify what an explanation must address: the arguments, distinctions, and qualifications at stake.</li>
-        <li><strong>Select evidence.</strong> Identify and select passages intended to support the explanation, from HumeBot's corpus, a controlled transcription of Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite> from the 1777 printing, checked against images of its pages.</li>
-        <li><strong>Explain.</strong> Reconstruct the argument using the selected passages.</li>
+        <li><strong>Analyze</strong> the philosophical question.</li>
+        <li><strong>Select</strong> passages intended to support the explanation.</li>
+        <li><strong>Generate</strong> the philosophical explanation.</li>
       </ol>
-      <p>The software builds quotations from the controlled text, never from the model's memory, and checks every citation. Answers that fail verification are withheld.</p>
-      <p>Together, these requirements form HumeBot's <strong>normative harness</strong>: software surrounding the language model that enforces rules for textual evidence and the presentation of interpretations. Quotations attributed to Hume must come from the controlled text; citations must resolve to their correct locations; and the model's interpretation must remain distinct from Hume's words.</p>
-      <p>These checks do not establish that an interpretation is correct, or that the passages selected are adequate to it. The language model generates the philosophical interpretation. The harness enforces specified requirements governing its textual evidence, quotations and citations.</p>
+      <p>The normative harness is software surrounding the language model that enforces specified requirements for textual evidence, quotations, citations and the presentation of interpretations. Quotations are constructed from a controlled text rather than generated from model memory. The system checks the required textual correspondence and citation locations, and answers that fail verification are withheld, within the documented scope of the investigated research system. The language model generates the interpretation; the harness does not guarantee its philosophical adequacy.</p>
 
       <figure class="harness-fig" aria-labelledby="harness-cap">
         <div class="landscape">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 540" role="img" aria-labelledby="hb-title hb-desc">
-          <title id="hb-title">HumeBot: an AI model inside a normative harness</title>
-          <desc id="hb-desc">A student question enters HumeBot's normative harness. Inside, the AI model analyzes the question, selects evidence and explains; Hume's verified text supplies the evidence to the selection stage only; the software rules of the harness govern the evidence, the citations, the structure of the response and its verification. The answer leaves the harness only through a verification seal, to the Reading Desk, which shows Hume's text beside HumeBot's explanation. The instructor's dashed arrow ends at the harness boundary: course guidance and evidence inspection, not an input to the model. Instructor lectures and notes are not supplied to the generation model.</desc>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" role="img" aria-labelledby="hc-title hc-desc">
+          <title id="hc-title">HumeBot's research architecture: an AI model inside a normative harness</title>
+          <desc id="hc-desc">A philosophical question enters HumeBot's normative harness. Inside, the AI model analyzes the question, selects evidence and explains; the controlled Hume corpus (Enquiry I to IX, 1777 edition) supplies the evidence to the selection stage only; the software rules of the harness govern the evidence, the citations, the structure of the response and its verification. The answer leaves the harness only through textual verification of its quotations and citations, which does not validate the interpretation. The result is a research explanation with verified quotations and citations. A dashed arrow leads to its intended presentation in the Reading Desk, Hume's text beside the explanation; no answering system has been qualified for student use. The instructor's dashed arrow ends at the harness boundary: course guidance and authorized inspection of the evidence behind an answer, not an input to the model and not general access to students' private exchanges.</desc>
           <defs>
-              <marker id="head-l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-acc-f"/></marker>
-              <marker id="head-gold-l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-gold-f"/></marker>
+              <marker id="head-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-acc-f"/></marker>
+              <marker id="head-gold-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-gold-f"/></marker>
             </defs>
             <style>
             .hbd-paper { fill: var(--paper, #fcfbf8); }
@@ -112,54 +87,61 @@
             .hbd-govern { fill: none; stroke-width: 2.5; stroke-dasharray: 7 6; }
             .hbd-frame { fill: none; stroke-width: 3.5; }
             .hbd-frame-in { fill: none; stroke-width: 1.2; }
+          
+            .hbd-dash { fill: none; stroke-width: 2.5; stroke-dasharray: 8 6; }
+            .hbd-mask { fill: var(--paper, #fcfbf8); }
           </style>
-          <rect x="30" y="234" width="200" height="72" rx="36.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
-          <text x="130.0" y="276.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Student question</text>
-          <path d="M232 270 L276 270" class="hbd-flow hbd-acc-s" marker-end="url(#head-l)"/>
-          <rect x="280" y="110" width="520" height="400" rx="22" class="hbd-frame hbd-acc-s"/>
-          <rect x="287" y="117" width="506" height="386" rx="16" class="hbd-frame-in hbd-acc-s"/>
-          <text x="304" y="150" class="hbd-serif hbd-t-title hbd-ink" text-anchor="start" >HumeBot's normative harness</text>
-          <text x="540.0" y="490" class="hbd-t-rule hbd-muted" text-anchor="middle" >software rules: evidence · citations · structure · verification</text>
-          <circle cx="380" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
-          <text x="380" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >1</text>
-          <text x="380" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Analyze</text>
-          <path d="M424 270 L496 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-l)"/>
-          <circle cx="540" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
-          <text x="540" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >2</text>
-          <text x="540" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Select evidence</text>
-          <path d="M584 270 L656 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-l)"/>
-          <circle cx="700" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
-          <text x="700" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >3</text>
-          <text x="700" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Explain</text>
-          <rect x="440" y="384" width="200" height="72" rx="4" class="hbd-panel hbd-gold-s" stroke-width="2.5"/>
-          <line x1="454" y1="388" x2="454" y2="452" class="hbd-gold-s" stroke-width="2"/>
-          <text x="547.0" y="418.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Hume's verified text</text>
-          <text x="547.0" y="438.0" class="hbd-t-small hbd-muted" text-anchor="middle" >Enquiry, 1777 edition</text>
-          <path d="M540 382 L540 316" class="hbd-flow-thin hbd-gold-s" marker-end="url(#head-gold-l)"/>
-          <path d="M742 270 L772 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-l)"/>
-          <circle cx="800" cy="270" r="24" class="hbd-paper hbd-acc-s" stroke-width="3"/>
-          <path d="M789 271 L797 279 L812 262" fill="none" class="hbd-acc-s" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M826 270 L874 270" class="hbd-flow hbd-acc-s" marker-end="url(#head-l)"/>
-          <rect x="878" y="170" width="180" height="200" rx="10" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
-          <text x="968.0" y="200" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Reading Desk</text>
-          <rect x="892" y="216" width="152" height="56.0" rx="6" class="hbd-panel hbd-rule-s" stroke-width="1.5"/>
-          <text x="968.0" y="249.0" class="hbd-t-stage hbd-ink" text-anchor="middle" >Hume's text</text>
-          <rect x="892" y="286.0" width="152" height="56.0" rx="6" class="hbd-panel hbd-rule-s" stroke-width="1.5"/>
-          <text x="968.0" y="310.0" class="hbd-t-stage hbd-ink" text-anchor="middle" >HumeBot's</text>
-          <text x="968.0" y="330.0" class="hbd-t-stage hbd-ink" text-anchor="middle" >explanation</text>
-          <rect x="390" y="12" width="190" height="56" rx="28.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
-          <text x="485.0" y="46.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Instructor</text>
-          <path d="M485 70 L485 106" class="hbd-govern hbd-gold-s" marker-end="url(#head-gold-l)"/>
-          <text x="502" y="94" class="hbd-t-small hbd-muted" text-anchor="start" >Course guidance · Evidence inspection</text>
+          <rect x="16" y="234" width="236" height="72" rx="36.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
+          <text x="134.0" y="276.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Philosophical question</text>
+          <path d="M254 270 L286 270" class="hbd-flow hbd-acc-s" marker-end="url(#head-c)"/>
+          <rect x="290" y="110" width="520" height="400" rx="22" class="hbd-frame hbd-acc-s"/>
+          <rect x="297" y="117" width="506" height="386" rx="16" class="hbd-frame-in hbd-acc-s"/>
+          <text x="314" y="150" class="hbd-serif hbd-t-title hbd-ink" text-anchor="start" >HumeBot's normative harness</text>
+          <text x="550.0" y="490" class="hbd-t-rule hbd-muted" text-anchor="middle" >software rules: evidence · citations · structure · verification</text>
+          <circle cx="390" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
+          <text x="390" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >1</text>
+          <text x="390" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Analyze</text>
+          <path d="M434 270 L506 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-c)"/>
+          <circle cx="550" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
+          <text x="550" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >2</text>
+          <text x="550" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Select evidence</text>
+          <path d="M594 270 L666 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-c)"/>
+          <circle cx="710" cy="270" r="40" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
+          <text x="710" y="278" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >3</text>
+          <text x="710" y="212" class="hbd-t-stage hbd-ink" text-anchor="middle" >Explain</text>
+          <rect x="430" y="384" width="240" height="72" rx="4" class="hbd-panel hbd-gold-s" stroke-width="2.5"/>
+          <line x1="444" y1="388" x2="444" y2="452" class="hbd-gold-s" stroke-width="2"/>
+          <text x="557.0" y="418.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Controlled Hume corpus</text>
+          <text x="557.0" y="438.0" class="hbd-t-small hbd-muted" text-anchor="middle" >Enquiry I–IX · 1777 edition</text>
+          <path d="M550 382 L550 316" class="hbd-flow-thin hbd-gold-s" marker-end="url(#head-gold-c)"/>
+          <path d="M752 270 L782 270" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-c)"/>
+          <circle cx="810" cy="270" r="24" class="hbd-paper hbd-acc-s" stroke-width="3"/>
+          <path d="M799 271 L807 279 L822 262" fill="none" class="hbd-acc-s" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="822" y="320" class="hbd-t-small hbd-muted" text-anchor="start" >Textual verification</text>
+          <path d="M836 270 L886 270" class="hbd-flow hbd-acc-s" marker-end="url(#head-c)"/>
+          <rect x="890" y="196" width="206" height="100" rx="10" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
+          <text x="993.0" y="228" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Research explanation</text>
+          <text x="993.0" y="252" class="hbd-t-small hbd-muted" text-anchor="middle" >verified quotations</text>
+          <text x="993.0" y="271" class="hbd-t-small hbd-muted" text-anchor="middle" >and citations</text>
+          <path d="M993 298 L993 356" class="hbd-dash hbd-acc-s" marker-end="url(#head-c)"/>
+          <rect x="890" y="360" width="206" height="128" rx="10" class="hbd-dash hbd-acc-s" stroke-width="2.5"/>
+          <text x="993.0" y="392" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Reading Desk</text>
+          <text x="993.0" y="416" class="hbd-t-small hbd-muted" text-anchor="middle" >intended presentation:</text>
+          <text x="993.0" y="435" class="hbd-t-small hbd-muted" text-anchor="middle" >Hume's text beside</text>
+          <text x="993.0" y="454" class="hbd-t-small hbd-muted" text-anchor="middle" >the explanation</text>
+          <rect x="400" y="12" width="190" height="56" rx="28.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
+          <text x="495.0" y="46.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Instructor</text>
+          <path d="M495 70 L495 106" class="hbd-govern hbd-gold-s" marker-end="url(#head-gold-c)"/>
+          <text x="512" y="94" class="hbd-t-small hbd-muted" text-anchor="start" >Course guidance · authorized evidence inspection</text>
           </svg>
         </div>
         <div class="portrait">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1010" role="img" aria-labelledby="hbp-title hbp-desc">
-          <title id="hbp-title">HumeBot: an AI model inside a normative harness</title>
-          <desc id="hbp-desc">A student question enters HumeBot's normative harness. Inside, the AI model analyzes the question, selects evidence and explains; Hume's verified text supplies the evidence to the selection stage only; the software rules of the harness govern the evidence, the citations, the structure of the response and its verification. The answer leaves the harness only through a verification seal, to the Reading Desk, which shows Hume's text beside HumeBot's explanation. The instructor's dashed arrow ends at the harness boundary: course guidance and evidence inspection, not an input to the model. Instructor lectures and notes are not supplied to the generation model.</desc>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1130" role="img" aria-labelledby="hcp-title hcp-desc">
+          <title id="hcp-title">HumeBot's research architecture: an AI model inside a normative harness</title>
+          <desc id="hcp-desc">A philosophical question enters HumeBot's normative harness. Inside, the AI model analyzes the question, selects evidence and explains; the controlled Hume corpus (Enquiry I to IX, 1777 edition) supplies the evidence to the selection stage only; the software rules of the harness govern the evidence, the citations, the structure of the response and its verification. The answer leaves the harness only through textual verification of its quotations and citations, which does not validate the interpretation. The result is a research explanation with verified quotations and citations. A dashed arrow leads to its intended presentation in the Reading Desk, Hume's text beside the explanation; no answering system has been qualified for student use. The instructor's dashed arrow ends at the harness boundary: course guidance and authorized inspection of the evidence behind an answer, not an input to the model and not general access to students' private exchanges.</desc>
           <defs>
-              <marker id="head-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-acc-f"/></marker>
-              <marker id="head-gold-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-gold-f"/></marker>
+              <marker id="head-cp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-acc-f"/></marker>
+              <marker id="head-gold-cp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="hbd-gold-f"/></marker>
             </defs>
             <style>
             .hbd-paper { fill: var(--paper, #fcfbf8); }
@@ -183,15 +165,18 @@
             .hbd-govern { fill: none; stroke-width: 2.5; stroke-dasharray: 7 6; }
             .hbd-frame { fill: none; stroke-width: 3.5; }
             .hbd-frame-in { fill: none; stroke-width: 1.2; }
+          
+            .hbd-dash { fill: none; stroke-width: 2.5; stroke-dasharray: 8 6; }
+            .hbd-mask { fill: var(--paper, #fcfbf8); }
           </style>
-          <rect x="40" y="30" width="240" height="72" rx="36.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
-          <text x="160.0" y="72.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Student question</text>
-          <path d="M160 104 L160 166" class="hbd-flow hbd-acc-s" marker-end="url(#head-p)"/>
-          <rect x="380" y="38" width="190" height="56" rx="28.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
-          <text x="475.0" y="72.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Instructor</text>
-          <path d="M475 96 L475 166" class="hbd-govern hbd-gold-s" marker-end="url(#head-gold-p)"/>
-          <text x="462" y="124" class="hbd-t-small hbd-muted" text-anchor="end" >Course guidance ·</text>
-          <text x="462" y="142" class="hbd-t-small hbd-muted" text-anchor="end" >Evidence inspection</text>
+          <rect x="30" y="30" width="262" height="72" rx="36.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
+          <text x="161.0" y="72.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Philosophical question</text>
+          <path d="M160 104 L160 166" class="hbd-flow hbd-acc-s" marker-end="url(#head-cp)"/>
+          <rect x="400" y="38" width="190" height="56" rx="28.0" class="hbd-paper hbd-acc-s" stroke-width="2"/>
+          <text x="495.0" y="72.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Instructor</text>
+          <path d="M495 96 L495 166" class="hbd-govern hbd-gold-s" marker-end="url(#head-gold-cp)"/>
+          <text x="482" y="124" class="hbd-t-small hbd-muted" text-anchor="end" >Course guidance ·</text>
+          <text x="482" y="142" class="hbd-t-small hbd-muted" text-anchor="end" >authorized evidence inspection</text>
           <rect x="40" y="170" width="560" height="560" rx="22" class="hbd-frame hbd-acc-s"/>
           <rect x="47" y="177" width="546" height="546" rx="16" class="hbd-frame-in hbd-acc-s"/>
           <text x="64" y="210" class="hbd-serif hbd-t-title hbd-ink" text-anchor="start" >HumeBot's normative harness</text>
@@ -201,70 +186,62 @@
           <text x="150" y="308" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >1</text>
           <text x="150" y="300" class="hbd-t-stage hbd-ink" text-anchor="middle" ></text>
           <text x="214" y="306" class="hbd-t-stage hbd-ink" text-anchor="start" >Analyze</text>
-          <path d="M150 346 L150 404" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-p)"/>
+          <path d="M150 346 L150 404" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-cp)"/>
           <circle cx="150" cy="450" r="42" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
           <text x="150" y="458" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >2</text>
           <text x="150" y="450" class="hbd-t-stage hbd-ink" text-anchor="middle" ></text>
           <text x="214" y="456" class="hbd-t-stage hbd-ink" text-anchor="start" >Select evidence</text>
-          <path d="M150 496 L150 554" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-p)"/>
+          <path d="M150 496 L150 554" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-cp)"/>
           <circle cx="150" cy="600" r="42" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
           <text x="150" y="608" class="hbd-serif hbd-t-title hbd-acc-f" text-anchor="middle" >3</text>
           <text x="150" y="600" class="hbd-t-stage hbd-ink" text-anchor="middle" ></text>
           <text x="214" y="606" class="hbd-t-stage hbd-ink" text-anchor="start" >Explain</text>
-          <rect x="370" y="520" width="200" height="80" rx="4" class="hbd-panel hbd-gold-s" stroke-width="2.5"/>
-          <line x1="384" y1="524" x2="384" y2="596" class="hbd-gold-s" stroke-width="2"/>
-          <text x="477.0" y="558.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Hume's verified text</text>
-          <text x="477.0" y="578.0" class="hbd-t-small hbd-muted" text-anchor="middle" >Enquiry, 1777 edition</text>
-          <path d="M370 550 L190 488" class="hbd-flow-thin hbd-gold-s" marker-end="url(#head-gold-p)"/>
-          <path d="M150 646 L150 700" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-p)"/>
+          <rect x="340" y="520" width="240" height="80" rx="4" class="hbd-panel hbd-gold-s" stroke-width="2.5"/>
+          <line x1="354" y1="524" x2="354" y2="596" class="hbd-gold-s" stroke-width="2"/>
+          <text x="467.0" y="558.0" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Controlled Hume corpus</text>
+          <text x="467.0" y="578.0" class="hbd-t-small hbd-muted" text-anchor="middle" >Enquiry I–IX · 1777 edition</text>
+          <path d="M340 550 L190 488" class="hbd-flow-thin hbd-gold-s" marker-end="url(#head-gold-cp)"/>
+          <path d="M150 646 L150 700" class="hbd-flow-thin hbd-acc-s" marker-end="url(#head-cp)"/>
           <circle cx="150" cy="730" r="24" class="hbd-paper hbd-acc-s" stroke-width="3"/>
           <path d="M139 731 L147 739 L162 722" fill="none" class="hbd-acc-s" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M150 758 L150 802" class="hbd-flow hbd-acc-s" marker-end="url(#head-p)"/>
-          <rect x="40" y="808" width="560" height="170" rx="10" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
-          <text x="320.0" y="838" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Reading Desk</text>
-          <rect x="54" y="854" width="259.0" height="96" rx="6" class="hbd-panel hbd-rule-s" stroke-width="1.5"/>
-          <text x="183.5" y="907.0" class="hbd-t-stage hbd-ink" text-anchor="middle" >Hume's text</text>
-          <rect x="327.0" y="854" width="259.0" height="96" rx="6" class="hbd-panel hbd-rule-s" stroke-width="1.5"/>
-          <text x="456.5" y="907.0" class="hbd-t-stage hbd-ink" text-anchor="middle" >HumeBot's explanation</text>
+          <text x="190" y="756" class="hbd-t-small hbd-muted" text-anchor="start" >Textual verification</text>
+          <path d="M150 758 L150 802" class="hbd-flow hbd-acc-s" marker-end="url(#head-cp)"/>
+          <rect x="40" y="806" width="560" height="92" rx="10" class="hbd-paper hbd-acc-s" stroke-width="2.5"/>
+          <text x="320.0" y="838" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Research explanation</text>
+          <text x="320.0" y="862" class="hbd-t-small hbd-muted" text-anchor="middle" >verified quotations and citations</text>
+          <path d="M320 900 L320 952" class="hbd-dash hbd-acc-s" marker-end="url(#head-cp)"/>
+          <rect x="40" y="956" width="560" height="120" rx="10" class="hbd-dash hbd-acc-s" stroke-width="2.5"/>
+          <text x="320.0" y="988" class="hbd-serif hbd-t-label hbd-ink" text-anchor="middle" >Reading Desk</text>
+          <text x="320.0" y="1012" class="hbd-t-small hbd-muted" text-anchor="middle" >intended presentation:</text>
+          <text x="320.0" y="1031" class="hbd-t-small hbd-muted" text-anchor="middle" >Hume's text beside the explanation</text>
           </svg>
         </div>
-        <figcaption id="harness-cap">HumeBot's normative harness, for <cite>Enquiry</cite> I–IX. The model generates the explanation. The harness governs the evidence and verification.</figcaption>
-        <p class="small"><em>Reading the diagram.</em> The diagram is kept as published in November 2026. “Hume's verified text” is the project's controlled transcription of <cite>Enquiry</cite> I–IX, read against images of the 1777 pages by an AI assistant with every decision recorded. It is not a critical edition and has not been comprehensively verified by a person. The verification seal concerns quotations and citations, not the soundness of an interpretation. “Evidence inspection” means authorized inspection of the evidence behind an answer; it gives an instructor no general access to students' private work. The Reading Desk panel shows where a verified explanation would be displayed, with access to its supporting passages. No answering system has been qualified for use with students.</p>
+        <figcaption id="harness-cap">A current explanatory representation of HumeBot's research architecture for <cite>Enquiry</cite> I–IX. Verification concerns the quotations and citations, not the soundness of the interpretation. The controlled corpus is a transcription of the 1777 pages, checked by AI and not yet comprehensively verified by a person (<a href="sources.html">Scholarly texts and sources</a>). The diagram published in November 2026 is preserved in the <a href="report-notes.html#harness-diagram">editorial notes</a>.</figcaption>
       </figure>
     </section>
 
-    <section id="reliability" aria-labelledby="reliability-h">
-      <h2 id="reliability-h">Textual verification and philosophical reliability</h2>
-      <p>HumeBot's experiments investigated two distinct questions.</p>
-      <p><strong>Textual accountability.</strong> In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. This result held across the models tested.</p>
-      <p><strong>Interpretive reliability.</strong> None of the investigated changes in model, prompt, context, evidence route or instructor guidance established a reliable improvement in the faithfulness of explanations to Hume's arguments and qualifications. Nor did the experiments establish that the harness produced more faithful interpretations than direct prompting with the same text (<a href="reports.html#evaluation">HumeBot Research Report 5</a>).</p>
-      <p>A verified citation establishes that the quoted words correspond to the controlled text at the cited location. It does not establish that those words provide adequate evidence for the interpretation.</p>
-      <p>The interpretive findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that grounding explanations in primary texts cannot improve interpretive reliability.</p>
-      <p>These results illustrate why textual accountability and interpretive reliability require distinct forms of evaluation. Establishing the former does not establish the latter.</p>
+    <section id="reliability" class="findings" aria-labelledby="reliability-h">
+      <h2 id="reliability-h">Principal research findings</h2>
+      <dl>
+        <dt>Textual accountability</dt>
+        <dd>In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. This result held across the models tested.</dd>
+        <dt>Interpretive reliability</dt>
+        <dd>The experiments did not establish that the harness produced more faithful interpretations of Hume than direct prompting with the same text. None of the investigated changes in model, prompt, context, evidence route or instructor guidance established a reliable improvement in interpretive fidelity.</dd>
+      </dl>
+      <p>These findings illustrate why textual accountability and interpretive reliability require distinct forms of evaluation. Accurate quotation and citation do not establish that an interpretation adequately represents a philosopher's arguments.</p>
+      <p>The interpretive findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that textual grounding cannot improve interpretive reliability.</p>
+      <p><a href="reports.html#evaluation">HumeBot Research Report 5</a></p>
     </section>
 
     <section id="status" aria-labelledby="status-h">
-      <h2 id="status-h">Research status</h2>
+      <h2 id="status-h">Computational research and continuing investigations</h2>
       <ul>
-        <li><strong>Completed (2026), textual foundations:</strong> the controlled transcription of <cite>Enquiry</cite> I–IX and its citation infrastructure (<a href="reports.html#corpus">HumeBot Research Report 3</a>).</li>
-        <li><strong>Completed (2026), computational investigations:</strong> controlled experiments with open-weight models, run on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service; comparisons with a proprietary frontier model; and measurements of cost and efficiency. These studies used Hume's <cite>Enquiry</cite> only, and their findings are not claims about other philosophers. They are reported in HumeBot Research Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>, and summarized on the <a href="open-weight-research.html">open-weight research page</a>.</li>
+        <li><strong>Completed:</strong> the controlled textual infrastructure, a transcription of <cite>Enquiry</cite> I–IX and its citation system (<a href="reports.html#corpus">HumeBot Research Report 3</a>).</li>
+        <li><strong>Completed:</strong> controlled experiments with open-weight models, run on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service; comparisons with a proprietary frontier model; and investigations of cost and efficiency (Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>; <a href="open-weight-research.html">open-weight model research</a>).</li>
         <li><strong>Ongoing:</strong> research on the engineering of philosophical answering, in collaboration with an engineering colleague. Its results have not been reported.</li>
-        <li><strong>Proposed:</strong> post-training and philosopher-specific adaptation. In the investigations reported in HumeBot Research Report 4, post-training was examined as a possibility but no model was trained, and those investigations established no improvement in philosophical reliability from post-training.</li>
+        <li><strong>Proposed:</strong> philosopher-specific adaptation by post-training. In the investigations reported in Report 4, post-training was examined as a possibility, but no model was trained and no improvement in philosophical reliability from post-training was established.</li>
       </ul>
-      <p>No model, open-weight or proprietary, has been qualified for teaching.</p>
-    </section>
-
-    <section id="evidence-access" aria-labelledby="evidence-access-h">
-      <h2 id="evidence-access-h">Access to evidence</h2>
-      <p>Every verified explanation gives direct access to its supporting passages in their textual context: a reader opens a cited passage from the citation, within its paragraph and section. In the development application this works for recorded research answers about the <cite>Enquiry</cite>. No answering arrangement has been qualified for use with students. An earlier form of this commitment is recorded in the <a href="report-notes.html#note-2">editorial notes</a>.</p>
-    </section>
-
-    <section id="principle" aria-labelledby="principle-h">
-      <h2 id="principle-h">The guiding principle</h2>
-      <blockquote class="principle">
-        <p>Educational AI should be designed around the epistemic norms of the activity it is meant to support, rather than around a generic conception of a helpful conversational assistant.</p>
-      </blockquote>
-      <p class="small"><em>For HumeBot's architecture, evaluation and open-weight research, see <a href="reports.html">Research</a> and the <a href="open-weight-research.html">open-weight research page</a>.</em></p>
+      <p>These studies used Hume's <cite>Enquiry</cite> only, and their findings are not claims about other philosophers. No answering system has yet been qualified for student use.</p>
     </section>
 
   </main>

@@ -1,0 +1,254 @@
+1
+00:00:03,635 --> 00:00:08,853
+The Modern Philosophy Reading Desk brings
+together our research on philosophy bots
+
+2
+00:00:08,853 --> 00:00:13,626
+with the development of an educational
+environment for studying philosophy.
+
+3
+00:00:14,231 --> 00:00:17,470
+These bots are designed to
+explain the arguments of
+
+4
+00:00:17,470 --> 00:00:20,899
+particular philosophers,
+drawing upon their own texts.
+
+5
+00:00:21,469 --> 00:00:26,217
+Our aim is to make these intellectual
+resources available to students while
+
+6
+00:00:26,217 --> 00:00:31,344
+supporting the development of their own
+philosophical understanding and judgment.
+
+7
+00:00:32,676 --> 00:00:38,616
+Our approach to responsible AI is organized
+around four principles: student agency,
+
+8
+00:00:38,616 --> 00:00:44,055
+transparency and accountability,
+contestability, and intellectual ownership.
+
+9
+00:00:46,814 --> 00:00:50,671
+The Reading Desk begins with primary
+texts, rather than a chatbot.
+
+10
+00:00:52,942 --> 00:00:55,969
+Students can highlight
+passages, record their
+
+11
+00:00:55,969 --> 00:00:59,601
+interpretations and formulate
+philosophical questions.
+
+12
+00:01:01,728 --> 00:01:06,056
+Their annotations and questions
+remain connected to the passages from
+
+13
+00:01:06,056 --> 00:01:10,446
+which they arose and can be collected
+in their Philosophy Notebook for
+
+14
+00:01:10,446 --> 00:01:13,896
+later reflection and independent
+philosophical writing.
+
+15
+00:01:16,571 --> 00:01:20,532
+Here, a student reading Hume's
+Enquiry encounters a difficulty.
+
+16
+00:01:21,174 --> 00:01:24,933
+Hume appears to deny that we
+have an idea of necessary
+
+17
+00:01:24,933 --> 00:01:27,926
+connexion, yet goes on
+to define causation.
+
+18
+00:01:31,449 --> 00:01:34,381
+The student records a
+question for further inquiry.
+
+19
+00:01:38,491 --> 00:01:41,571
+Students will also be able
+to ask questions of the
+
+20
+00:01:41,571 --> 00:01:44,466
+philosophy bots associated
+with their readings.
+
+21
+00:01:46,176 --> 00:01:49,480
+AI-generated philosophical
+explanations should be
+
+22
+00:01:49,480 --> 00:01:52,582
+grounded in evidence that
+readers can examine.
+
+23
+00:01:53,277 --> 00:01:58,846
+Here, a recorded HumeBot explanation
+addresses a related question: is Hume's
+
+24
+00:01:58,846 --> 00:02:03,756
+apparent denial his settled
+conclusion, or a stage in his argument?
+
+25
+00:02:07,084 --> 00:02:10,739
+Its citations provide direct
+access to the supporting passages.
+
+26
+00:02:14,996 --> 00:02:18,385
+Our reading texts are based
+on documented historical
+
+27
+00:02:18,385 --> 00:02:21,318
+editions available
+through digital libraries.
+
+28
+00:02:23,735 --> 00:02:27,659
+In HumeBot, quotations are
+drawn directly from a controlled
+
+29
+00:02:27,659 --> 00:02:30,918
+text rather than generated
+by the language model.
+
+30
+00:02:31,450 --> 00:02:36,581
+Software verifies their wording and
+citation locations, preventing invented
+
+31
+00:02:36,581 --> 00:02:41,096
+quotations and citations from
+appearing in delivered explanations.
+
+32
+00:02:43,560 --> 00:02:49,210
+An AI-generated interpretation should
+remain open to criticism and disagreement.
+
+33
+00:02:49,828 --> 00:02:52,952
+Students can annotate
+particular statements in an
+
+34
+00:02:52,952 --> 00:02:56,330
+explanation, just as they
+annotate the primary texts.
+
+35
+00:02:57,757 --> 00:03:03,183
+Reading the HumeBot explanation, our
+student develops a further question: does
+
+36
+00:03:03,183 --> 00:03:08,262
+Hume deny that causal powers exist,
+or only that we have an idea of them?
+
+37
+00:03:11,575 --> 00:03:16,268
+Instructors can also introduce their
+own argument reconstructions and
+
+38
+00:03:16,268 --> 00:03:21,709
+philosophical interpretations, which
+students can examine, question and discuss.
+
+39
+00:03:26,165 --> 00:03:30,143
+Students can share their observations
+and respond to one another,
+
+40
+00:03:30,143 --> 00:03:33,448
+making philosophical inquiry
+a collaborative activity.
+
+41
+00:03:39,856 --> 00:03:43,527
+Philosophical inquiry extends
+across an entire course.
+
+42
+00:03:44,795 --> 00:03:48,753
+The private Philosophy Notebook
+brings together the student's own
+
+43
+00:03:48,753 --> 00:03:52,589
+annotations, questions and
+reflections from different readings.
+
+44
+00:03:54,832 --> 00:03:58,928
+Students can revisit their
+earlier thinking, connect ideas
+
+45
+00:03:58,928 --> 00:04:03,236
+across philosophers and draw
+upon their accumulated work as a
+
+46
+00:04:03,236 --> 00:04:07,049
+basis for their own independent
+philosophical writing.
+
+47
+00:04:09,945 --> 00:04:14,744
+Our guiding principle is that responsible
+AI should support students not
+
+48
+00:04:14,744 --> 00:04:19,343
+only in understanding the arguments
+of others, but also in developing
+
+49
+00:04:19,343 --> 00:04:23,475
+questions, arguments and
+philosophical judgments of their own.
+
+50
+00:04:26,107 --> 00:04:32,518
+We plan to introduce the Modern Philosophy
+Reading Desk in Spring 2027 at the
+
+51
+00:04:32,518 --> 00:04:39,263
+University of Minnesota Morris, in Philosophy
+3151: History of Modern Philosophy.

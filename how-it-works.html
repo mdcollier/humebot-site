@@ -36,36 +36,44 @@
       <h1>HumeBot</h1>
       <p class="question">What does an AI-generated interpretation of a historical philosophical text owe to the text?</p>
       <div class="intro-text">
-      <p>HumeBot is the project's original research program. It investigates AI-generated historical-philosophical interpretations through a controlled corpus of Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>.</p>
-      <p>Its design follows the scholarly norms of historical philosophy. Claims about Hume's position must answer to his text, and quotations and citations must be accurate: this is textual accountability. Whether an interpretation adequately represents Hume's arguments is a further question, of interpretive adequacy, which requires philosophical evaluation.</p>
-      <p>HumeBot provides a concentrated research environment for investigating philosophical answering. The <a href="reading-desk.html">Modern Philosophy Reading Desk</a> extends the investigation to the educational role of substantive assistance across a course covering six philosophers. HumeBot's architecture is not presented as the settled answering architecture for all six.</p>
+      <p>HumeBot is the project's original research program and the first of the philosopher-specific AI systems we are developing for the <a href="reading-desk.html">Modern Philosophy Reading Desk</a>. It investigates AI-generated interpretations of a historical philosophical text in a deliberately controlled setting: Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>, in a controlled transcription of the 1777 edition.</p>
       </div>
       <p class="resources"><span class="resources-label">Demonstration:</span> <a href="demo.html#humebot-film">HumeBot</a> · November 2026 · 6 minutes 29 seconds · a historical record of the research</p>
-      <nav class="page-index" aria-label="On this page">
+      <nav class="page-index-compact" aria-label="On this page">
+        <details>
+          <summary>On this page</summary>
+          <ul>
+            <li><a href="#objectives">Why the question matters</a></li>
+            <li><a href="#harness">How HumeBot works</a></li>
+            <li><a href="#reliability">What we have found</a></li>
+            <li><a href="#beyond-hume">From Hume to other philosophers</a></li>
+            <li><a href="#status">Computational research</a></li>
+            <li><a href="#publications">Research reports</a></li>
+          </ul>
+        </details>
+      </nav>
+      <nav class="page-index has-compact" aria-label="On this page">
         <p class="page-index-label">On this page</p>
         <ul>
-          <li><a href="#objectives">What HumeBot investigates</a></li>
-          <li><a href="#harness">The normative harness</a></li>
-          <li><a href="#reliability">Principal research findings</a></li>
-          <li><a href="#status">Continuing investigations</a></li>
+          <li><a href="#objectives">Why the question matters</a></li>
+          <li><a href="#harness">How HumeBot works</a></li>
+          <li><a href="#reliability">What we have found</a></li>
+          <li><a href="#beyond-hume">From Hume to other philosophers</a></li>
+          <li><a href="#status">Computational research</a></li>
           <li><a href="#publications">Research reports</a></li>
         </ul>
       </nav>
     </div>
 
     <section id="objectives" aria-labelledby="objectives-h">
-      <h2 id="objectives-h">What HumeBot investigates</h2>
-      <ul>
-        <li><strong>Philosophical answering architecture:</strong> question analysis, evidence selection and substantive philosophical explanation (<a href="reports.html#deployment">HumeBot Research Report 1</a>).</li>
-        <li><strong>Textual accountability and interpretive evaluation:</strong> deterministic quotation and citation verification, evidential adequacy and philosophical reliability (<a href="reports.html#evaluation">Report 5</a>).</li>
-        <li><strong>Language models and adaptation:</strong> open-weight models, proprietary frontier-model comparisons and philosopher-specific post-training (<a href="reports.html#models">Report 4</a>; <a href="open-weight-research.html">open-weight model research</a>).</li>
-        <li><strong>Reproducibility and computational efficiency:</strong> controlled configurations, repeatable experiments, research computing, resource requirements and local inference (<a href="reports.html#models">Report 4</a>).</li>
-      </ul>
+      <h2 id="objectives-h">Why the question matters</h2>
+      <p>Fluent explanations of philosophical texts are now easy to obtain and hard to assess. HumeBot's design follows the scholarly norms of historical philosophy. Claims about Hume's position must answer to his text, and quotations and citations must be accurate: this is textual accountability. Whether an interpretation adequately represents Hume's arguments is a further question, of interpretive adequacy, which requires philosophical evaluation.</p>
+      <p>The two can come apart. Software can establish that a quotation corresponds to a controlled transcription of the text at the place cited, but an exactly quoted passage can still be the wrong evidence for a claim, and an interpretation can quote accurately and still misread its author. For scholarship, textual accuracy is therefore necessary but not sufficient. For education, an exact quotation can lend an interpretation an authority it has not earned. HumeBot investigates what software can and cannot establish about an explanation; the Reading Desk shows students the evidence behind an explanation and leaves the judgment to them.</p>
     </section>
 
     <section id="harness" aria-labelledby="harness-h">
-      <h2 id="harness-h">The normative harness</h2>
-      <p>For Sections I–IX of the <cite>Enquiry</cite>, HumeBot works in three stages:</p>
+      <h2 id="harness-h">How HumeBot works</h2>
+      <p>HumeBot does not simply ask a language model about Hume. It places the model inside software that sets the terms on which it may use Hume's text: the software supplies the passages the model may draw on, constructs every displayed quotation from the controlled transcription, and checks each quotation and citation before an answer can be shown. We call this surrounding software a normative harness, because it enforces norms of scholarly practice instead of leaving them to the model. Within it, for Sections I–IX of the <cite>Enquiry</cite>, HumeBot works in three stages:</p>
       <ol class="stages-row">
         <li><strong>Analyze</strong> the philosophical question.</li>
         <li><strong>Select</strong> passages intended to support the explanation.</li>
@@ -246,7 +254,7 @@
     </section>
 
     <section id="reliability" aria-labelledby="reliability-h">
-      <h2 id="reliability-h">Principal research findings</h2>
+      <h2 id="reliability-h">What we have found</h2>
       <h3 class="label">Observed experimental findings</h3>
       <dl class="paired">
         <dt>Textual accountability</dt>
@@ -260,15 +268,16 @@
       <p class="resources"><span class="resources-label">Report:</span> <a href="reports.html#evaluation">HumeBot Research Report 5: Experimental Evaluation, Frontier Models and Efficiency</a></p>
     </section>
 
+    <section id="beyond-hume" aria-labelledby="beyond-hume-h">
+      <h2 id="beyond-hume-h">From Hume to other philosophers</h2>
+      <p>HumeBot is the first of the philosopher-specific AI systems that the Reading Desk is designed to offer, and extending its approach to the course's other philosophers is a central part of the research ahead. Each philosopher raises new questions: different editions and textual traditions; different forms of writing, from treatises and essays to dialogues in which the author's own view must be distinguished from the speakers'; and different ways of qualifying a claim.</p>
+      <p>The work stands at different stages. HumeBot is the only system with research answers so far. A research candidate for Berkeley's <cite>Principles</cite> has been drafted but has not yet been run. LockeBot, HobbesBot, HutchesonBot and MillBot appear in the Reading Desk as philosopher profiles, and answering systems for them are planned. Whether HumeBot's approach carries over is a question under investigation; the findings on this page concern Hume's <cite>Enquiry</cite> and the models tested.</p>
+    </section>
+
     <section id="status" aria-labelledby="status-h">
-      <h2 id="status-h">Computational research and continuing investigations</h2>
-      <ul>
-        <li><strong>Completed:</strong> the controlled textual infrastructure, a transcription of <cite>Enquiry</cite> I–IX and its citation system (<a href="reports.html#corpus">HumeBot Research Report 3</a>).</li>
-        <li><strong>Completed:</strong> controlled experiments with open-weight models, run on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service; comparisons with a proprietary frontier model; and investigations of cost and efficiency (Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>; <a href="open-weight-research.html">open-weight model research</a>).</li>
-        <li><strong>Ongoing:</strong> research on the engineering of philosophical answering, in collaboration with an engineering colleague. Its results have not been reported.</li>
-        <li><strong>Proposed:</strong> philosopher-specific adaptation by post-training. In the investigations reported in Report 4, post-training was examined as a possibility, but no model was trained and no improvement in philosophical reliability from post-training was established.</li>
-      </ul>
-      <p>These studies used Hume's <cite>Enquiry</cite> only, and their findings are not claims about other philosophers. No answering system has yet been qualified for student use.</p>
+      <h2 id="status-h">Computational research</h2>
+      <p>HumeBot's computational research rests on a controlled textual infrastructure: a transcription of <cite>Enquiry</cite> I–IX and its citation system (<a href="reports.html#corpus">HumeBot Research Report 3</a>). On that basis, controlled experiments ran open-weight models on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service, compared them with a proprietary frontier model, and investigated cost and efficiency (Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>; <a href="open-weight-research.html">open-weight model research</a>).</p>
+      <p>Philosopher-specific adaptation by post-training is a proposed line of research. In the investigations reported in Report 4, post-training was examined as a possibility, but no model was trained and no improvement in philosophical reliability from post-training was established. Research on the engineering of philosophical answering is ongoing, in collaboration with an engineering colleague; its results have not been reported. No answering system has yet been qualified for student use.</p>
     </section>
 
     <section id="publications" aria-labelledby="publications-h">
@@ -287,7 +296,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a> · <a href="readiness.html">Development and classroom readiness</a></p>
     </div>
   </footer>
 </body>

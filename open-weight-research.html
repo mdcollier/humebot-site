@@ -35,7 +35,21 @@
     <p class="kicker">Research summary · November 2026</p>
     <h1>Open-Weight Model Research</h1>
     <p class="lede">Between August and October 2026, HumeBot studied whether an open-weight language model, one whose weights can be downloaded, run on research computing and held fixed, could meet the project's standards of textual accountability, and what that would take. This page summarizes what was found and where it leaves the choice of a model.</p>
-    <nav class="page-index" aria-label="On this page">
+    <nav class="page-index-compact" aria-label="On this page">
+      <details>
+        <summary>On this page</summary>
+        <ul>
+          <li><a href="#why">Why open weights</a></li>
+          <li><a href="#model">The model and the computing</a></li>
+          <li><a href="#studied">What was studied</a></li>
+          <li><a href="#verification">Verification is not correctness</a></li>
+          <li><a href="#qualification">Qualification and its limits</a></li>
+          <li><a href="#post-training">Post-training</a></li>
+          <li><a href="#model-choice">Where this leaves the choice of model</a></li>
+        </ul>
+      </details>
+    </nav>
+    <nav class="page-index has-compact" aria-label="On this page">
       <p class="page-index-label">On this page</p>
       <ul>
         <li><a href="#why">Why open weights</a></li>
@@ -49,11 +63,7 @@
     </nav>
 
     <div class="notice" role="note">
-      <p><strong>Research, not deployment.</strong> No model, open-weight or commercial, is qualified for classroom use, and no model or deployment pathway has been chosen for teaching.</p>
-    </div>
-
-    <div class="notice" role="note">
-      <p><strong>A dated research record.</strong> This page summarizes HumeBot's open-weight research as it stood in November 2026, on Sections I–IX of Hume's <cite>Enquiry</cite>. HumeBot continues as a research program within the Modern Philosophy Reading Desk; see <a href="how-it-works.html#status">HumeBot</a> for completed, ongoing and proposed research. In the work summarized here and reported in HumeBot Research Report 4, no model was trained, and no improvement in philosophical reliability from post-training was established.</p>
+      <p><strong>A dated research record.</strong> This page summarizes HumeBot's open-weight research as it stood in November 2026, on Sections I–IX of Hume's <cite>Enquiry</cite>; for the research since, see <a href="how-it-works.html#status">HumeBot</a>. No model, open-weight or commercial, is qualified for classroom use, and no model or deployment pathway has been chosen for teaching. In the work summarized here and reported in HumeBot Research Report 4, no model was trained, and no improvement in philosophical reliability from post-training was established.</p>
     </div>
 
     <p class="pointer"><strong>The full account</strong> is in two of the project's reports (Version 1.0, November 2026): <a href="reports.html#models">HumeBot Research Report 4, Open-Weight Models and Post-Training</a>, and <a href="reports.html#evaluation">HumeBot Research Report 5, Experimental Evaluation, Frontier Models and Efficiency</a>. Every figure on this page is taken from them.</p>
@@ -71,7 +81,7 @@
       <h2 id="model-h">The model and the computing</h2>
       <p>Most of this work used <a href="https://huggingface.co/google/gemma-4-31B-it">Gemma 4 31B</a>, an open-weight instruction model from Google, run through HumeBot's three-stage harness.</p>
       <ul>
-        <li>The formal qualification attempt of October 2026, and a series of development studies that month, ran on GPUs at the University of Minnesota's <a href="https://msi.umn.edu/">Minnesota Supercomputing Institute</a> (MSI). The model was served on MSI's own hardware, not through an outside service.</li>
+        <li>The formal qualification attempt of October 2026 (an evaluation that a configuration must pass before it could be used with students), and a series of development studies that month, ran on GPUs at the University of Minnesota's <a href="https://msi.umn.edu/">Minnesota Supercomputing Institute</a> (MSI). The model was served on MSI's own hardware, not through an outside service.</li>
         <li>Earlier controlled comparisons used the same model through the hosted research inference service of the Argonne Leadership Computing Facility.</li>
       </ul>
     </section>
@@ -83,7 +93,7 @@
       <p>Can the model find the passages an answer needs? In a 24-question study, with all 216 units of the pilot corpus (its paragraphs, notes and headings) in view and no search index, the evidence-selection stage found evidence for 61 of 63 requirements. Its clearest weakness was relating passages: it could hold the right two passages, mark the relation between them unresolved, and so decline to answer. Later development experiments on MSI found that giving the selector more information about the question changed which passages it chose, but not how much of the essential evidence it found.</p>
 
       <h3>Explanation quality and inferential reasoning</h3>
-      <p>On a 36-question development set, the open-weight system delivered 35 answers that passed its mechanical checks of quotation, location and anchoring. The project's development grading of their philosophical quality, with disputed cases adjudicated by the faculty lead, found fewer than half (16 of 35) free of a material problem, and four with a serious scholarly error, each overstating the scope or finality of a claim Hume made conditionally or provisionally. Two diagnostics then changed one part of the system at a time. Showing the evidence selector the student's question, a change kept outside the frozen candidate, raised the adequate answers to 21 and removed three of the four serious errors. Keeping everything else the same, a much larger open-weight model (Qwen3.5-397B) as the writer raised them to 25 by repairing omissions of evidence. It did not repair the remaining error of scope, in which an answer misstates how conditional or provisional one of Hume's claims is.</p>
+      <p>On a 36-question development set, the open-weight system delivered 35 answers that passed its mechanical checks of quotation, location and anchoring. The project's development grading of their philosophical quality, with disputed cases adjudicated by the faculty lead, found fewer than half (16 of 35) free of a material problem, and four with a serious scholarly error, each overstating the scope or finality of a claim Hume made conditionally or provisionally. Two diagnostics then changed one part of the system at a time. Showing the evidence selector the student's question, a change kept outside the frozen candidate (the configuration fixed in advance of formal qualification), raised the adequate answers to 21 and removed three of the four serious errors. Keeping everything else the same, a much larger open-weight model (Qwen3.5-397B) as the writer raised them to 25 by repairing omissions of evidence. It did not repair the remaining error of scope, in which an answer misstates how conditional or provisional one of Hume's claims is.</p>
 
       <h3>Comparisons across models</h3>
       <ul>
@@ -137,7 +147,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a> · <a href="readiness.html">Development and classroom readiness</a></p>
       <p>Reviewed November 2026. This site sets no cookies and uses no analytics.</p>
     </div>
   </footer>

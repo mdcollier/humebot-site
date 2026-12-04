@@ -78,5 +78,13 @@ repository is copied here wholesale.
   the four principles that guide the Reading Desk's design, with its captions, poster and a new descriptive transcript;
   the Demonstrations page's film section rewritten for it, and its length and description updated on the Overview and
   Reading Desk pages.
+- **[date of publication].** A second editorial and visual pass across the principal pages: the Overview opens with the
+  demonstration's question, a short introduction and the film, then the two research programs, the four principles
+  with examples, and the idea behind the design; the Reading Desk page follows a course's activities, with images from
+  the December 2026 demonstration; the HumeBot page explains why its question matters and how the system works before
+  naming the normative harness, and adds a section on extending the approach beyond Hume; the Research page sets out
+  four central ideas and five strands of research; detailed status is gathered on the readiness page, linked from
+  every page's footer. The six Version 1.0 report PDFs, both films, their captions and transcripts, and every page
+  address and anchor are unchanged.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

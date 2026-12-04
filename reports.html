@@ -35,59 +35,89 @@
     <div class="hero">
       <h1>Research</h1>
       <p class="subtitle">Two programs of research into AI and philosophical inquiry</p>
-      <p class="intro">The project investigates what responsible AI-assisted philosophical inquiry requires. HumeBot examines the epistemic responsibilities of AI-generated philosophical interpretations. The Modern Philosophy Reading Desk investigates how substantive AI assistance might contribute to students' own philosophical inquiry, understanding and intellectual development.</p>
-      <nav class="page-index" aria-label="On this page">
+      <p class="intro">The project asks how AI can support philosophical reading and interpretation while preserving textual accuracy, interpretive accountability, and independent judgment. HumeBot studies what an AI-generated interpretation of a historical text owes to that text. The Modern Philosophy Reading Desk studies how substantive AI assistance might contribute to students' own philosophical inquiry, understanding and intellectual development.</p>
+      <nav class="page-index-compact" aria-label="On this page">
+        <details>
+          <summary>On this page</summary>
+          <ul>
+            <li><a href="#ideas">Four ideas at the center of the research</a></li>
+            <li><a href="#areas">Strands of research</a></li>
+            <li><a href="#reports">HumeBot Research Reports</a></li>
+            <li><a href="#standing">Where the research stands</a></li>
+          </ul>
+        </details>
+      </nav>
+      <nav class="page-index has-compact" aria-label="On this page">
         <p class="page-index-label">On this page</p>
         <ul>
-          <li><a href="#humebot">HumeBot</a></li>
-          <li><a href="#findings">Methodological insights and experimental findings</a></li>
-          <li><a href="#areas">The Reading Desk: four areas of research</a></li>
-          <li><a href="#standing">Research and development status</a></li>
+          <li><a href="#ideas">Four ideas at the center of the research</a></li>
+          <li><a href="#areas">Strands of research</a></li>
           <li><a href="#reports">HumeBot Research Reports</a></li>
-          <li><a href="#continuing">Continuing research</a></li>
+          <li><a href="#standing">Where the research stands</a></li>
         </ul>
-        <p class="page-index-label">The six HumeBot Research Reports</p>
-        <ol class="report-index">
-          <li><a href="#deployment">Report 1: Technical Architecture and University Deployment</a></li>
-          <li><a href="#design">Report 2: Educational Design and Philosophical Principles</a></li>
-          <li><a href="#corpus">Report 3: The Verified Hume Corpus and Scholarly Infrastructure</a></li>
-          <li><a href="#models">Report 4: Open-Weight Models and Post-Training</a></li>
-          <li><a href="#evaluation">Report 5: Experimental Evaluation, Frontier Models and Efficiency</a></li>
-          <li><a href="#decisions">Report 6: Classroom Readiness and Institutional Decisions</a></li>
-        </ol>
       </nav>
     </div>
 
-    <section id="humebot" aria-labelledby="humebot-h">
-      <h2 id="humebot-h">HumeBot: the accountability of an AI interpretation</h2>
-      <p>HumeBot is a research system for one text, Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>. Its research covers how an AI system should analyze a philosophical question, select evidence and compose an explanation; how software can check quotations and citations against a controlled text; open-weight and frontier language models; and the reproducibility of experiments.</p>
-      <p><a class="more" href="how-it-works.html">Explore HumeBot research</a> · <a class="more" href="open-weight-research.html">Open-weight model research</a></p>
-    </section>
-
-    <section id="findings" aria-labelledby="findings-h">
-      <h2 id="findings-h">HumeBot: methodological insights and experimental findings</h2>
-      <h3 class="label">Methodological distinctions</h3>
-      <dl class="insights">
-        <dt>Checking a quotation is not validating an interpretation.</dt>
-        <dd>Software can establish that a quotation matches a controlled text at its cited location. That is evidence a reader needs. It does not, by itself, establish that the passage supports the interpretation for which it is cited.</dd>
-        <dt>Selecting evidence and explaining it are distinct problems.</dt>
-        <dd>Identifying relevant passages does not guarantee that a system will reconstruct an argument accurately or explain its significance adequately.</dd>
-        <dt>Textual accountability and interpretive reliability call for distinct forms of evaluation.</dt>
-        <dd>Whether quotations and citations are accurate can be checked against a text. Whether an explanation represents an author's arguments faithfully is a further question, requiring philosophical evaluation.</dd>
+    <section id="ideas" aria-labelledby="ideas-h">
+      <h2 id="ideas-h">Four ideas at the center of the research</h2>
+      <p class="section-lead">The four principles guiding the Reading Desk's design arise from a broader set of philosophical questions about interpretation, understanding, and intellectual responsibility. Four ideas, philosophical and methodological rather than design principles, run through both programs of research.</p>
+      <dl class="insights" id="findings">
+        <dt id="findings-h">Checking a quotation is not evaluating an interpretation.</dt>
+        <dd>Software can establish that a quotation matches a controlled text at its cited location. That is evidence a reader needs. It does not, by itself, establish that the passage supports the interpretation for which it is cited. Selecting evidence and explaining it are distinct problems. Identifying relevant passages does not guarantee that a system will reconstruct an argument accurately or explain its significance adequately. Textual accountability and interpretive reliability call for distinct forms of evaluation. Whether quotations and citations are accurate can be checked against a text. Whether an explanation represents an author's arguments faithfully is a further question, requiring philosophical evaluation.</dd>
+        <dt>Supplying an explanation is not developing understanding.</dt>
+        <dd>Philosophical understanding involves more than recognizing a clear explanation. It involves being able to reconstruct arguments, examine their reasons and evidence, and consider objections. AI assistance may support these activities or substitute for them, depending on the task and the student's engagement with the explanation.</dd>
+        <dt>Assistance carries two responsibilities.</dt>
+        <dd>Those who provide AI assistance are responsible for its quality. A student's freedom to question an explanation does not excuse a poor one. Students are responsible for their own philosophical judgments, and an excellent explanation should not take that work from them.</dd>
+        <dt>Educational AI should follow the norms of the activity it supports.</dt>
+        <dd>The project's governing principle: educational AI should be designed around the epistemic norms of the activity it is meant to support, rather than around a generic conception of a helpful conversational assistant. For the study of a philosophical text, those are the norms of reading and interpretation, set out in <a href="#design">HumeBot Research Report 2</a>.</dd>
       </dl>
-      <h3 class="label">Experimental findings</h3>
-      <p>In every case checked, the quotations and citations delivered by the investigated harness corresponded exactly to the controlled text at the cited locations. None of the investigated changes established a reliable improvement in the faithfulness of explanations to Hume's arguments, and the experiments did not establish that the harness produced more faithful interpretations than direct prompting with the same text.</p>
-      <p>These findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that grounding explanations in primary texts cannot improve interpretive reliability. They illustrate why textual accountability and interpretive reliability require distinct forms of evaluation.</p>
     </section>
 
     <section id="areas" aria-labelledby="areas-h">
-      <h2 id="areas-h">The Reading Desk: four areas of research</h2>
-      <div class="areas">
+      <h2 id="areas-h">Strands of research</h2>
+      <p class="section-lead" id="continuing">Each strand states its question, what has been established or completed, and what remains open or proposed.</p>
+      <div class="areas" id="continuing-h">
         <div class="area" id="education">
           <h3>Philosophical education</h3>
           <div>
             <p class="ask">How can substantive AI assistance contribute to independent philosophical understanding?</p>
-            <p>Philosophical understanding involves more than recognizing a clear explanation. It involves being able to reconstruct arguments, examine their reasons and evidence, and consider objections. AI assistance may support these activities or substitute for them, depending on the task and the student's engagement with the explanation. The research examines how learning from substantive explanations can be compatible with developing independent philosophical judgment.</p>
+            <p>The research examines how learning from substantive explanations can be compatible with developing independent philosophical judgment.</p>
+            <dl class="strand-lines">
+              <dt>Completed work</dt>
+              <dd>The educational design of the Reading Desk: reading first, students' own questions, explanations shown with their evidence, discussion attached to passages, and a Philosophy Notebook, guided by four principles: student agency, transparency and accountability, contestability and intellectual ownership.</dd>
+              <dt>Open questions</dt>
+              <dd>Whether this design helps students develop their own philosophical understanding and judgment.</dd>
+            </dl>
+          </div>
+        </div>
+        <div class="area" id="humebot">
+          <h3 id="humebot-h">Computational research on philosophical answering</h3>
+          <div>
+            <p class="ask">Can AI-generated explanations of a historical text be made accountable to it, and what does that accountability achieve?</p>
+            <dl class="strand-lines">
+              <dt>Established findings</dt>
+              <dd>In HumeBot's experiments on Sections I–IX of Hume's <cite>Enquiry</cite>, quotations and citations corresponded exactly to the controlled text at the cited locations in every case checked, across the models tested. The experiments did not establish that the harness produced more faithful interpretations than direct prompting with the same text. These findings concern particular models and relatively small samples, and they do not establish that textual grounding cannot improve interpretive reliability.</dd>
+              <dt>Completed work</dt>
+              <dd>A three-stage research system for <cite>Enquiry</cite> I–IX, and controlled experiments with open-weight and frontier models, including studies of cost and efficiency (Reports <a href="#models">4</a> and <a href="#evaluation">5</a>).</dd>
+              <dt>Open questions</dt>
+              <dd>The assessment of interpretive quality by scholars of the philosophers concerned.</dd>
+              <dt>Proposed investigations</dt>
+              <dd>Philosopher-specific adaptation by post-training, and the extension of the approach to the course's other philosophers.</dd>
+            </dl>
+            <p><a class="more" href="how-it-works.html">HumeBot: the full account</a></p>
+          </div>
+        </div>
+        <div class="area" id="texts">
+          <h3>Scholarly textual foundations</h3>
+          <div>
+            <p class="ask">How can interpretations be made answerable to identifiable historical texts?</p>
+            <p>Textual accountability presupposes knowing which text is being cited and how it has been represented. Historical printings, controlled transcriptions, edited reading texts and fixed research corpora serve different scholarly and educational purposes. The research examines how edition identity, provenance, editorial decisions and stable citations make textual evidence available for critical examination.</p>
+            <dl class="strand-lines">
+              <dt>Completed work</dt>
+              <dd>Controlled transcriptions of the historical printings of the course's works, with their sources recorded; HumeBot's research corpus (<a href="#corpus">Report 3</a>); and a citation system that keeps the printing, the transcription, the reading text, the course assignment and the research corpus distinct.</dd>
+              <dt>Open questions</dt>
+              <dd>Human scholarly verification: the transcriptions have been checked by AI against the page images and have not been comprehensively verified by a person. <a href="sources.html">Scholarly texts and sources</a></dd>
+            </dl>
           </div>
         </div>
         <div class="area" id="responsibility">
@@ -95,13 +125,12 @@
           <div>
             <p class="ask">What makes an AI-generated philosophical interpretation intellectually accountable?</p>
             <p>An interpretation of a historical philosophical text should be supported by identifiable evidence, offer reasons that readers can examine, acknowledge interpretive uncertainty where appropriate and remain open to challenge. Responsibility for its quality stays with those who provide it. The research also considers how AI-generated interpretations can be made examinable without making students' private intellectual work routinely visible.</p>
-          </div>
-        </div>
-        <div class="area" id="texts">
-          <h3>Scholarly textual foundations</h3>
-          <div>
-            <p class="ask">How can interpretations be made answerable to identifiable historical texts?</p>
-            <p>Textual accountability presupposes knowing which text is being cited and how it has been represented. Historical printings, controlled transcriptions, edited reading texts and fixed research corpora serve different scholarly and educational purposes. The research examines how edition identity, provenance, editorial decisions and stable citations make textual evidence available for critical examination. <a href="sources.html">Scholarly texts and sources</a></p>
+            <dl class="strand-lines">
+              <dt>Completed work</dt>
+              <dd>The epistemic norms of philosophical interpretation and the role of the instructor, developed in <a href="#design">HumeBot Research Report 2</a>.</dd>
+              <dt>Open questions</dt>
+              <dd>How such accountability is best assessed in practice, and by whom.</dd>
+            </dl>
           </div>
         </div>
         <div class="area" id="evaluation-research">
@@ -109,30 +138,21 @@
           <div>
             <p class="ask">How can we determine whether AI-assisted inquiry contributes to students' intellectual development?</p>
             <p>The quality of students' intellectual outputs, their own philosophical activity and the development of lasting intellectual capacities are related but distinct educational achievements. Evidence concerning one does not necessarily establish the others. The research explores how these achievements might be investigated in philosophy courses, subject to appropriate authorization, and what evidence would support or challenge the educational design.</p>
+            <p>Philosophical inquiry is also worth undertaking for its own sake.</p>
+            <dl class="strand-lines">
+              <dt>Completed work</dt>
+              <dd>A methodological prospectus for studying students' learning has been drafted.</dd>
+              <dt>Open questions</dt>
+              <dd>No detailed study protocol has been established or authorized, and no study has begun.</dd>
+            </dl>
           </div>
         </div>
       </div>
-      <p class="small">Detailed research reports on these four areas are being prepared for publication.</p>
-    </section>
-
-    <section id="standing" aria-labelledby="standing-h">
-      <h2 id="standing-h">Research and development status</h2>
-      <ul>
-        <li><strong>Completed investigations.</strong> The HumeBot experiments on Hume's <cite>Enquiry</cite>, reported in the six HumeBot Research Reports below.</li>
-        <li><strong>Scholarly preparation.</strong> Reading texts of the course's works by six philosophers, based on transcriptions of historical printings with recorded sources. The transcriptions were checked by AI against the page images and have not been comprehensively verified by a person.</li>
-        <li><strong>Software development.</strong> A working reading and teaching environment, implemented and tested as software using a synthetic course.</li>
-        <li><strong>Prospective classroom use.</strong> Not yet authorized. Teaching with the Reading Desk would need the University's authorization.</li>
-        <li><strong>Prospective educational research.</strong> A methodological prospectus for studying students' learning has been drafted. No detailed study protocol has been established or authorized, and no study has begun.</li>
-        <li><strong>Outstanding.</strong> The qualification of any AI answering system for student use, expert assessment of interpretive quality, human verification of the course texts, and the study of educational effectiveness.</li>
-      </ul>
     </section>
 
     <section id="reports" aria-labelledby="reports-h">
       <h2 id="reports-h">HumeBot Research Reports</h2>
-      <p>Six reports document the original HumeBot research program and its methodological, computational and pedagogical foundations.</p>
-      <div class="editorial-note" role="note" id="about-the-reports">
-        <p><strong>Reports of an earlier stage.</strong> Published in November 2026, these reports preserve the scope and findings of the project at that stage: they describe HumeBot as it stood on 8 November 2026. The subsequent development of the Modern Philosophy Reading Desk extends this research without treating the original Hume-specific experimental results as established findings about other philosophers. The original report editions are preserved unchanged; <a href="report-notes.html">dated editorial notes</a> record subsequent methodological and developmental changes.</p>
-      </div>
+      <p id="about-the-reports">Six reports, published in November 2026, document the HumeBot research as it stood on 8 November 2026, each written for a particular readership. They are preserved as published (Version 1.0); <a href="report-notes.html">dated editorial notes</a> record what has changed since. Reports on the research of the Reading Desk are in preparation.</p>
 
       <ol class="publist" aria-label="The six HumeBot research reports">
         <li id="deployment">
@@ -176,21 +196,11 @@
       <p class="small">The PDFs are tagged for accessibility and carry bookmarks for their sections. <a href="report-notes.html">Editorial notes and subsequent developments</a></p>
     </section>
 
-    <section id="continuing" aria-labelledby="continuing-h">
-      <h2 id="continuing-h">Continuing research</h2>
-      <ul>
-        <li>research on the engineering of philosophical answering, in collaboration with an engineering colleague;</li>
-        <li>the assessment of interpretive quality by scholars of the philosophers concerned;</li>
-        <li>human verification of the course texts;</li>
-        <li>methods for studying philosophical reading and intellectual development where AI assistance is available.</li>
-      </ul>
-    </section>
-
     <div class="closing">
-      <section id="development" aria-labelledby="development-h">
-        <h2 id="development-h">Development status</h2>
-        <p>No students have yet used the Reading Desk, no AI answering system is qualified for student use, and classroom use has not been authorized. Educational effectiveness has not yet been studied.</p>
-        <p>The Modern Philosophy Reading Desk is a faculty-led research project, not an official University service.</p>
+      <section id="standing" aria-labelledby="standing-h">
+        <h2 id="standing-h">Where the research stands</h2>
+        <p id="development">The HumeBot experiments on Hume's <cite>Enquiry</cite> are complete and reported in the six reports above. The Reading Desk has been built and tested as software using a demonstration course. No student has used it, no AI answering system has been qualified for student use, and its educational effectiveness has not been studied.</p>
+        <p class="links" id="development-h"><a class="more" href="readiness.html">Development and classroom readiness</a></p>
       </section>
       <section id="supporting" aria-labelledby="supporting-h">
         <h2 id="supporting-h">Supporting information</h2>
@@ -204,7 +214,7 @@
 
   <footer class="site">
     <div class="bar">
-      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></p>
+      <p><strong>Modern Philosophy Reading Desk</strong> · A faculty-led project · 2026 · <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a> · <a href="readiness.html">Development and classroom readiness</a></p>
       <p>Reviewed November 2026. This site sets no cookies and uses no analytics.</p>
     </div>
   </footer>

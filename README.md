@@ -73,5 +73,10 @@ repository is copied here wholesale.
   features; the HumeBot page streamlined, with a current diagram of the research architecture (the November 2026 diagram
   is kept in the editorial notes); the Overview's demonstration section replaced by a short introduction to the two films;
   the planned Spring 2027 introduction recorded on the Overview, Reading Desk and readiness pages.
+- **2026-12-04.** The Reading Desk demonstration of 1 December 2026 replaced by the faculty-approved
+  demonstration of 4 December 2026 (4 min 50 s), which follows a student preparing for a philosophy class and illustrates
+  the four principles that guide the Reading Desk's design, with its captions, poster and a new descriptive transcript;
+  the Demonstrations page's film section rewritten for it, and its length and description updated on the Overview and
+  Reading Desk pages.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

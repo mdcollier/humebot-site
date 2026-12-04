@@ -1,0 +1,289 @@
+1
+00:00:03,173 --> 00:00:05,977
+How can AI help students
+understand philosophy
+
+2
+00:00:06,017 --> 00:00:08,366
+without doing their thinking for them?
+
+3
+00:00:09,933 --> 00:00:14,532
+The Modern Philosophy Reading Desk
+is a new application being developed
+
+4
+00:00:14,572 --> 00:00:19,081
+for a Modern Philosophy course at
+the University of Minnesota Morris.
+
+5
+00:00:19,723 --> 00:00:24,788
+We're exploring how to integrate AI
+into the everyday work of a philosophy course
+
+6
+00:00:24,828 --> 00:00:28,925
+while encouraging students
+to think critically and independently.
+
+7
+00:00:29,669 --> 00:00:32,579
+Let's follow one student
+as she prepares for class
+
+8
+00:00:32,619 --> 00:00:34,625
+and see this approach in practice.
+
+9
+00:00:36,842 --> 00:00:40,420
+She begins
+with the philosopher's own writings:
+
+10
+00:00:40,460 --> 00:00:46,696
+Hume's Enquiry concerning Human Understanding,
+transcribed from the 1777 edition.
+
+11
+00:00:48,996 --> 00:00:51,184
+Instructors can supplement the readings
+
+12
+00:00:51,224 --> 00:00:54,195
+with their own lecture notes
+and teaching materials.
+
+13
+00:00:57,838 --> 00:01:00,801
+Here, the notes introduce
+Hume's copy principle:
+
+14
+00:01:00,841 --> 00:01:04,345
+all our simple ideas are copied
+from simple impressions.
+
+15
+00:01:06,573 --> 00:01:09,666
+Our idea of a particular shade of blue,
+for example,
+
+16
+00:01:09,706 --> 00:01:11,754
+comes from having seen that color.
+
+17
+00:01:12,486 --> 00:01:17,458
+But Hume asks us to imagine someone
+who has seen every shade of blue except one.
+
+18
+00:01:17,498 --> 00:01:21,758
+Could that person imagine the missing shade?
+Hume thinks they could.
+
+19
+00:01:24,641 --> 00:01:27,425
+As students work
+through the course materials,
+
+20
+00:01:27,465 --> 00:01:32,070
+they can annotate passages and record
+their own observations and questions.
+
+21
+00:01:37,052 --> 00:01:40,140
+[Student] If someone could imagine
+a shade they had never seen,
+
+22
+00:01:40,180 --> 00:01:43,109
+wouldn't that be a counterexample
+to Hume's copy principle?
+
+23
+00:01:45,780 --> 00:01:49,246
+Students can also consult
+the philosopher-specific AI
+
+24
+00:01:49,286 --> 00:01:50,940
+systems we're developing.
+
+25
+00:01:51,487 --> 00:01:54,999
+These systems are designed
+to ground their explanations
+
+26
+00:01:55,039 --> 00:01:57,299
+in each philosopher's own writings.
+
+27
+00:01:57,840 --> 00:02:02,442
+Preparing for class, she turns to HumeBot
+for help understanding this puzzle.
+
+28
+00:02:04,342 --> 00:02:08,995
+Here is an actual answer HumeBot gave
+to a question about this same puzzle.
+
+29
+00:02:10,431 --> 00:02:15,085
+Beneath the explanation are the passages
+from Hume that support its claims.
+
+30
+00:02:16,813 --> 00:02:20,192
+HumeBot explains
+that Hume acknowledges the exception
+
+31
+00:02:20,232 --> 00:02:22,426
+but retains his general principle.
+
+32
+00:02:23,845 --> 00:02:29,455
+One problem with AI-generated explanations is
+that they can invent quotations.
+
+33
+00:02:29,495 --> 00:02:33,913
+Here, the software checks the
+quotations against Hume's text.
+
+34
+00:02:36,163 --> 00:02:38,474
+Just as she annotated the reading,
+
+35
+00:02:38,514 --> 00:02:43,009
+she can annotate HumeBot's explanation
+and the passages it cites.
+
+36
+00:02:43,853 --> 00:02:47,240
+[Student] What reason does Hume actually give
+for keeping his principle?
+
+37
+00:02:48,644 --> 00:02:51,918
+[Student] He keeps the principle
+because the case is so unusual.
+
+38
+00:02:51,958 --> 00:02:53,718
+Why should that make a difference?
+
+39
+00:02:56,652 --> 00:02:59,233
+She can also share her questions
+with the class
+
+40
+00:02:59,273 --> 00:03:01,559
+and consider other students' suggestions.
+
+41
+00:03:02,106 --> 00:03:04,437
+[Classmate] Couldn't the person
+imagine the missing shade
+
+42
+00:03:04,477 --> 00:03:06,307
+by blending the shades
+on either side of it?
+
+43
+00:03:10,537 --> 00:03:12,572
+Students can bring their questions,
+
+44
+00:03:12,612 --> 00:03:16,465
+notes and reflections together
+in a personal Philosophy Notebook.
+
+45
+00:03:17,025 --> 00:03:21,515
+They can return to these entries
+and revise them as their thinking develops.
+
+46
+00:03:29,971 --> 00:03:34,666
+Over the semester, the Notebook becomes
+a record of their philosophical work,
+
+47
+00:03:34,706 --> 00:03:39,195
+which students can export for further
+reflection and independent writing.
+
+48
+00:03:42,279 --> 00:03:47,973
+Four principles guide our approach
+to responsible AI in philosophical education.
+
+49
+00:03:49,490 --> 00:03:52,795
+Student agency.
+Students develop their own questions
+
+50
+00:03:52,835 --> 00:03:55,343
+and direct their philosophical inquiry.
+
+51
+00:03:56,951 --> 00:03:59,200
+Transparency and accountability.
+
+52
+00:03:59,240 --> 00:04:04,177
+AI explanations make their textual
+evidence available for inspection.
+
+53
+00:04:05,760 --> 00:04:09,777
+Contestability. Students
+can question AI explanations
+
+54
+00:04:09,817 --> 00:04:12,956
+and consider alternative interpretations.
+
+55
+00:04:14,591 --> 00:04:16,056
+Intellectual ownership.
+
+56
+00:04:16,096 --> 00:04:20,351
+Students develop, revise
+and retain their own philosophical work.
+
+57
+00:04:22,352 --> 00:04:26,182
+The Reading Desk brings AI
+into the traditional activities
+
+58
+00:04:26,222 --> 00:04:31,360
+of philosophical education: reading,
+questioning, discussion, and reflection.
+
+59
+00:04:32,208 --> 00:04:35,599
+The aim is not simply
+to help students find answers,
+
+60
+00:04:35,639 --> 00:04:39,201
+but to help them become
+better philosophical thinkers.
+
+61
+00:04:41,589 --> 00:04:46,803
+We plan to introduce the Modern
+Philosophy Reading Desk in Spring 2027.

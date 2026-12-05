@@ -7,43 +7,51 @@
   <meta name="description" content="The Modern Philosophy Reading Desk: an illustrated account of the environment for philosophical reading and independent inquiry in a course on six modern philosophers, and where its development stands.">
   <link rel="canonical" href="https://mdcollier.github.io/humebot-site/reading-desk.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="bar identity">
-      <a class="brand" href="index.html">Modern Philosophy Reading Desk <span>Responsible AI for philosophical reading and inquiry</span></a>
-      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
-    </div>
-    <nav aria-label="Site">
-      <div class="bar">
+    <div class="bar">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk</a>
+      <nav class="site-nav" aria-label="Site">
         <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="reading-desk.html" aria-current="page">Reading Desk</a></li>
+          <li><a href="how-it-works.html">HumeBot</a></li>
+          <li><a href="demo.html">Demonstrations</a></li>
+          <li><a href="reports.html">Research</a></li>
+          <li class="lab-item"><a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></li>
+        </ul>
+      </nav>
+      <details class="site-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Site">
+          <ul>
             <li><a href="index.html">Overview</a></li>
             <li><a href="reading-desk.html" aria-current="page">Reading Desk</a></li>
             <li><a href="how-it-works.html">HumeBot</a></li>
             <li><a href="demo.html">Demonstrations</a></li>
             <li><a href="reports.html">Research</a></li>
-        </ul>
-      </div>
-    </nav>
+            <li><a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
   </header>
 
-  <main id="main" class="v3">
-    <div class="hero side">
-      <div class="hero-text">
+  <main id="main" class="v4 rd">
+    <div class="wrap page-head">
+      <div class="head-text">
         <h1>The Reading Desk</h1>
         <p class="subtitle">An environment for philosophical reading and independent inquiry</p>
         <p class="intro">The Modern Philosophy Reading Desk is designed around what students of philosophy actually do: read closely, reconstruct arguments, ask questions, weigh interpretations and form judgments of their own. It begins with the primary texts and not with a chatbot.</p>
         <p>This page follows those activities through the environment, using the inquiry shown in the demonstration: one student preparing for a class on Hume.</p>
         <p class="resources" id="demonstration"><span class="resources-label" id="demonstration-h">Demonstration:</span> <a href="demo.html#reading-desk-film">The Modern Philosophy Reading Desk</a> · December 2026 · 4 minutes 50 seconds</p>
-      </div>
-      <figure class="shot">
-        <a href="assets/screenshots/reading-desk/rd-philosophers.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-philosophers.jpg" width="1500" height="1721" alt="The Reading Desk's Philosophers page: portraits of Thomas Hobbes, John Locke, George Berkeley, Francis Hutcheson, David Hume and John Stuart Mill, each with dates and the name of a philosopher-specific AI system beneath."></a>
-        <figcaption>The course's six philosophers as the Reading Desk introduces them, each with the name of the philosopher-specific AI system we are developing. Research answers so far exist for HumeBot alone. <a class="fullsize" href="assets/screenshots/reading-desk/rd-philosophers.jpg">Full-size image</a></figcaption>
-      </figure>
-      <nav class="page-index-compact" aria-label="On this page">
+        <nav class="page-index-compact" aria-label="On this page">
         <details>
           <summary>On this page</summary>
           <ul>
@@ -58,7 +66,7 @@
           </ul>
         </details>
       </nav>
-      <nav class="page-index has-compact" aria-label="On this page">
+        <nav class="page-index has-compact" aria-label="On this page">
         <p class="page-index-label">On this page</p>
         <ul>
           <li><a href="#collection">Reading the texts</a></li>
@@ -71,117 +79,296 @@
           <li><a href="#aims">Private by default</a></li>
         </ul>
       </nav>
-      <p class="small shots-note">The images on this page come from the development version of the Reading Desk, with a demonstration course and synthetic student work. Captions identify the editorial layouts made from the application's content for the demonstration.</p>
+        <p class="small shots-note">The images and typeset views on this page come from the development version of the Reading Desk, with a demonstration course and synthetic student work. Each is labelled with whose work it shows and what kind of material it is.</p>
+      </div>
+      <figure class="fig">
+        <p class="fig-label"><span class="what">Application view</span></p>
+        <a href="assets/screenshots/reading-desk/rd-philosophers.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-philosophers.jpg" width="1500" height="1721" alt="The Reading Desk's Philosophers page: portraits of Thomas Hobbes, John Locke, George Berkeley, Francis Hutcheson, David Hume and John Stuart Mill, each with dates and the name of a philosopher-specific AI system beneath."></a>
+        <figcaption>The course's six philosophers as the Reading Desk introduces them, each with the name of the philosopher-specific AI system we are developing. Research answers so far exist for HumeBot alone. <a class="fullsize" href="assets/screenshots/reading-desk/rd-philosophers.jpg">Full-size image</a></figcaption>
+      </figure>
     </div>
 
-    <section id="collection" aria-labelledby="collection-h">
-      <div class="activity">
-        <header><h2 id="collection-h">Reading the philosophers' own texts</h2></header>
-        <div class="body">
+    <section id="collection" class="activity" aria-labelledby="collection-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">1</span>
+            <h2 id="collection-h">Reading the philosophers' own texts</h2>
+          </div>
+          <div class="activity-body">
           <p>Each reading opens in a reader that presents the philosopher's text paragraph by paragraph, with the page references of the historical edition from which it was transcribed. The course's readings, by Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill, are arranged by the instructor in parts and modules, and every text records its edition and sources.</p>
           <p>Interpretation begins from what the philosopher wrote. Everything else in the Reading Desk, from a student's note to an AI explanation, points back to an identified passage of an identified text. <a href="sources.html">Scholarly texts and sources</a></p>
         </div>
+        </div>
+        <figure class="fig">
+          <p class="fig-label"><span class="who">Philosopher's text</span><span class="what">Application view</span></p>
+          <a href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" width="1400" height="624" loading="lazy" alt="The reader at Hume's Enquiry, Section II, Of the Origin of Ideas, at its first paragraph, with &ldquo;EHU 2.1, 1777 edition, p. 17&rdquo; in the margin."></a>
+          <figcaption>Hume's <cite>Enquiry</cite>, Section II, in the reader, with the paragraph number and the page of the 1777 edition in the margin. <a class="fullsize" href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg">Full-size image</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot medium">
-        <a href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" width="1400" height="624" loading="lazy" alt="The reader at Hume's Enquiry, Section II, Of the Origin of Ideas, at its first paragraph, with &ldquo;EHU 2.1, 1777 edition, p. 17&rdquo; in the margin."></a>
-        <figcaption>Hume's <cite>Enquiry</cite>, Section II, in the reader, with the paragraph number and the page of the 1777 edition in the margin. <span class="provenance">Application view.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="teaching" aria-labelledby="teaching-h">
-      <div class="activity">
-        <header><h2 id="teaching-h">Learning from the instructor</h2></header>
-        <div class="body">
+    <section id="teaching" class="activity" aria-labelledby="teaching-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">2</span>
+            <h2 id="teaching-h">Learning from the instructor</h2>
+          </div>
+          <div class="activity-body">
           <p>Instructors add their own teaching materials beside the readings: lecture notes, interpretations and reconstructions of arguments. In the demonstration, the instructor's lecture notes introduce Hume's copy principle, quoting the <cite>Enquiry</cite> from the course text.</p>
           <p>These materials are identified as the instructor's own, distinct from the philosopher's text and from any AI explanation, and they can themselves become objects of philosophical engagement: students can attach notes and responses to them, as to any passage they read.</p>
         </div>
+        </div>
+        <figure class="fig">
+          <p class="fig-label"><span class="who">Instructor's materials</span><span class="what">Application view</span></p>
+          <a href="assets/screenshots/reading-desk/rd-lecture-notes.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-lecture-notes.jpg" width="1160" height="738" loading="lazy" alt="The instructor's lecture notes under the heading The copy principle, with a quotation from Hume's Enquiry marked Primary text, verified against the text, and Note and Respond links under each paragraph."></a>
+          <figcaption>The instructor's lecture notes as a student sees them, with a Note and a Respond link under each paragraph and the quotation from Hume marked as verified against the text. The notes are adapted from the faculty's own teaching materials. <a class="fullsize" href="assets/screenshots/reading-desk/rd-lecture-notes.jpg">Full-size image</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot medium">
-        <a href="assets/screenshots/reading-desk/rd-lecture-notes.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-lecture-notes.jpg" width="1160" height="738" loading="lazy" alt="The instructor's lecture notes under the heading The copy principle, with a quotation from Hume's Enquiry marked Primary text, verified against the text, and Note and Respond links under each paragraph."></a>
-        <figcaption>The instructor's lecture notes as a student sees them, with a Note and a Respond link under each paragraph and the quotation from Hume marked as verified against the text. <span class="provenance">Application view; the notes are adapted from the faculty's own teaching materials.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-lecture-notes.jpg">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="read" aria-labelledby="read-h">
-      <div class="activity">
-        <header><p class="serves">Student agency</p><h2 id="read-h">Annotating and asking questions</h2></header>
-        <div class="body">
+    <section id="read" class="activity" aria-labelledby="read-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">3</span>
+            <p class="serves">Student agency</p>
+            <h2 id="read-h">Annotating and asking questions</h2>
+          </div>
+          <div class="activity-body">
           <p>Students select words in a passage and write private notes and questions beside them; each note stays with its passage and can be found there again. The Reading Desk encourages students to form their own questions before they consult AI explanations, but it does not impose that sequence.</p>
           <p>In the demonstration, the student reaches Hume's missing shade of blue, the one shade a person has never seen but can, Hume thinks, imagine, and she asks whether it is a counterexample to Hume's own principle.</p>
         </div>
+        </div>
+        <figure class="fig">
+          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Application view, enlarged</span></p>
+          <a href="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg" tabindex="-1"><picture><source media="(max-width: 40rem)" srcset="assets/screenshots/reading-desk/rd-note-ehu-2-8-panel.png" width="544" height="568"><img src="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg" width="1060" height="864" loading="lazy" alt="Hume's text at EHU 2.8 with the words &ldquo;I believe there are few but will be of opinion that he can&rdquo; selected, and beneath them a private note: If someone could imagine a shade they had never seen, wouldn't that be a counterexample to Hume's copy principle?"></picture></a>
+          <figcaption>Her private note on Hume's <cite>Enquiry</cite>, EHU 2.8, kept with the words she selected. <a class="fullsize" href="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg">Full-size image</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot medium">
-        <a href="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg" width="1060" height="864" loading="lazy" alt="Hume's text at EHU 2.8 with the words &ldquo;I believe there are few but will be of opinion that he can&rdquo; selected, and beneath them a private note: If someone could imagine a shade they had never seen, wouldn't that be a counterexample to Hume's copy principle?"></a>
-        <figcaption>Her private note on Hume's <cite>Enquiry</cite>, EHU 2.8, kept with the words she selected. <span class="provenance">Application view, enlarged.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-note-ehu-2-8.jpg">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="explanations" aria-labelledby="explanations-h">
-      <div class="activity">
-        <header><p class="serves">Transparency and accountability</p><h2 id="explanations-h">Consulting HumeBot</h2></header>
-        <div class="body">
+    <section id="explanations" class="activity wide" aria-labelledby="explanations-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">4</span>
+            <p class="serves">Transparency and accountability</p>
+            <h2 id="explanations-h">Consulting HumeBot</h2>
+          </div>
+          <div class="activity-body">
           <p>The Reading Desk is designed to offer explanations from philosopher-specific AI systems, each grounding its explanations in its philosopher's own writings. HumeBot, for Hume's <cite>Enquiry</cite>, is the first, and so far the only one with research answers; we are developing systems for the course's other philosophers.</p>
           <p>A HumeBot explanation is a substantive interpretation, set out statement by statement, with citations to the passages of Hume on which each statement rests. The explanation shown here is a recorded research answer to a question about the missing shade: HumeBot explains that Hume acknowledges the exception but retains his general principle.</p>
         </div>
+        </div>
+        <figure class="fig typeset">
+          <p class="fig-label"><span class="who">HumeBot's interpretation</span><span class="what">Recorded HumeBot explanation, typeset</span></p>
+          <div class="panel answer">
+            <div class="answer-head">
+              <p class="label app-line"><span class="app-name">HumeBot</span> · Recorded answer: a research example, not approved for classroom use</p>
+              <p class="label q-label">The question HumeBot was asked</p>
+              <p class="asked">If Hume admits that someone could form the idea of a shade of blue he has never seen, hasn't he refuted his own principle? Why does he let the concession stand?</p>
+            </div>
+            <div class="answer-body">
+              <p class="label">HumeBot's answer <span class="badge">AI-generated interpretation</span></p>
+              <ol class="statements">
+                <li>
+                  <p>Not in his own estimation: he grants that the case shows simple ideas are not always derived from their corresponding impressions, but he judges the instance so singular that it is scarcely worth observing and does not, by itself, warrant altering his general maxim.</p>
+                  <p class="cites">Cites EHU 2.8</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 1</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.8</span> And this may serve as a proof, that the simple ideas are not always, in every instance, derived from the correspondent impressions;</p>
+                      <p><span class="loc">EHU 2.8</span> though this instance is so singular, that it is scarcely worth our observing, and does not merit, that for it alone we should alter our general maxim.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>The principle holds that all our ideas, the fainter perceptions, are copies of our impressions, the livelier ones. Any idea, however compounded or sublime, resolves into simple ideas copied from some earlier feeling or sentiment.</p>
+                  <p class="cites">Cites EHU 2.5, EHU 2.6</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 2</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.5</span> Or, to express myself in philosophical language, all our ideas or more feeble perceptions are copies of our impressions or more lively ones.</p>
+                      <p><span class="loc">EHU 2.6</span> First, when we analyse our thoughts or ideas, however compounded or sublime, we always find, that they resolve themselves into such simple ideas as were copied from a precedent feeling or sentiment.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>Hume presents the principle as holding universally. He invites anyone who doubts that it holds without exception to refute it by producing an idea not derived from that source, and he treats actual feeling and sensation as the only way an idea can reach the mind.</p>
+                  <p class="cites">Cites EHU 2.6, EHU 2.7</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 3</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.6</span> Those who would assert, that this position is not universally true nor without exception, have only one, and that an easy method of refuting it;</p>
+                      <p><span class="loc">EHU 2.6</span> by producing that idea, which, in their opinion, is not derived from this source.</p>
+                      <p><span class="loc">EHU 2.7</span> because the ideas of them have never been introduced to us, in the only manner, by which an idea can have access to the mind, to wit, by the actual feeling and sensation.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>The case is a person who has had his sight for thirty years and knows colours of all kinds except one shade of blue. When all the other shades of blue are set before him from deepest to lightest, he perceives a blank where the missing shade belongs.</p>
+                  <p class="cites">Cites EHU 2.8</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 4</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.8</span> Suppose, therefore, a person to have enjoyed his sight for thirty years, and to have become perfectly acquainted with colours of all kinds, except one particular shade of blue, for instance, which it never has been his fortune to meet with.</p>
+                      <p><span class="loc">EHU 2.8</span> Let all the different shades of that colour, except that single one, be placed before him, descending gradually from the deepest to the lightest;</p>
+                      <p><span class="loc">EHU 2.8</span> it is plain, that he will perceive a blank, where that shade is wanting, and will be sensible, that there is a greater distance in that place between the contiguous colours than in any other.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>Hume asks whether this person could use his own imagination to supply the deficiency and form the idea of that shade, though his senses never conveyed it, and he believes few would deny that he can.</p>
+                  <p class="cites">Cites EHU 2.8</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 5</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.8</span> Now I ask, whether it be possible for him, from his own imagination, to supply this deficiency, and raise up to himself the idea of that {p.22} particular shade, though it had never been conveyed to him by his senses?</p>
+                      <p><span class="loc">EHU 2.8</span> I believe there are few but will be of opinion that he can:</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>Measured against the principle's universal form, the case does count as an exception. Hume himself calls it a contradictory phenomenon which may prove that ideas can, at least in principle, arise independently of their corresponding impressions, and it is just the kind of counterexample his challenge invited.</p>
+                  <p class="cites">Cites EHU 2.8, EHU 2.6</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 6</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.8</span> There is, however, one contradictory phænomenon, which may prove, that it is not absolutely impossible for ideas to arise, independent of their correspondent impressions.</p>
+                      <p><span class="loc">EHU 2.6</span> Those who would assert, that this position is not universally true nor without exception, have only one, and that an easy method of refuting it;</p>
+                      <p><span class="loc">EHU 2.6</span> by producing that idea, which, in their opinion, is not derived from this source.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>He also has a strong motive to keep the principle: he goes on to say that, if properly used, it might make every dispute equally intelligible and banish the jargon that has brought disgrace on metaphysical reasoning.</p>
+                  <p class="cites">Cites EHU 2.9</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 7</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 2.9</span> but, if a proper use were made of it, might render every dispute equally intelligible, and banish all that jargon, which has so long taken possession of metaphysical reasonings, and drawn disgrace upon them.</p>
+                    </blockquote>
+                  </details>
+                </li>
+                <li>
+                  <p>He does not revise the principle later on. When he returns to it, he calls it a proposition that will not admit of much dispute and restates it as the claim that we cannot think of anything we have not first felt through our external or internal senses.</p>
+                  <p class="cites">Cites EHU 7.4</p>
+                  <details class="support">
+                    <summary><span><span class="when-closed">Show</span><span class="when-open">Hide</span> Hume's words cited in statement 8</span></summary>
+                    <blockquote>
+                      <p><span class="loc">EHU 7.4</span> It seems a proposition, which will not admit of much dispute, that all our ideas are nothing but copies of our impressions, or, in other words, that it is impossible for us to think of any thing, which we have not antecedently felt, either by our external or internal senses.</p>
+                    </blockquote>
+                  </details>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <figcaption>HumeBot's recorded answer: the question it was asked and the complete explanation, with its citations and the words of Hume each statement cites. In the application the textual support stands beside the explanation; this page shows the recorded answer as text and does not run HumeBot. <a class="fullsize" href="assets/screenshots/reading-desk/rd-humebot-answer.png">The answer as laid out in the demonstration</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot detail">
-        <a href="assets/screenshots/reading-desk/rd-humebot-answer.png" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-humebot-answer.png" width="1376" height="939" loading="lazy" alt="HumeBot's recorded answer. The question it was asked: If Hume admits that someone could form the idea of a shade of blue he has never seen, hasn't he refuted his own principle? Why does he let the concession stand? Beneath it, HumeBot's answer, labeled AI-generated interpretation, in eight numbered statements, each followed by citations to paragraphs of the Enquiry."></a>
-        <figcaption>HumeBot's recorded answer: the question it was asked and the complete explanation, with its citations. <span class="provenance">Editorial layout of the application's content, from the demonstration; in the application the textual support stands beside the explanation.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-humebot-answer.png">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="evidence" aria-labelledby="evidence-h">
-      <div class="activity">
-        <header><p class="serves">Transparency and accountability · Contestability</p><h2 id="evidence-h">Examining the evidence</h2></header>
-        <div class="body">
+    <section id="evidence" class="activity wide" aria-labelledby="evidence-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">5</span>
+            <p class="serves">Transparency and accountability · Contestability</p>
+            <h2 id="evidence-h">Examining the evidence</h2>
+          </div>
+          <div class="activity-body">
           <p>AI systems can invent quotations or attach real ones to the wrong place. Before an explanation is shown, the Reading Desk checks each quotation against the course text, its controlled transcription of the historical edition, and readers can open any cited passage in its paragraph and section.</p>
           <p>The check establishes that the quoted words are in the course text at the place cited. It does not establish that they support the interpretation; that judgment belongs to the reader. Students can annotate an explanation and the passages it cites, just as they annotate the reading. In the demonstration, she asks what reason Hume actually gives for keeping his principle.</p>
         </div>
+        </div>
+        <figure class="fig typeset">
+          <p class="fig-label"><span class="who">HumeBot's interpretation and Hume's text</span><span class="what">Editorial composition, typeset</span></p>
+          <div class="panel evidence-view">
+            <div class="part">
+              <p class="label">HumeBot's answer · Statement 1 <span class="badge">AI-generated interpretation</span></p>
+              <p class="judged-statement">Not in his own estimation: he grants that the case shows simple ideas are not always derived from their corresponding impressions, but he judges the instance so singular that it is scarcely worth observing and does not, by itself, warrant altering his general maxim. <span class="cite-chip">EHU 2.8</span></p>
+            </div>
+            <div class="part">
+              <p class="label">Textual support for statement 1 <span class="badge">Hume's words</span></p>
+              <p class="locator">EHU 2.8 · 1777 edition, p. 22</p>
+              <blockquote class="hume">
+                <p>And this may serve as a proof, that the simple ideas are not always, in every instance, derived from the correspondent impressions;</p>
+                <p>though this instance is <mark>so singular</mark>, that it is scarcely worth our observing, and does not merit, that for it alone we should alter our <mark>general maxim</mark>.</p>
+              </blockquote>
+            </div>
+            <div class="notice-box"><p>The cited words have been checked against the course text. You must decide whether they support this interpretation.</p></div>
+          </div>
+          <figcaption>Statement 1 of the explanation with the words of Hume it cites, and the application's notice that the cited words have been checked against the course text but that the reader must decide whether they support the interpretation. <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">The view as shown in the demonstration</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot detail">
-        <a href="assets/screenshots/reading-desk/rd-statement-evidence.png" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-statement-evidence.png" width="1376" height="813" loading="lazy" alt="Statement 1 of HumeBot's explanation, with its textual support from EHU 2.8, the cited words &ldquo;so singular&rdquo; and &ldquo;general maxim&rdquo; highlighted, and the notice: The cited words have been checked against the course text. You must decide whether they support this interpretation."></a>
-        <figcaption>Statement 1 of the explanation with the words of Hume it cites, and the application's notice that the cited words have been checked against the course text but that the reader must decide whether they support the interpretation. <span class="provenance">Editorial layout of the application's content, from the demonstration.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="discuss" aria-labelledby="discuss-h">
-      <div class="activity">
-        <header><p class="serves">Contestability</p><h2 id="discuss-h">Discussing interpretations</h2></header>
-        <div class="body">
+    <section id="discuss" class="activity" aria-labelledby="discuss-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">6</span>
+            <p class="serves">Contestability</p>
+            <h2 id="discuss-h">Discussing interpretations</h2>
+          </div>
+          <div class="activity-body">
           <p>Discussion in the Reading Desk is attached to particular passages of the philosophical text, so that each contribution can be read against the words it concerns. Students decide what to share: a private question becomes a contribution to the course only when its author chooses.</p>
           <p>In the demonstration, she shares her question about the missing shade, and a classmate replies with an alternative: perhaps the person could imagine the missing shade by blending the shades on either side of it.</p>
         </div>
+        </div>
+        <figure class="fig typeset">
+          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Demonstration material, typeset</span></p>
+          <div class="panel discussion-view">
+            <p class="disc-title">Class discussion: Hume’s missing shade of blue</p>
+            <p class="on">On Hume’s <cite>Enquiry</cite>, EHU 2.8 · “<i>I believe there are few but will be of opinion that he can</i>”</p>
+            <p class="who">Demonstration Student <span class="badge">Question</span></p>
+            <p class="contribution">If someone could imagine a shade they had never seen, wouldn't that be a counterexample to Hume's copy principle?</p>
+            <div class="reply">
+              <p class="who">Sample Classmate <span class="replied">replied</span></p>
+              <p class="contribution">Couldn't the person imagine the missing shade by blending the shades on either side of it?</p>
+            </div>
+          </div>
+          <figcaption>The class discussion of EHU 2.8: her shared question and a classmate's reply. In the application the discussion appears beside the passage. <a class="fullsize" href="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg">The discussion as shown in the demonstration</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot medium">
-        <a href="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg" width="1454" height="621" loading="lazy" alt="Class discussion: Hume's missing shade of blue, on EHU 2.8. Demonstration Student, question: If someone could imagine a shade they had never seen, wouldn't that be a counterexample to Hume's copy principle? Sample Classmate replied: Couldn't the person imagine the missing shade by blending the shades on either side of it?"></a>
-        <figcaption>The class discussion of EHU 2.8: her shared question and a classmate's reply. <span class="provenance">Editorial layout of the application's content, from the demonstration; in the application the discussion appears beside the passage.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg">Full-size image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="notebook" aria-labelledby="notebook-h">
-      <div class="activity">
-        <header><p class="serves">Intellectual ownership</p><h2 id="notebook-h">Keeping a Philosophy Notebook</h2></header>
-        <div class="body">
+    <section id="notebook" class="activity" aria-labelledby="notebook-h">
+      <div class="wrap">
+        <div class="activity-text">
+          <div class="activity-head">
+            <span class="n" aria-hidden="true">7</span>
+            <p class="serves">Intellectual ownership</p>
+            <h2 id="notebook-h">Keeping a Philosophy Notebook</h2>
+          </div>
+          <div class="activity-body">
           <p>The Philosophy Notebook holds the notes, questions, passages and reflections a student chooses to keep; nothing enters it automatically. Entries are kept by the course's parts, each with its source: a passage of a primary text, the student's own note, or an AI-generated statement identified as such. Entries can be revised, and their earlier versions remain, so the notebook records how a student's thinking develops.</p>
           <p>Students can revisit their earlier thinking, connect ideas across philosophers and draw upon their accumulated work as a basis for their own independent philosophical writing. The notebook can be exported as a Word document. The Reading Desk does not outline, organize or draft assessed papers, and it does not synthesize a student's work for them.</p>
         </div>
+        </div>
+        <figure class="fig">
+          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Application view</span></p>
+          <a href="assets/screenshots/reading-desk/rd-notebook-entry.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-entry.jpg" width="1010" height="820" loading="lazy" alt="A Philosophy Notebook entry in Part I: Perhaps the imagination can blend familiar shades to form the missing one. The idea would still depend on experience, even though it wouldn't be copied directly from an impression. Beneath it, its source, her note on EHU 2.8, and its earlier version: The missing shade of blue seems to contradict Hume's copy principle."></a>
+          <figcaption>One entry: her reflection on the missing shade, revised, with its source and its earlier version. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-entry.jpg">Full-size image</a></figcaption>
+        </figure>
+        <figure class="fig fig-wide">
+          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Synthetic Notebook export</span></p>
+          <a href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-export-pages.jpg" width="1758" height="764" loading="lazy" alt="Twelve pages of the Philosophy Notebook exported to Word, side by side in two rows: dense pages of reflections, each followed by its source, under the headings Part I, Epistemology and Metaphysics; Part II, Value Theory; and Part III, Political Theory."></a>
+          <figcaption>The whole notebook exported to Word: twelve pages, 44 entries across the course's three parts and all six philosophers, composed for the demonstration and shown as macOS Quick Look displays the document. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg">Larger image</a></figcaption>
+        </figure>
       </div>
-      <figure class="shot medium">
-        <a href="assets/screenshots/reading-desk/rd-notebook-entry.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-entry.jpg" width="1010" height="820" loading="lazy" alt="A Philosophy Notebook entry in Part I: Perhaps the imagination can blend familiar shades to form the missing one. The idea would still depend on experience, even though it wouldn't be copied directly from an impression. Beneath it, its source, her note on EHU 2.8, and its earlier version: The missing shade of blue seems to contradict Hume's copy principle."></a>
-        <figcaption>One entry: her reflection on the missing shade, revised, with its source and its earlier version. <span class="provenance">Application view.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-entry.jpg">Full-size image</a></figcaption>
-      </figure>
-      <figure class="shot detail">
-        <a href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-export-pages.jpg" width="1758" height="764" loading="lazy" alt="Twelve pages of the Philosophy Notebook exported to Word, side by side in two rows: dense pages of reflections, each followed by its source, under the headings Part I, Epistemology and Metaphysics; Part II, Value Theory; and Part III, Political Theory."></a>
-        <figcaption>The whole notebook exported to Word: twelve pages, 44 entries across the course's three parts and all six philosophers. <span class="provenance">Synthetic writing composed for the demonstration; the pages as macOS Quick Look displays the document.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg">Larger image</a></figcaption>
-      </figure>
     </section>
 
-    <section id="aims" aria-labelledby="aims-h">
-      <h2 id="aims-h">Private by default</h2>
+    <section id="aims" class="private" aria-labelledby="aims-h">
+      <div class="wrap">
+        <h2 id="aims-h">Private by default</h2>
       <p>Private notes, questions and named reading histories are not routinely available to instructors. Students decide which parts of their intellectual work to share. <a href="readiness.html#boundaries">Privacy and access provisions</a></p>
+      </div>
     </section>
 
-    <div class="closing">
+    <div class="closing bone">
       <section id="status" aria-labelledby="status-h">
         <h2 id="status-h">What is built, and what is still research</h2>
         <p>The reading, annotation, discussion, notebook and teaching environment has been implemented and tested as software using a demonstration course, and we plan to introduce it in Spring 2027. AI explanations for students remain a subject of research, and the environment's educational effectiveness has not yet been studied.</p>

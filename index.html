@@ -12,59 +12,87 @@
   <meta property="og:description" content="How can AI help students understand philosophy without doing their thinking for them? A faculty-led research project at the University of Minnesota Morris.">
   <meta property="og:url" content="https://mdcollier.github.io/humebot-site/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site home">
+  <header class="site">
     <div class="bar">
-      <nav aria-label="Site">
+      <a class="brand" href="index.html">Modern Philosophy Reading Desk</a>
+      <nav class="site-nav" aria-label="Site">
         <ul>
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="reading-desk.html">Reading Desk</a></li>
+          <li><a href="how-it-works.html">HumeBot</a></li>
+          <li><a href="demo.html">Demonstrations</a></li>
+          <li><a href="reports.html">Research</a></li>
+          <li class="lab-item"><a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></li>
+        </ul>
+      </nav>
+      <details class="site-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Site">
+          <ul>
             <li><a href="index.html" aria-current="page">Overview</a></li>
             <li><a href="reading-desk.html">Reading Desk</a></li>
             <li><a href="how-it-works.html">HumeBot</a></li>
             <li><a href="demo.html">Demonstrations</a></li>
             <li><a href="reports.html">Research</a></li>
-        </ul>
-      </nav>
-      <a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
+            <li><a class="lab" href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a></li>
+          </ul>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <main id="main" class="v3 home">
-    <div class="hero with-film">
-      <div class="hero-title">
-        <h1>Modern Philosophy Reading Desk</h1>
+  <main id="main" class="v4 home">
+    <div class="hero">
+      <div class="wrap hero-head">
+        <h1 class="project">Modern Philosophy Reading Desk</h1>
         <p class="subtitle">Responsible AI for philosophical reading and inquiry</p>
+        <p class="question">How can AI help students understand philosophy <span class="turn">without doing their thinking for them</span><span class="qm">?</span></p>
       </div>
-      <div class="hero-text">
-        <p class="question">How can AI help students understand philosophy without doing their thinking for them?</p>
-        <p class="intro">The Modern Philosophy Reading Desk is an environment for studying philosophy that we are developing for a course at the University of Minnesota Morris. It brings AI into the traditional activities of philosophical education: reading, questioning, discussion, and reflection.</p>
-        <p class="aim">Our aim is to make AI a resource for philosophical thinking, not a substitute for it.</p>
-        <p class="affiliation">A faculty-led research project at the University of Minnesota Morris</p>
-      </div>
-      <figure class="hero-film" id="demonstration" aria-labelledby="demonstration-h">
-        <p class="hero-film-title" id="demonstration-h">The Reading Desk in practice</p>
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-04_poster_missing_shade.jpg" aria-label="The Modern Philosophy Reading Desk demonstration (December 2026): one student prepares for a class on Hume">
+      <div class="hero-split">
+        <div class="hero-text">
+          <p class="intro">The Modern Philosophy Reading Desk is an environment for studying philosophy that we are developing for a course at the University of Minnesota Morris. It brings AI into the traditional activities of philosophical education: reading, questioning, discussion, and reflection.</p>
+          <p class="aim">Our aim is to make AI a resource for philosophical thinking, not a substitute for it.</p>
+          <p class="affiliation">A faculty-led research project at the University of Minnesota Morris</p>
+        </div>
+        <figure class="hero-film field" id="demonstration" aria-labelledby="demonstration-h">
+          <p class="film-label" id="demonstration-h">The Reading Desk in practice</p>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-04_poster_missing_shade.jpg" aria-label="The Modern Philosophy Reading Desk demonstration (December 2026): one student prepares for a class on Hume">
           <source src="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-04.mp4" type="video/mp4">
           <track kind="captions" src="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-04_captions.vtt" srclang="en" label="English captions" default>
           <p>Your browser cannot play this video. <a href="assets/reading-desk-demo/Reading_Desk_Demonstration_2026-12-04.mp4">Open the narrated MP4</a> or read the <a href="reading-desk-demo-transcript.html">descriptive transcript</a>.</p>
         </video>
-        <figcaption>One student prepares for a class on Hume. A demonstration of 4 minutes 50 seconds, with captions.<br><a href="reading-desk-demo-transcript.html">Descriptive transcript</a> · <a href="demo.html">Both demonstrations</a></figcaption>
-      </figure>
+          <figcaption>One student prepares for a class on Hume. A demonstration of 4 minutes 50 seconds, with captions.<br><a href="reading-desk-demo-transcript.html">Descriptive transcript</a> · <a href="demo.html">Both demonstrations</a></figcaption>
+        </figure>
+      </div>
     </div>
 
-    <section id="what" aria-labelledby="what-h">
-      <h2 id="what-h">AI and philosophical inquiry</h2>
-      <p>A student puzzled by a page of Hume can now ask an AI system what it means and receive a fluent, confident explanation in seconds. Two questions follow. What must such an explanation be like to deserve a place in the study of philosophy? And what becomes of the student's own reading, questioning and judgment, which the study of philosophy exists to develop?</p>
-      <p>The project investigates both questions, drawing on the readings of an undergraduate course on Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill. It begins from the intellectual activity rather than the technology, and asks in practice how AI assistance can serve that activity.</p>
+    <section id="what" class="band" aria-labelledby="what-h">
+      <div class="wrap">
+        <h2 id="what-h">AI and philosophical inquiry</h2>
+        <p class="lead">A student puzzled by a page of Hume can now ask an AI system what it means and receive a fluent, confident explanation in seconds. Two questions follow.</p>
+      </div>
+      <div class="two-q field">
+        <p>What must such an explanation be like to deserve a place in the study of philosophy?</p>
+        <span class="divider" aria-hidden="true"></span>
+        <p>And what becomes of the student's own reading, questioning and judgment, which the study of philosophy exists to develop?</p>
+      </div>
+      <div class="wrap">
+        <p>The project investigates both questions, drawing on the readings of an undergraduate course on Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill. It begins from the intellectual activity rather than the technology, and asks in practice how AI assistance can serve that activity.</p>
+      </div>
     </section>
 
-    <section id="programmes" aria-labelledby="programmes-h">
-      <h2 id="programmes-h">Two complementary research programs</h2>
-      <p class="section-lead">Both programs address one question: how can AI support philosophical reading and interpretation while preserving textual accuracy, interpretive accountability, and independent judgment?</p>
-      <div class="programmes">
+    <section id="programmes" class="band" aria-labelledby="programmes-h">
+      <div class="wrap">
+        <h2 id="programmes-h">Two complementary research programs</h2>
+        <p class="section-lead">Both programs address one question: how can AI support philosophical reading and interpretation while preserving textual accuracy, interpretive accountability, and independent judgment?</p>
+        <div class="programmes">
         <div class="rd">
           <p class="program-role">Philosophical education and inquiry</p>
           <h3>The Modern Philosophy Reading Desk</h3>
@@ -80,55 +108,78 @@
           <p><a class="more" href="how-it-works.html">Explore HumeBot research</a></p>
         </div>
       </div>
-      <p class="relation">The programs inform each other: HumeBot's research shapes how AI explanations are presented and examined in the Reading Desk, and the Reading Desk asks what such explanations can contribute to a student's own philosophical understanding.</p>
+        <p class="relation">The programs inform each other: HumeBot's research shapes how AI explanations are presented and examined in the Reading Desk, and the Reading Desk asks what such explanations can contribute to a student's own philosophical understanding.</p>
+      </div>
     </section>
 
-    <section id="principles" aria-labelledby="principles-h">
-      <h2 id="principles-h">Four principles</h2>
-      <p class="section-lead">Four principles guide our approach to responsible AI in philosophical education. Each can be seen at work in the demonstration.</p>
-      <div class="principles four">
+    <section id="principles" class="band" aria-labelledby="principles-h">
+      <div class="wrap">
+        <h2 id="principles-h">Four principles</h2>
+        <p class="section-lead">Four principles guide our approach to responsible AI in philosophical education. Each can be seen at work in the demonstration.</p>
+        <div class="principles four">
         <div>
+          <span class="numeral" aria-hidden="true">1</span>
           <h3>Student agency</h3>
           <p>Students develop their own questions and direct their philosophical inquiry.</p>
           <p class="example"><span class="example-label">In the demonstration:</span> she writes her own question beside a passage of Hume before consulting any AI explanation.</p>
         </div>
         <div>
+          <span class="numeral" aria-hidden="true">2</span>
           <h3>Transparency and accountability</h3>
           <p>AI explanations make their textual evidence available for inspection.</p>
           <p class="example"><span class="example-label">In the demonstration:</span> each statement of HumeBot's explanation is shown with the passages of Hume it cites, which she can open and read in context.</p>
         </div>
         <div>
+          <span class="numeral" aria-hidden="true">3</span>
           <h3>Contestability</h3>
           <p>Students can question AI explanations and consider alternative interpretations.</p>
           <p class="example"><span class="example-label">In the demonstration:</span> she questions a statement of the explanation in her notes, and a classmate answers the question she shared with an alternative interpretation.</p>
         </div>
         <div>
+          <span class="numeral" aria-hidden="true">4</span>
           <h3>Intellectual ownership</h3>
           <p>Students develop, revise and retain their own philosophical work.</p>
           <p class="example"><span class="example-label">In the demonstration:</span> she chooses what to keep in her Philosophy Notebook, revises it as her thinking develops, and exports it for her own writing.</p>
         </div>
       </div>
-    </section>
-
-    <section id="why" aria-labelledby="why-h">
-      <h2 id="why-h">The idea behind the design</h2>
-      <div class="idea-grid">
-        <div>
-          <blockquote class="statement">
-            <p>Educational AI should be designed around the epistemic norms of the activity it is meant to support, rather than around a generic conception of a helpful conversational assistant.</p>
-          </blockquote>
-          <p>For the study of a philosophical text, those norms are familiar to anyone who teaches the subject. A claim about what an author held has to answer to what the author wrote. An interpretation is offered with reasons, and the reasons can be examined. No reader, however expert, is beyond challenge. Students can learn from the explanations of others, but they must ultimately develop their own understanding and philosophical judgments.</p>
-          <p>Two ideas follow for AI assistance. <strong>What can be checked must not stand in for what must be judged.</strong> Software can establish that a quotation corresponds to a controlled transcription of the text at the place cited. That is not an independent verification of the historical source, and it does not show that the interpretation is sound, or that a student who has read an excellent explanation has understood it. And <strong>responsibility is shared.</strong> Those who provide AI assistance are responsible for its quality, and students for their own philosophical judgments; an excellent explanation should not take that work from them.</p>
-          <p class="more-line"><a class="more" href="reports.html#ideas">The research behind these ideas</a></p>
-        </div>
-        <figure class="shot">
-          <a href="assets/screenshots/reading-desk/rd-statement-evidence.png" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-statement-evidence.png" width="1376" height="813" loading="lazy" alt="Statement 1 of a HumeBot explanation: Hume grants that the case shows simple ideas are not always derived from their corresponding impressions, but judges the instance so singular that it does not warrant altering his general maxim. Beneath it, the textual support from EHU 2.8, with the words &ldquo;so singular&rdquo; and &ldquo;general maxim&rdquo; highlighted, and the notice: The cited words have been checked against the course text. You must decide whether they support this interpretation."></a>
-          <figcaption>One statement of a HumeBot explanation with the words of Hume it cites. The application has checked the cited words against the course text, a controlled transcription; whether they support the interpretation is left to the reader. <span class="provenance">Editorial layout of the application's content, from the demonstration.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">Full-size image</a></figcaption>
-        </figure>
       </div>
     </section>
 
-    <div class="closing">
+    <section id="why" class="band" aria-labelledby="why-h">
+      <div class="wrap">
+        <h2 id="why-h">The idea behind the design</h2>
+        <blockquote class="statement">
+            <p>Educational AI should be designed around the epistemic norms of the activity it is meant to support, rather than around a generic conception of a helpful conversational assistant.</p>
+          </blockquote>
+        <p>For the study of a philosophical text, those norms are familiar to anyone who teaches the subject. A claim about what an author held has to answer to what the author wrote. An interpretation is offered with reasons, and the reasons can be examined. No reader, however expert, is beyond challenge. Students can learn from the explanations of others, but they must ultimately develop their own understanding and philosophical judgments.</p>
+        <p>Two ideas follow for AI assistance. <strong>What can be checked must not stand in for what must be judged.</strong> Software can establish that a quotation corresponds to a controlled transcription of the text at the place cited. That is not an independent verification of the historical source, and it does not show that the interpretation is sound, or that a student who has read an excellent explanation has understood it. And <strong>responsibility is shared.</strong> Those who provide AI assistance are responsible for its quality, and students for their own philosophical judgments; an excellent explanation should not take that work from them.</p>
+      </div>
+      <figure class="checked-judged">
+        <p class="distinction"><span class="d-a">What can be checked</span> <span class="d-m">must not stand in for</span> <span class="d-b">what must be judged.</span></p>
+        <div class="split bleed">
+          <div class="bone">
+            <p class="fig-label"><span class="who">Hume's text</span><span class="what">The words statement 1 cites</span></p>
+            <p class="locator">EHU 2.8 · 1777 edition, p. 22</p>
+            <blockquote class="hume">
+              <p>And this may serve as a proof, that the simple ideas are not always, in every instance, derived from the correspondent impressions;</p>
+              <p>though this instance is <mark>so singular</mark>, that it is scarcely worth our observing, and does not merit, that for it alone we should alter our <mark>general maxim</mark>.</p>
+            </blockquote>
+            <p class="notice-line">The cited words have been checked against the course text.</p>
+          </div>
+          <div class="field">
+            <p class="fig-label"><span class="who">HumeBot's interpretation</span><span class="what">Statement 1 of a recorded explanation</span></p>
+            <p class="judged-statement">Not in his own estimation: he grants that the case shows simple ideas are not always derived from their corresponding impressions, but he judges the instance so singular that it is scarcely worth observing and does not, by itself, warrant altering his general maxim.</p>
+            <p class="notice-line judge">You must decide whether they support this interpretation.</p>
+          </div>
+        </div>
+        <figcaption>One statement of a HumeBot explanation with the words of Hume it cites. The application has checked the cited words against the course text, a controlled transcription; whether they support the interpretation is left to the reader. <span class="provenance">Editorial composition from the demonstration, typeset.</span> <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">The view as shown in the demonstration</a></figcaption>
+      </figure>
+      <div class="wrap">
+        <p class="more-line"><a class="more" href="reports.html#ideas">The research behind these ideas</a></p>
+      </div>
+    </section>
+
+    <div class="closing bone">
       <section id="status" aria-labelledby="status-h">
         <h2 id="status-h">Where the project stands</h2>
         <p>The Reading Desk's reading and teaching environment has been implemented and tested as software using a demonstration course. We plan to introduce the Modern Philosophy Reading Desk in Spring 2027 at the University of Minnesota Morris, in Philosophy 3151: History of Modern Philosophy.</p>

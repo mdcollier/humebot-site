@@ -4,6 +4,7 @@ This repository contains **only the public website of the Modern Philosophy Read
 project website until November 2026; the repository keeps its original name and address). It is a small static site:
 - HTML and CSS only, with one inline SVG diagram in two layouts;
 - no build step, framework or scripts on the site; `tools/harness_diagram_current.py` (standard-library Python, run by hand) generates the current HumeBot diagram inlined in `how-it-works.html`, and `tools/harness_diagram.py` regenerated the November 2026 diagram kept in `assets/diagram/`; the six PDF reports in `reports/` are built by hand from their Markdown sources with `tools/reports/build_reports.py` (Python with `markdown`, `pypdf` and Playwright's Chrome);
+- two typefaces served from this site, Newsreader and Schibsted Grotesk, under the SIL Open Font License (`assets/fonts/`, with their licences);
 - no analytics, cookies or forms.
 
 Open `index.html` locally to preview it, or serve the directory with any static file server.
@@ -50,6 +51,7 @@ repository is copied here wholesale.
 | `assets/demo-v1/`, `assets/demo/` | The HumeBot Demonstration film and the 8 November recording |
 | `assets/diagram/`, `tools/harness_diagram.py` | The harness diagram as published in November 2026 and the script that generated it |
 | `tools/harness_diagram_current.py` | The script that generates the current HumeBot diagram |
+| `assets/fonts/` | The site's two typefaces (WOFF2, Latin subsets), their licences and sources |
 
 ## History
 
@@ -86,5 +88,13 @@ repository is copied here wholesale.
   four central ideas and five strands of research; detailed status is gathered on the readiness page, linked from
   every page's footer. The six Version 1.0 report PDFs, both films, their captions and transcripts, and every page
   address and anchor are unchanged.
+- **[date of publication].** A new visual identity, accepted by the faculty on 4 December 2026, applied to every page
+  with the second pass: the typefaces Newsreader and Schibsted Grotesk, served from this site; bone, near-black and
+  vermilion, with coordinated light and dark schemes; an Overview that opens with the project's question and the
+  demonstration; HumeBot's recorded answer, one of its statements with the words of Hume it cites, and the class
+  discussion from the demonstration typeset as text, with the original images linked; labels on the Reading Desk page
+  saying whose work each image shows and what kind of material it is; and a menu for narrow screens that needs no
+  script. The films, captions, transcripts, the diagrams' content, the six PDFs and every page address and anchor are
+  unchanged.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

@@ -80,7 +80,7 @@ repository is copied here wholesale.
   the four principles that guide the Reading Desk's design, with its captions, poster and a new descriptive transcript;
   the Demonstrations page's film section rewritten for it, and its length and description updated on the Overview and
   Reading Desk pages.
-- **[date of publication].** A second editorial and visual pass across the principal pages: the Overview opens with the
+- **2026-12-04.** A second editorial and visual pass across the principal pages: the Overview opens with the
   demonstration's question, a short introduction and the film, then the two research programs, the four principles
   with examples, and the idea behind the design; the Reading Desk page follows a course's activities, with images from
   the December 2026 demonstration; the HumeBot page explains why its question matters and how the system works before
@@ -88,7 +88,7 @@ repository is copied here wholesale.
   four central ideas and five strands of research; detailed status is gathered on the readiness page, linked from
   every page's footer. The six Version 1.0 report PDFs, both films, their captions and transcripts, and every page
   address and anchor are unchanged.
-- **[date of publication].** A new visual identity, accepted by the faculty on 4 December 2026, applied to every page
+- **2026-12-04.** A new visual identity, accepted by the faculty on 4 December 2026, applied to every page
   with the second pass: the typefaces Newsreader and Schibsted Grotesk, served from this site; bone, near-black and
   vermilion, with coordinated light and dark schemes; an Overview that opens with the project's question and the
   demonstration; HumeBot's recorded answer, one of its statements with the words of Hume it cites, and the class

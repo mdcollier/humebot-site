@@ -92,7 +92,8 @@ repository is copied here wholesale.
   with the second pass: the typefaces Newsreader and Schibsted Grotesk, served from this site; bone, near-black and
   vermilion, with coordinated light and dark schemes; an Overview that opens with the project's question and the
   demonstration; HumeBot's recorded answer, one of its statements with the words of Hume it cites, and the class
-  discussion from the demonstration typeset as text, with the original images linked; labels on the Reading Desk page
+  discussion from the demonstration typeset as text, with the original images linked, and one editorial note, marked as
+  such, on the evidence for statement 8; labels on the Reading Desk page
   saying whose work each image shows and what kind of material it is; and a menu for narrow screens that needs no
   script. The films, captions, transcripts, the diagrams' content, the six PDFs and every page address and anchor are
   unchanged.

@@ -145,7 +145,7 @@ header.site .bar { width: min(var(--wide), 100% - 2 * var(--gutter)); margin-inl
 .site-menu > nav ul { list-style: none; margin: 0; padding: 0; }
 .site-menu > nav a { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--rule); font-size: 1.0625rem; }
 @media (max-width: 75rem) { .site-nav .lab-item { display: none; } }
-@media (max-width: 26rem) { .brand { font-size: 1rem; } }
+@media (max-width: 26rem) { header.site .bar { gap: 0.75rem; } .brand { font-size: 0.97rem; letter-spacing: -0.01em; } .site-menu > summary { padding: 0.5rem 0.7rem; gap: 0.45rem; } }
 @media (max-width: 56rem) {
   .site-nav { display: none; }
   .site-menu { display: block; }
@@ -195,15 +195,14 @@ main:not(.v4) > h1 { max-width: 52rem; font-size: clamp(2.125rem, 1.5rem + 2.2vw
 figure img, .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
 figcaption { font-family: var(--sans); font-size: 0.875rem; line-height: 1.5; color: var(--ink-2); margin-top: 0.7rem; max-width: 46rem; }
 figcaption .provenance { color: var(--ink-3); }
-.fullsize { white-space: nowrap; }
+.fullsize { overflow-wrap: break-word; }
 .shot { margin: 1.5rem 0 0; }
 .shot.medium { max-width: 52rem; }
 img.on-paper { background: #fbfaf7; }
 
 /* 7. Overview ------------------------------------------------------------ */
 .home .hero-head { padding: clamp(1.4rem, 2.6vw, 2.25rem) 0 clamp(1.25rem, 2.2vw, 1.9rem); }
-.home .project { font-weight: 500; font-size: clamp(1.5rem, 1.25rem + 0.9vw, 2rem); line-height: 1.15; letter-spacing: -0.01em; }
-.home .subtitle { margin: 0.35rem 0 0; font-family: var(--sans); font-size: 0.9375rem; color: var(--ink-2); max-width: none; }
+.home .subtitle { margin: 0; font-family: var(--sans); font-size: 1rem; line-height: 1.45; color: var(--ink-2); max-width: none; }
 .question { font-weight: 300; line-height: 1.05; letter-spacing: -0.022em; max-width: none; text-wrap: balance; }
 .home .question { font-size: clamp(2.25rem, 1.2rem + 2.75vw, 3.75rem); margin: clamp(0.9rem, 1.8vw, 1.4rem) 0 0; max-width: 21em; }
 .question .turn { font-style: italic; }
@@ -312,6 +311,9 @@ mark { background: transparent; color: inherit; text-decoration: underline; text
 .support blockquote p { margin: 0 0 0.45rem; }
 .support .loc { font-family: var(--sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; color: var(--ink-2); margin-right: 0.4rem; }
 .evidence-view { max-width: 54rem; }
+.ed-note { margin: 0.9rem 0 0.3rem; padding: 0.7rem 0.9rem 0.75rem; border: 1px dashed var(--ink-3); max-width: 40rem; }
+.ed-note .label { margin: 0 0 0.3rem; color: var(--ink-2); }
+.ed-note p:not(.label) { margin: 0; font-family: var(--sans); font-size: 0.9375rem; line-height: 1.5; color: var(--ink); max-width: none; }
 .evidence-view .part + .part { margin-top: 1.4rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
 .evidence-view .part > .label { margin-bottom: 0.6rem; }
 .evidence-view .notice-box { margin-top: 1.4rem; padding: 0.85rem 1rem; border: 1px solid var(--ink-3); }

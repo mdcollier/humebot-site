@@ -118,7 +118,7 @@ small, .small { font-family: var(--sans); font-size: 0.875rem; line-height: 1.5;
   font-family: var(--sans); font-weight: 600; font-size: 0.75rem; line-height: 1.35; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-2);
 }
 .more, .links a { font-family: var(--sans); font-weight: 600; font-size: 0.9375rem; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
-.more::after { content: "\00a0\2192" / ""; }
+.more::after { content: "\00a0\2192"; content: "\00a0\2192" / ""; }
 
 /* 4. Header and navigation ---------------------------------------------- */
 header.site { position: relative; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -295,15 +295,15 @@ mark { background: transparent; color: inherit; text-decoration: underline; text
 .statements { list-style: none; margin: 0; padding: 0; counter-reset: st; }
 .statements > li { counter-increment: st; position: relative; max-width: none; margin: 0; padding: 0.9rem 0 0.9rem 2.4rem; border-top: 1px solid var(--rule); }
 .statements > li:first-child { border-top: 0; padding-top: 0.2rem; }
-.statements > li::before { content: counter(st) / ""; position: absolute; left: 0; top: 0.8rem; font-family: var(--serif); font-weight: 400; font-size: 1.25rem; line-height: 1.2; color: var(--ink-3); font-variant-numeric: lining-nums; }
+.statements > li::before { content: counter(st); content: counter(st) / ""; position: absolute; left: 0; top: 0.8rem; font-family: var(--serif); font-weight: 400; font-size: 1.25rem; line-height: 1.2; color: var(--ink-3); font-variant-numeric: lining-nums; }
 .statements > li:first-child::before { top: 0.05rem; }
 .statements p { margin: 0; max-width: 40rem; }
 .cites { font-family: var(--sans); font-size: 0.875rem; color: var(--ink-2); margin-top: 0.4rem !important; }
 .support { margin-top: 0.5rem; font-family: var(--sans); font-size: 0.875rem; }
 .support > summary { cursor: pointer; list-style: none; color: var(--ink); font-weight: 600; min-height: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; }
 .support > summary::-webkit-details-marker { display: none; }
-.support > summary::before { content: "+" / ""; display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--ink-3); font-weight: 500; line-height: 1; }
-.support[open] > summary::before { content: "\2212" / ""; }
+.support > summary::before { content: "+"; content: "+" / ""; display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--ink-3); font-weight: 500; line-height: 1; }
+.support[open] > summary::before { content: "\2212"; content: "\2212" / ""; }
 .support > summary:hover { text-decoration: underline; text-decoration-color: var(--verm); text-underline-offset: 0.3em; }
 .support .when-open, .support[open] .when-closed { display: none; }
 .support[open] .when-open { display: inline; }
@@ -337,7 +337,7 @@ mark { background: transparent; color: inherit; text-decoration: underline; text
 .standards .field p:not(.label) { font-style: italic; }
 ol.stages-row { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem clamp(1.5rem, 3vw, 3rem); counter-reset: stage; }
 ol.stages-row li { counter-increment: stage; margin: 0; max-width: none; padding-top: 0.75rem; border-top: 1px solid var(--line); font-size: 1.1875rem; line-height: 1.4; }
-ol.stages-row li::before { content: counter(stage) / ""; display: block; font-weight: 300; font-size: 2rem; line-height: 1; color: var(--ink-2); margin-bottom: 0.45rem; font-variant-numeric: lining-nums; }
+ol.stages-row li::before { content: counter(stage); content: counter(stage) / ""; display: block; font-weight: 300; font-size: 2rem; line-height: 1; color: var(--ink-2); margin-bottom: 0.45rem; font-variant-numeric: lining-nums; }
 .harness-fig { margin: clamp(1.75rem, 3.5vw, 2.5rem) 0 0; padding: clamp(1rem, 3vw, 2.25rem); background: var(--bone); --paper: var(--bg); --panel: var(--bone); }
 .harness-fig svg { display: block; width: 100%; height: auto; max-width: 66rem; margin-inline: auto; }
 .harness-fig svg .hbd-serif { font-family: var(--serif); }

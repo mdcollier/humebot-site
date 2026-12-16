@@ -33,20 +33,20 @@ repository is copied here wholesale.
 
 | file | purpose |
 |---|---|
-| `index.html` | Overview: the research question, the governing principle, the two ideas that organize the research, the two research programmes, the research in practice, status |
+| `index.html` | Overview: the opening question and the Reading Desk film, AI and philosophical inquiry, the two complementary programmes, the four principles with examples, the idea behind the design, status and contact |
 | `reading-desk.html` | Reading Desk: an illustrated account of the environment's principal features, with screenshots of the development application, privacy commitments and status |
 | `how-it-works.html` | HumeBot: the original research programme, what it investigates, the normative harness and its current diagram, principal findings, research status |
 | `demo.html` | Demonstrations: the Modern Philosophy Reading Desk demonstration (December 2026) and the HumeBot Demonstration (November 2026) |
 | `reading-desk-demo-transcript.html`, `demo-transcript.html` | Descriptive transcripts of the two films |
 | `demo-details.html` | About the HumeBot Demonstration film, with the 8 November recording of the development build |
-| `reports.html` | Research: the two programmes, findings, four areas of Reading Desk research, the six HumeBot Research Reports with dated notes |
+| `reports.html` | Research: four central ideas, five strands of research, the six HumeBot Research Reports with dated notes, and where the research stands |
 | `report-notes.html` | Editorial notes on the six HumeBot Research Reports, with the November 2026 harness diagram |
 | `sources.html` | Scholarly texts and sources: editions, copies and page-image sources of the course's works |
 | `readiness.html` | Development and classroom readiness |
 | `reports/`, `tools/reports/` | The six HumeBot Research Reports (Version 1.0 PDFs, unchanged), their sources and the report builder |
 | `open-weight-research.html` | Open-Weight Model Research, a dated research record, linked from HumeBot and Research |
 | `about.html`, `evidence.html`, `status.html`, `university-it.html` | Superseded-page notices |
-| `assets/reading-desk-demo/` | The Reading Desk demonstration film, its captions and poster |
+| `assets/reading-desk-demo/` | The Reading Desk demonstration film, its captions and its two posters |
 | `assets/screenshots/reading-desk/` | Screenshots of the development application on the Reading Desk page, synthetic data only |
 | `assets/demo-v1/`, `assets/demo/` | The HumeBot Demonstration film and the 8 November recording |
 | `assets/diagram/`, `tools/harness_diagram.py` | The harness diagram as published in November 2026 and the script that generated it |
@@ -97,5 +97,16 @@ repository is copied here wholesale.
   saying whose work each image shows and what kind of material it is; and a menu for narrow screens that needs no
   script. The films, captions, transcripts, the diagrams' content, the six PDFs and every page address and anchor are
   unchanged.
+- **[date of publication].** The Reading Desk demonstration of 4 December 2026 replaced by its refresh of 16 December 2026 (4 min 50 s),
+  with the same narration, captions, length and scenes: every view of the application is a new capture of the
+  development release 1.76.1-dev.1, the editorial layouts are replaced by the application's own pages, and the
+  question's sources and request disclosure are shown. The earlier film's files remain in this repository's history.
+  The Reading Desk page's screenshots replaced by captures of the same release. The pages corrected for the two
+  complementary programmes decided on 15 December 2026 (HumeBot Research; the Reading Desk, with AI answering planned
+  through an institutionally approved model and service), the shared answering infrastructure, the textual preparation,
+  and the status of AI answering, which awaits institutional approval and the course instructor's acceptance; the
+  superseded-page notices point to the readiness page; two dated editorial notes added to the report notes. Unchanged:
+  the HumeBot Demonstration film and its pages, the six Version 1.0 report PDFs, the diagrams' content, the visual
+  design, and every page address and anchor.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

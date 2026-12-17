@@ -183,7 +183,7 @@ When a source document changes, update the affected sections by hand and record 
   sentence on the work beyond Hume no longer mentions the unrun Berkeley research candidate. The fonts are served from
   this site under the SIL Open Font License. Unchanged: the six Version 1.0 report PDFs, both films and their captions
   and transcripts, the diagrams' content, and every page address and anchor.
-- [date of publication]: Published on the faculty lead's authorization. The Reading Desk demonstration of 4 December 2026 is replaced by
+- 2026-12-17: Published on the faculty lead's authorization. The Reading Desk demonstration of 4 December 2026 is replaced by
   its refresh (prepared 16 December 2026), with the same narration, captions and length and new captures of the
   application; the earlier film's files remain in this repository's history. The Reading Desk page's screenshots are
   replaced by captures of the same release; the earlier screenshots remain in this repository's history. The pages are

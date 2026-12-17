@@ -97,7 +97,7 @@ repository is copied here wholesale.
   saying whose work each image shows and what kind of material it is; and a menu for narrow screens that needs no
   script. The films, captions, transcripts, the diagrams' content, the six PDFs and every page address and anchor are
   unchanged.
-- **[date of publication].** The Reading Desk demonstration of 4 December 2026 replaced by its refresh of 16 December 2026 (4 min 50 s),
+- **2026-12-17.** The Reading Desk demonstration of 4 December 2026 replaced by its refresh of 16 December 2026 (4 min 50 s),
   with the same narration, captions, length and scenes: every view of the application is a new capture of the
   development release 1.76.1-dev.1, the editorial layouts are replaced by the application's own pages, and the
   question's sources and request disclosure are shown. The earlier film's files remain in this repository's history.

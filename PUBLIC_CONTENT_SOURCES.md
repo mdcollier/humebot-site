@@ -195,7 +195,7 @@ When a source document changes, update the affected sections by hand and record 
   status line, and the five main pages are refined by subtraction, at the faculty lead's direction of 16 December 2026;
   its annotation scene and the matching image are recaptured, and a few sentences corrected, at the faculty lead's
   further direction of the same day.
-- [date of publication]: The Overview and Research pages streamlined at the faculty lead's direction of
+- 2026-12-17: The Overview and Research pages streamlined at the faculty lead's direction of
   17 December 2026: conceptual repetition and unnecessary prose removed. On the Overview, the panels of Hume's text
   and HumeBot's interpretation are removed with their caption; on the Research page, the research-and-design
   sections and "Where the research stands" are consolidated into HumeBot Research and Philosophical Education.

@@ -116,7 +116,7 @@ repository is copied here wholesale.
   the film's annotation scene and the matching image recaptured with Hume's text clear of the reader's Contents bar,
   and a few sentences corrected (the answer's status line, the privacy summary, the account of annotations and AI
   explanations, the testing of the answering system, educational effectiveness, "the course text").
-- **[date of publication].** The Overview and Research pages streamlined, at the faculty lead's direction of
+- **2026-12-17.** The Overview and Research pages streamlined, at the faculty lead's direction of
   17 December 2026, to remove conceptual repetition and unnecessary prose. The Overview keeps its opening question,
   the demonstration, the aim, the two questions, the governing principle and the four principles; the panels of
   Hume's text and HumeBot's interpretation are removed with their caption (they remain on the Reading Desk page and

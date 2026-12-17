@@ -300,11 +300,11 @@ mark { background: transparent; color: inherit; text-decoration: underline; text
 .statements p { margin: 0; max-width: 40rem; }
 .cites { font-family: var(--sans); font-size: 0.875rem; color: var(--ink-2); margin-top: 0.4rem !important; }
 .support { margin-top: 0.5rem; font-family: var(--sans); font-size: 0.875rem; }
-.support > summary { cursor: pointer; list-style: none; color: var(--ink); font-weight: 600; min-height: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; }
-.support > summary::-webkit-details-marker { display: none; }
-.support > summary::before { content: "+"; content: "+" / ""; display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--ink-3); font-weight: 500; line-height: 1; }
-.support[open] > summary::before { content: "\2212"; content: "\2212" / ""; }
-.support > summary:hover { text-decoration: underline; text-decoration-color: var(--verm); text-underline-offset: 0.3em; }
+.support > summary, .rest > summary { cursor: pointer; list-style: none; color: var(--ink); font-weight: 600; min-height: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; }
+.support > summary::-webkit-details-marker, .rest > summary::-webkit-details-marker { display: none; }
+.support > summary::before, .rest > summary::before { content: "+"; content: "+" / ""; display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--ink-3); font-weight: 500; line-height: 1; }
+.support[open] > summary::before, .rest[open] > summary::before { content: "\2212"; content: "\2212" / ""; }
+.support > summary:hover, .rest > summary:hover { text-decoration: underline; text-decoration-color: var(--verm); text-underline-offset: 0.3em; }
 .support .when-open, .support[open] .when-closed { display: none; }
 .support[open] .when-open { display: inline; }
 .support blockquote { margin: 0.6rem 0 0.4rem; padding-left: 0.9rem; border-left: 2px solid var(--ink-3); font-family: var(--serif); font-size: 1.0625rem; line-height: 1.5; }
@@ -326,9 +326,29 @@ mark { background: transparent; color: inherit; text-decoration: underline; text
 .discussion-view .contribution { font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem); line-height: 1.5; margin: 0; }
 .typeset figcaption { margin-top: 0.8rem; }
 .private { padding-block: var(--band); border-top: 1px solid var(--line); }
+/* The six stages of inquiry; an answer shown in part; a Notebook entry's versions. */
+.page-head .inquiry { padding: clamp(1.25rem, 3vw, 2rem); }
+.inquiry > h2 { margin: 0; }
+.inquiry ol.stages-row { margin-top: 0.9rem; }
+ol.stages-row.six { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem clamp(1.25rem, 2.5vw, 2rem); }
+ol.stages-row.six li { font-size: 1.0625rem; padding-top: 0.6rem; }
+ol.stages-row.six li::before { font-size: 1.5rem; margin-bottom: 0.3rem; }
+.inquiry .aim { margin: 1.25rem 0 0.9rem; font-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem); }
+.inquiry .small { margin: 0; }
+.rest { margin-top: 0.4rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
+.rest > summary { font-family: var(--sans); font-size: 0.875rem; }
+.rest > .statements { margin-top: 0.4rem; }
+.statements.from-3 { counter-reset: st 2; }
+.statements.from-3 > li:first-child { border-top: 1px solid var(--rule); padding-top: 0.9rem; }
+.statements.from-3 > li:first-child::before { top: 0.8rem; }
+.entry-fig { margin-top: 1.75rem; }
+.notebook-view .label { margin: 0 0 0.35rem; }
+.notebook-view .entry { margin: 0; font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem); line-height: 1.5; }
+.notebook-view .entry.earlier { color: var(--ink-2); }
+.notebook-view .entry + .label { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 
 /* 9. HumeBot ------------------------------------------------------------- */
-.hb .question, .page-question { font-size: clamp(2.125rem, 1.15rem + 2.9vw, 3.75rem); margin: 0.9rem 0 1.25rem; }
+.hb .question, .page-question { font-size: clamp(1.625rem, 1.2rem + 1.5vw, 2.5rem); line-height: 1.12; margin: 0.9rem 0 1.25rem; max-width: 46rem; }
 .page-head.single { grid-template-columns: minmax(0, 1fr); }
 .page-head.single > * { max-width: 62rem; }
 .standards { margin: 1.25rem 0 1.5rem; }
@@ -370,6 +390,13 @@ ol.stages-row li::before { content: counter(stage); content: counter(stage) / ""
 .report-links a { display: block; padding: 0.8rem 0; font-size: 1.125rem; text-decoration-color: var(--rule); }
 .report-links a:hover { text-decoration-color: var(--verm); }
 .hb-section h3.label { margin: 1.4rem 0 0.6rem; }
+/* Two blocks side by side, to use the width (not the findings' dl.paired). */
+.two-up { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.two-up > :first-child { padding-right: clamp(1.5rem, 3.5vw, 3.5rem); }
+.two-up > * + * { padding-left: clamp(1.5rem, 3.5vw, 3.5rem); border-left: 1px solid var(--rule); }
+.two-up > p, .two-up p:last-child { margin-bottom: 0; }
+.area-group { margin: 2.25rem 0 0.9rem; color: var(--verm); }
+.areas > .area-group:first-child { margin-top: 0.5rem; }
 
 /* 10. Research ------------------------------------------------------------ */
 dl.insights { margin: 0; }
@@ -478,6 +505,9 @@ footer.site strong { color: var(--on-field); font-weight: 600; }
   .idea dd .divided > .rule { width: 3.5rem; height: 2px; }
   .closing { padding: var(--band) var(--gutter); }
   ol.stages-row { grid-template-columns: minmax(0, 1fr); }
+  .two-up { grid-template-columns: minmax(0, 1fr); }
+  .two-up > :first-child { padding-right: 0; }
+  .two-up > * + * { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); margin-top: 1.5rem; padding-top: 1.5rem; }
   dl.terms { grid-template-columns: minmax(0, 1fr); }
   dl.terms dt { border-bottom: 0; padding-bottom: 0.1rem; }
   dl.terms dd { padding-top: 0.1rem; }

@@ -33,13 +33,13 @@ repository is copied here wholesale.
 
 | file | purpose |
 |---|---|
-| `index.html` | Overview: the opening question and the Reading Desk film, AI and philosophical inquiry, the two complementary programmes, the four principles with examples, the idea behind the design, status and contact |
-| `reading-desk.html` | Reading Desk: an illustrated account of the environment's principal features, with screenshots of the development application, privacy commitments and status |
-| `how-it-works.html` | HumeBot: the original research programme, what it investigates, the normative harness and its current diagram, principal findings, research status |
+| `index.html` | Overview: the opening question and the Reading Desk film, AI and philosophical inquiry with the idea behind the design, the two complementary programmes, the four principles with examples, status and contact |
+| `reading-desk.html` | Reading Desk: the six stages of inquiry, and an illustrated account of the environment's principal features, with views of the development application, privacy commitments and status |
+| `how-it-works.html` | HumeBot: the original research programme, what it investigates, the normative harness and its research diagram, principal findings, the Reading Desk's answering for six philosophers, research status |
 | `demo.html` | Demonstrations: the Modern Philosophy Reading Desk demonstration (December 2026) and the HumeBot Demonstration (November 2026) |
 | `reading-desk-demo-transcript.html`, `demo-transcript.html` | Descriptive transcripts of the two films |
 | `demo-details.html` | About the HumeBot Demonstration film, with the 8 November recording of the development build |
-| `reports.html` | Research: four central ideas, five strands of research, the six HumeBot Research Reports with dated notes, and where the research stands |
+| `reports.html` | Research: the six HumeBot Research Reports with dated notes, four central ideas, HumeBot's research and the Reading Desk's design, and where the research stands |
 | `report-notes.html` | Editorial notes on the six HumeBot Research Reports, with the November 2026 harness diagram |
 | `sources.html` | Scholarly texts and sources: editions, copies and page-image sources of the course's works |
 | `readiness.html` | Development and classroom readiness |
@@ -107,6 +107,11 @@ repository is copied here wholesale.
   and the status of AI answering, which awaits institutional approval and the course instructor's acceptance; the
   superseded-page notices point to the readiness page; two dated editorial notes added to the report notes. Unchanged:
   the HumeBot Demonstration film and its pages, the six Version 1.0 report PDFs, the diagrams' content, the visual
-  design, and every page address and anchor.
+  design, and every page address and anchor. Then, at the faculty lead's direction of 16 December 2026, a final
+  editorial refinement by subtraction: the film's closing card without its status line ("Live AI answering subject
+  to review and approval"), whose planned status the film's accompanying material states; the five main pages
+  shortened, with fewer and larger images on the Reading Desk page, the six stages of inquiry, HumeBot's answer shown
+  in part with the rest on request, one readable page of the Notebook's export in place of its twelve-page montage,
+  and the six reports nearer the top of the Research page. Every page address and section anchor is kept.
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.

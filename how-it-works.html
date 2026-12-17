@@ -49,7 +49,7 @@
         <h1>HumeBot</h1>
         <p class="question page-question">What does an AI-generated interpretation of a historical philosophical text owe to the text?</p>
         <div class="intro-text">
-      <p>HumeBot is the project's original research program: controlled computational and scholarly research into textually accountable philosophical answering, including investigations of open-weight models. It is governed separately from the <a href="reading-desk.html">Modern Philosophy Reading Desk</a>, which it informs. It investigates AI-generated interpretations of a historical philosophical text in a deliberately controlled setting: Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite>, in a controlled transcription of the 1777 edition.</p>
+      <p>HumeBot is the project's original research program: controlled computational and scholarly research into textually accountable philosophical answering, on Sections I–IX of Hume's <cite>Enquiry concerning Human Understanding</cite> in a controlled transcription of the 1777 edition. It includes investigations of open-weight models, and it informs the <a href="reading-desk.html">Modern Philosophy Reading Desk</a>, which is governed separately.</p>
       </div>
         <p class="resources"><span class="resources-label">Demonstration:</span> <a href="demo.html#humebot-film">HumeBot</a> · November 2026 · 6 minutes 29 seconds · a historical record of the research</p>
         <nav class="page-index-compact" aria-label="On this page">
@@ -95,14 +95,17 @@
         </div>
       </div>
       <div class="wrap after-split">
-        <p>The two can come apart. Software can establish that a quotation corresponds to a controlled transcription of the text at the place cited, but an exactly quoted passage can still be the wrong evidence for a claim, and an interpretation can quote accurately and still misread its author. For scholarship, textual accuracy is therefore necessary but not sufficient. For education, an exact quotation can lend an interpretation an authority it has not earned. HumeBot investigates what software can and cannot establish about an explanation; the Reading Desk shows students the evidence behind an explanation and leaves the judgment to them.</p>
+        <p>The two can come apart: an exactly quoted passage can still be the wrong evidence for a claim, and an interpretation can quote accurately and still misread its author. For scholarship, textual accuracy is therefore necessary but not sufficient. For education, an exact quotation can lend an interpretation an authority it has not earned.</p>
       </div>
     </section>
 
     <section id="harness" class="band" aria-labelledby="harness-h">
       <div class="wrap">
         <h2 id="harness-h">How HumeBot works</h2>
-        <p>HumeBot does not simply ask a language model about Hume. It places the model inside software that sets the terms on which it may use Hume's text: the software supplies the passages the model may draw on, constructs every displayed quotation from the controlled transcription, and checks each quotation and citation before an answer can be shown. We call this surrounding software a normative harness, because it enforces norms of scholarly practice instead of leaving them to the model. Within it, for Sections I–IX of the <cite>Enquiry</cite>, HumeBot's reported experiments work in three stages:</p>
+        <div class="two-up">
+          <p>HumeBot does not simply ask a language model about Hume. It places the model inside software that sets the terms on which it may use Hume's text: the software supplies the passages the model may draw on, constructs every displayed quotation from the controlled transcription, and checks each quotation and citation before an answer can be shown.</p>
+          <p>We call this surrounding software a normative harness, because it enforces norms of scholarly practice instead of leaving them to the model. In the experiments reported in November 2026, on Sections I–IX of the <cite>Enquiry</cite>, the model worked within it in three stages:</p>
+        </div>
         <ol class="stages-row">
         <li><strong>Analyze</strong> the philosophical question.</li>
         <li><strong>Select</strong> passages intended to support the explanation.</li>
@@ -268,12 +271,12 @@
           <text x="320.0" y="1031" class="hbd-t-small hbd-muted" text-anchor="middle" >Hume's text beside the explanation</text>
           </svg>
         </div>
-        <figcaption id="harness-cap">An explanatory representation of the research architecture of HumeBot's reported experiments, for <cite>Enquiry</cite> I–IX. Verification concerns the quotations and citations, not the soundness of the interpretation. The controlled corpus is a transcription of the 1777 pages, checked by AI and not yet verified by a person (<a href="sources.html">Scholarly texts and sources</a>). The diagram published in November 2026 is preserved in the <a href="report-notes.html#harness-diagram">editorial notes</a>.</figcaption>
+        <figcaption id="harness-cap">HumeBot's research architecture, as used in the experiments reported in November 2026, for <cite>Enquiry</cite> I–IX; the Reading Desk's answering is built differently (<a href="#beyond-hume">below</a>). Verification concerns the quotations and citations, not the soundness of the interpretation. The controlled corpus is a transcription of the 1777 pages, checked by AI and not yet verified by a person (<a href="sources.html">Scholarly texts and sources</a>). The diagram published in November 2026 is preserved in the <a href="report-notes.html#harness-diagram">editorial notes</a>.</figcaption>
       </figure>
         <div class="two-col">
         <div>
           <h3>Implemented textual verification</h3>
-          <p>The normative harness is software surrounding the language model that enforces specified requirements for textual evidence, quotations, citations and the presentation of interpretations. Quotations are constructed from a controlled text rather than generated from model memory. The system checks the required textual correspondence and citation locations, and answers that fail verification are withheld, within the documented scope of the investigated research system.</p>
+          <p>Quotations are constructed from the controlled text, not generated from the model's memory. Every quotation and citation is checked against that text at the place cited, and an answer that fails the check is withheld.</p>
         </div>
         <div>
           <h3>What verification does not establish</h3>
@@ -303,7 +306,6 @@
             </dl>
           </div>
         </div>
-        <p>These findings illustrate why textual accountability and interpretive reliability require distinct forms of evaluation. Accurate quotation and citation do not establish that an interpretation adequately represents a philosopher's arguments.</p>
         <div class="limits">
           <h3 class="label">Limitations of the investigations</h3>
           <p>The interpretive findings concern particular models, questions and relatively small samples, evaluated predominantly by AI reviewers. They do not establish that textual grounding cannot improve interpretive reliability.</p>
@@ -312,21 +314,20 @@
       </div>
     </section>
 
-    <section id="beyond-hume" class="band" aria-labelledby="beyond-hume-h">
-      <div class="wrap">
-        <h2 id="beyond-hume-h">From Hume to other philosophers</h2>
-        <p>Extending HumeBot's approach to the course's other philosophers is a central part of the work ahead. Each philosopher raises new questions: different editions and textual traditions; different forms of writing, from treatises and essays to dialogues in which the author's own view must be distinguished from the speakers'; and different ways of qualifying a claim.</p>
-        <p>The work stands at different stages. HobbesBot, LockeBot, BerkeleyBot, HutchesonBot and MillBot appear in the Reading Desk as philosopher profiles. The Reading Desk does not depend on a separately trained or qualified system for each philosopher: one shared answering infrastructure, independent of any particular AI model, is designed to serve all six. Whether HumeBot's approach carries over is a question under investigation; the findings on this page concern Hume's <cite>Enquiry</cite> and the models tested.</p>
+    <div class="band">
+      <div class="wrap two-up">
+        <section id="beyond-hume" aria-labelledby="beyond-hume-h">
+          <h2 id="beyond-hume-h">From Hume to other philosophers</h2>
+          <p>The Reading Desk now has answering infrastructure for all six of the course's philosophers. HobbesBot, LockeBot, BerkeleyBot, HutchesonBot, HumeBot and MillBot share one design, independent of any particular AI model and configured for each philosopher's texts and editions. It is not HumeBot's three-stage research architecture: the model is given the readings the student has confirmed and writes an explanation whose statements cite them, and the software checks every quotation and citation against the course text before anything is shown, withholding an answer that fails. It has been tested only with synthetic services, and no philosopher's answering is yet active.</p>
+          <p>Each philosopher raises its own textual questions: different editions and textual traditions; different forms of writing, from treatises and essays to dialogues in which the author's own view must be distinguished from the speakers'; and different ways of qualifying a claim. HumeBot's reported findings concern Hume's <cite>Enquiry</cite> and the models tested; whether they hold for the other philosophers has not been established.</p>
+        </section>
+        <section id="status" aria-labelledby="status-h">
+          <h2 id="status-h">Computational research</h2>
+          <p>HumeBot's computational research rests on a controlled textual infrastructure: a transcription of <cite>Enquiry</cite> I–IX and its citation system (<a href="reports.html#corpus">HumeBot Research Report 3</a>). On that basis, controlled experiments ran open-weight models on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service, compared them with a proprietary frontier model, and investigated cost and efficiency (Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>; <a href="open-weight-research.html">open-weight model research</a>).</p>
+          <p>Philosopher-specific adaptation by post-training is a proposed line of research: Report 4 examined it as a possibility, but no model was trained and no improvement from post-training was established. It is a question for HumeBot's research, not a requirement for classroom answering in the Reading Desk. Research on the engineering of philosophical answering continues with an engineering colleague; its results have not been reported.</p>
+        </section>
       </div>
-    </section>
-
-    <section id="status" class="band" aria-labelledby="status-h">
-      <div class="wrap">
-        <h2 id="status-h">Computational research</h2>
-        <p>HumeBot's computational research rests on a controlled textual infrastructure: a transcription of <cite>Enquiry</cite> I–IX and its citation system (<a href="reports.html#corpus">HumeBot Research Report 3</a>). On that basis, controlled experiments ran open-weight models on the Minnesota Supercomputing Institute's GPUs and through a hosted research inference service, compared them with a proprietary frontier model, and investigated cost and efficiency (Reports <a href="reports.html#models">4</a> and <a href="reports.html#evaluation">5</a>; <a href="open-weight-research.html">open-weight model research</a>).</p>
-        <p>Philosopher-specific adaptation by post-training is a proposed line of research. In the investigations reported in Report 4, post-training was examined as a possibility, but no model was trained and no improvement in philosophical reliability from post-training was established. Research on the engineering of philosophical answering is ongoing, in collaboration with an engineering colleague; its results have not been reported. No system has been qualified in HumeBot's research, and no answering has yet been accepted for classroom use in the Reading Desk.</p>
-      </div>
-    </section>
+    </div>
 
     <section id="publications" class="band" aria-labelledby="publications-h">
       <div class="wrap">

@@ -49,14 +49,12 @@
         <h1>The Reading Desk</h1>
         <p class="subtitle">An environment for philosophical reading and independent inquiry</p>
         <p class="intro">The Modern Philosophy Reading Desk is designed around what students of philosophy actually do: read closely, reconstruct arguments, ask questions, weigh interpretations and form judgments of their own. It begins with the primary texts and not with a chatbot.</p>
-        <p>This page follows those activities through the environment, using the inquiry shown in the demonstration: one student preparing for a class on Hume.</p>
         <p class="resources" id="demonstration"><span class="resources-label" id="demonstration-h">Demonstration:</span> <a href="demo.html#reading-desk-film">The Modern Philosophy Reading Desk</a> · December 2026 · 4 minutes 50 seconds</p>
         <nav class="page-index-compact" aria-label="On this page">
         <details>
           <summary>On this page</summary>
           <ul>
             <li><a href="#collection">Reading the philosophers' own texts</a></li>
-            <li><a href="#teaching">Learning from the instructor</a></li>
             <li><a href="#read">Annotating and asking questions</a></li>
             <li><a href="#explanations">Consulting HumeBot</a></li>
             <li><a href="#evidence">Examining the evidence</a></li>
@@ -70,7 +68,6 @@
         <p class="page-index-label">On this page</p>
         <ul>
           <li><a href="#collection">Reading the texts</a></li>
-          <li><a href="#teaching">Learning from the instructor</a></li>
           <li><a href="#read">Annotating and asking</a></li>
           <li><a href="#explanations">Consulting HumeBot</a></li>
           <li><a href="#evidence">Examining the evidence</a></li>
@@ -79,16 +76,24 @@
           <li><a href="#aims">Private by default</a></li>
         </ul>
       </nav>
-        <p class="small shots-note">The images and typeset views on this page come from the development version of the Reading Desk, with a demonstration course and synthetic student work. Each is labelled with whose work it shows and what kind of material it is.</p>
+        <p class="small shots-note">The examples below follow the demonstration, in which one student prepares for a class on Hume. They come from the development version of the Reading Desk, with a demonstration course and synthetic student work.</p>
       </div>
-      <figure class="fig">
-        <p class="fig-label"><span class="what">Application view</span></p>
-        <a href="assets/screenshots/reading-desk/rd-philosophers.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-philosophers.jpg" width="1500" height="1715" alt="The Reading Desk's Philosophers page: portraits of Thomas Hobbes, John Locke, George Berkeley, Francis Hutcheson, David Hume and John Stuart Mill, each with dates and, beneath, the name under which AI explanations of that philosopher's texts are planned."></a>
-        <figcaption>The course's six philosophers as the Reading Desk introduces them, each with the name under which AI explanations of that philosopher's texts are planned. All six would use one shared answering infrastructure, and none yet answers students' questions. <a class="fullsize" href="assets/screenshots/reading-desk/rd-philosophers.jpg">Full-size image</a></figcaption>
-      </figure>
+      <section class="inquiry bone" id="inquiry" aria-labelledby="inquiry-h">
+        <h2 class="label" id="inquiry-h">Six stages of inquiry</h2>
+        <ol class="stages-row six">
+          <li>Formulate a philosophical question.</li>
+          <li>Confirm the textual sources.</li>
+          <li>Consult a philosophical explanation.</li>
+          <li>Examine the evidence.</li>
+          <li>Critique the interpretation.</li>
+          <li>Develop an independent understanding.</li>
+        </ol>
+        <p class="aim">The student is given an interpretation to examine, rather than simply an answer to accept.</p>
+        <p class="small">The stages describe an inquiry, not a required sequence. Students decide when to consult AI, what to keep and what to share.</p>
+      </section>
     </div>
 
-    <section id="collection" class="activity" aria-labelledby="collection-h">
+    <section id="collection" class="activity wide" aria-labelledby="collection-h">
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
@@ -96,48 +101,28 @@
             <h2 id="collection-h">Reading the philosophers' own texts</h2>
           </div>
           <div class="activity-body">
-          <p>Each reading opens in a reader that presents the philosopher's text paragraph by paragraph, with the page references of the historical edition from which it was transcribed. The course's readings, by Hobbes, Locke, Berkeley, Hutcheson, Hume and Mill, are arranged by the instructor in parts and modules, and every text records its edition and sources.</p>
-          <p>Interpretation begins from what the philosopher wrote. Everything else in the Reading Desk, from a student's note to an AI explanation, points back to an identified passage of an identified text. <a href="sources.html">Scholarly texts and sources</a></p>
+          <p>Each reading opens in a reader that presents the philosopher's text paragraph by paragraph, with the page references of the historical edition from which it was transcribed. Interpretation begins from what the philosopher wrote: everything else in the Reading Desk, from a student's note to an AI explanation, points back to an identified passage of an identified text. <a href="sources.html">Scholarly texts and sources</a></p>
+          <p id="teaching">The instructor arranges the readings in parts and modules and adds teaching materials beside them: lecture notes, interpretations and reconstructions of arguments. Identified as the instructor's own, distinct from the philosopher's text and from any AI explanation, these materials can themselves become objects of philosophical engagement: students annotate them as they annotate any passage.</p>
         </div>
         </div>
         <figure class="fig">
           <p class="fig-label"><span class="who">Philosopher's text</span><span class="what">Application view</span></p>
           <a href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg" width="1400" height="624" loading="lazy" alt="The reader at Hume's Enquiry, Section II, Of the Origin of Ideas, at its first paragraph, with &ldquo;EHU 2.1, 1777 edition, p. 17&rdquo; in the margin."></a>
-          <figcaption>Hume's <cite>Enquiry</cite>, Section II, in the reader, with the paragraph number and the page of the 1777 edition in the margin. <a class="fullsize" href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg">Full-size image</a></figcaption>
+          <figcaption>Hume's <cite>Enquiry</cite>, Section II, with the paragraph number and the page of the 1777 edition in the margin. <a class="fullsize" href="assets/screenshots/reading-desk/rd-reader-ehu-2-1.jpg">Full-size image</a></figcaption>
         </figure>
       </div>
     </section>
 
-    <section id="teaching" class="activity" aria-labelledby="teaching-h">
+    <section id="read" class="activity wide" aria-labelledby="read-h">
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
             <span class="n" aria-hidden="true">2</span>
-            <h2 id="teaching-h">Learning from the instructor</h2>
-          </div>
-          <div class="activity-body">
-          <p>Instructors add their own teaching materials beside the readings: lecture notes, interpretations and reconstructions of arguments. In the demonstration, the instructor's lecture notes introduce Hume's copy principle, quoting the <cite>Enquiry</cite> from the course text.</p>
-          <p>These materials are identified as the instructor's own, distinct from the philosopher's text and from any AI explanation, and they can themselves become objects of philosophical engagement: students can attach notes and responses to them, as to any passage they read.</p>
-        </div>
-        </div>
-        <figure class="fig">
-          <p class="fig-label"><span class="who">Instructor's materials</span><span class="what">Application view</span></p>
-          <a href="assets/screenshots/reading-desk/rd-lecture-notes.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-lecture-notes.jpg" width="1160" height="645" loading="lazy" alt="The instructor's lecture notes under the heading The copy principle, with a quotation from Hume's Enquiry marked Primary text, verified against the text, and a Note link under each paragraph."></a>
-          <figcaption>The instructor's lecture notes as a student sees them, with a Note link under each paragraph and the quotation from Hume marked as verified against the text. The notes are adapted from the faculty's own teaching materials. <a class="fullsize" href="assets/screenshots/reading-desk/rd-lecture-notes.jpg">Full-size image</a></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="read" class="activity" aria-labelledby="read-h">
-      <div class="wrap">
-        <div class="activity-text">
-          <div class="activity-head">
-            <span class="n" aria-hidden="true">3</span>
             <p class="serves">Student agency</p>
             <h2 id="read-h">Annotating and asking questions</h2>
           </div>
           <div class="activity-body">
-          <p>Students select words in a passage and write private notes and questions beside them; each note stays with its passage and can be found there again. The Reading Desk encourages students to form their own questions before they consult AI explanations, but it does not impose that sequence.</p>
+          <p>Students select words in a passage and write private notes and questions beside them; each note stays with its passage. The Reading Desk encourages students to form their own questions before they consult AI explanations, but it does not impose that sequence.</p>
           <p>In the demonstration, the student reaches Hume's missing shade of blue, the one shade a person has never seen but can, Hume thinks, imagine, and she asks whether it is a counterexample to Hume's own principle.</p>
         </div>
         </div>
@@ -153,17 +138,17 @@
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
-            <span class="n" aria-hidden="true">4</span>
+            <span class="n" aria-hidden="true">3</span>
             <p class="serves">Transparency and accountability</p>
             <h2 id="explanations-h">Consulting HumeBot</h2>
           </div>
           <div class="activity-body">
-          <p>The Reading Desk is designed to offer AI explanations grounded in each philosopher's own writings, under names such as HumeBot. All of them use one answering infrastructure, independent of any particular AI model: before a question is sent, the student sees the readings an answer would draw on and what will be sent with the question (never the student's notes or Notebook); every quotation and citation in an answer is checked against the course text, and an answer that fails the check is withheld; and a record of each answer's evidence is kept. It has been tested only in a demonstration environment. Classroom answering awaits an institutionally approved model and service and the course instructor's acceptance, reading by reading; no reading has yet been accepted.</p>
-          <p>A HumeBot explanation is a substantive interpretation, set out statement by statement, with citations to the passages of Hume on which each statement rests. The explanation shown here is a recorded research answer to a question about the missing shade: HumeBot explains that Hume acknowledges the exception but retains his general principle.</p>
+          <p>The Reading Desk is designed to offer AI explanations grounded in each philosopher's own writings, under names such as HumeBot, through one answering infrastructure that does not depend on a particular AI model. Before a question is sent, the student confirms the readings an answer would draw on and sees what will be sent with it, never the student's notes or Notebook. Live answering in the course is planned and not yet active.</p>
+          <p>A HumeBot explanation is a substantive interpretation, set out statement by statement, with citations to the passages of Hume on which each statement rests. The one shown here is a recorded research answer to a question about the missing shade: HumeBot explains that Hume acknowledges the exception but retains his general principle.</p>
         </div>
         </div>
         <figure class="fig typeset">
-          <p class="fig-label"><span class="who">HumeBot's interpretation</span><span class="what">Recorded HumeBot explanation, typeset</span></p>
+          <p class="fig-label"><span class="who">HumeBot's interpretation</span><span class="what">Recorded research answer, typeset</span></p>
           <div class="panel answer">
             <div class="answer-head">
               <p class="label app-line"><span class="app-name">HumeBot</span> · Recorded answer: a research example, not approved for classroom use</p>
@@ -195,6 +180,10 @@
                     </blockquote>
                   </details>
                 </li>
+              </ol>
+              <details class="rest">
+                <summary>The rest of HumeBot's answer: statements 3 to 8</summary>
+                <ol class="statements from-3" start="3">
                 <li>
                   <p>Hume presents the principle as holding universally. He invites anyone who doubts that it holds without exception to refute it by producing an idea not derived from that source, and he treats actual feeling and sensation as the only way an idea can reach the mind.</p>
                   <p class="cites">Cites EHU 2.6, EHU 2.7</p>
@@ -266,10 +255,11 @@
                     </div>
                   </details>
                 </li>
-              </ol>
+                </ol>
+              </details>
             </div>
           </div>
-          <figcaption>HumeBot's recorded answer: the question it was asked and the complete explanation, with its citations and the words of Hume each statement cites. In the application the textual support stands beside the explanation; this page shows the recorded answer as text and does not run HumeBot. The note in statement 8's evidence is editorial and not part of the recorded answer. <a class="fullsize" href="assets/screenshots/reading-desk/rd-humebot-answer.png">The answer as the application displays it in the demonstration</a></figcaption>
+          <figcaption>The first two of the answer's eight statements; the rest, and the words of Hume each statement cites, open above. Typeset from the application's view; this page does not run HumeBot. The note under statement 8 is editorial, not part of the recorded answer. <a class="fullsize" href="assets/screenshots/reading-desk/rd-humebot-answer.png">The answer in the application</a></figcaption>
         </figure>
       </div>
     </section>
@@ -278,33 +268,19 @@
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
-            <span class="n" aria-hidden="true">5</span>
+            <span class="n" aria-hidden="true">4</span>
             <p class="serves">Transparency and accountability · Contestability</p>
             <h2 id="evidence-h">Examining the evidence</h2>
           </div>
           <div class="activity-body">
-          <p>AI systems can invent quotations or attach real ones to the wrong place. Before an explanation is shown, the Reading Desk checks each quotation against the course text, its controlled transcription of the historical edition, and readers can open any cited passage in its paragraph and section.</p>
+          <p>AI systems can invent quotations or attach real ones to the wrong place. Before an explanation is shown, the Reading Desk checks every quotation and citation against the course text, its controlled transcription of the historical edition, and an explanation that fails the check is withheld. Readers can open any cited passage in its paragraph and section.</p>
           <p>The check establishes that the quoted words are in the course text at the place cited. It does not establish that they support the interpretation; that judgment belongs to the reader. Students can annotate an explanation and the passages it cites, just as they annotate the reading. In the demonstration, she asks what reason Hume actually gives for keeping his principle.</p>
         </div>
         </div>
-        <figure class="fig typeset">
-          <p class="fig-label"><span class="who">HumeBot's interpretation and Hume's text</span><span class="what">The application's view, typeset</span></p>
-          <div class="panel evidence-view">
-            <div class="part">
-              <p class="label">HumeBot's answer · Statement 1 <span class="badge">AI-generated interpretation</span></p>
-              <p class="judged-statement">Not in his own estimation: he grants that the case shows simple ideas are not always derived from their corresponding impressions, but he judges the instance so singular that it is scarcely worth observing and does not, by itself, warrant altering his general maxim. <span class="cite-chip">EHU 2.8</span></p>
-            </div>
-            <div class="part">
-              <p class="label">Textual support for statement 1 <span class="badge">Hume's words</span></p>
-              <p class="locator">EHU 2.8 · 1777 edition, p. 22</p>
-              <blockquote class="hume">
-                <p>And this may serve as a proof, that the simple ideas are not always, in every instance, derived from the correspondent impressions;</p>
-                <p>though this instance is <mark>so singular</mark>, that it is scarcely worth our observing, and does not merit, that for it alone we should alter our <mark>general maxim</mark>.</p>
-              </blockquote>
-            </div>
-            <div class="notice-box"><p>The cited words have been checked against the course text. You must decide whether they support this interpretation.</p></div>
-          </div>
-          <figcaption>Statement 1 of the explanation with the words of Hume it cites, and the application's notice that the cited words have been checked against the course text but that the reader must decide whether they support the interpretation. <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">The view as shown in the demonstration</a></figcaption>
+        <figure class="fig">
+          <p class="fig-label"><span class="who">HumeBot's interpretation and Hume's text</span><span class="what">Application view</span></p>
+          <a href="assets/screenshots/reading-desk/rd-statement-evidence.png" tabindex="-1"><picture><source media="(max-width: 40rem)" srcset="assets/screenshots/reading-desk/rd-statement-evidence-panel.png" width="760" height="570"><img src="assets/screenshots/reading-desk/rd-statement-evidence.png" width="1536" height="758" loading="lazy" alt="HumeBot's answer in the application, sentence by sentence. Statement 1: Not in his own estimation: he grants that the case shows simple ideas are not always derived from their corresponding impressions, but he judges the instance so singular that it is scarcely worth observing and does not, by itself, warrant altering his general maxim. Beside it, the textual support for statement 1: EHU 2.8, Section II, 1777 edition, pages 21 to 22; the notice, The cited words have been checked against the course text. You must decide whether they support this interpretation; and the two cited excerpts of Hume's words, with links to show them in the paragraph and to write a private note on the citation."></picture></a>
+          <figcaption>Statement 1 beside the words of Hume it cites, with the application's notice that the reader must decide whether they support the interpretation. <a class="fullsize" href="assets/screenshots/reading-desk/rd-statement-evidence.png">Full-size image</a></figcaption>
         </figure>
       </div>
     </section>
@@ -313,12 +289,12 @@
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
-            <span class="n" aria-hidden="true">6</span>
+            <span class="n" aria-hidden="true">5</span>
             <p class="serves">Contestability</p>
             <h2 id="discuss-h">Discussing interpretations</h2>
           </div>
           <div class="activity-body">
-          <p>Discussion in the Reading Desk is attached to particular passages of the philosophical text, so that each contribution can be read against the words it concerns. Students decide what to share: a private question becomes a contribution to the course only when its author chooses.</p>
+          <p>Discussion in the Reading Desk is attached to particular passages of the text, so that each contribution can be read against the words it concerns. A private question becomes a contribution to the course only when its author chooses to share it.</p>
           <p>In the demonstration, she shares her question about the missing shade, and a classmate replies with an alternative: perhaps the person could imagine the missing shade by blending the shades on either side of it.</p>
         </div>
         </div>
@@ -334,7 +310,7 @@
               <p class="contribution">Couldn't the person imagine the missing shade by blending the shades on either side of it?</p>
             </div>
           </div>
-          <figcaption>The class discussion of EHU 2.8: her shared question and a classmate's reply. In the application the discussion appears with the passage. <a class="fullsize" href="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg">The discussion in the application</a></figcaption>
+          <figcaption>Her shared question and a classmate's reply, on EHU 2.8. <a class="fullsize" href="assets/screenshots/reading-desk/rd-discussion-ehu-2-8.jpg">The discussion in the application</a></figcaption>
         </figure>
       </div>
     </section>
@@ -343,24 +319,29 @@
       <div class="wrap">
         <div class="activity-text">
           <div class="activity-head">
-            <span class="n" aria-hidden="true">7</span>
+            <span class="n" aria-hidden="true">6</span>
             <p class="serves">Intellectual ownership</p>
             <h2 id="notebook-h">Keeping a Philosophy Notebook</h2>
           </div>
           <div class="activity-body">
-          <p>The Philosophy Notebook holds the notes, questions, passages and reflections a student chooses to keep; nothing enters it automatically. Entries are kept by the course's parts, each with its source: a passage of a primary text, the student's own note, or an AI-generated statement identified as such. Entries can be revised, and their earlier versions remain, so the notebook records how a student's thinking develops.</p>
-          <p>Students can revisit their earlier thinking, connect ideas across philosophers and draw upon their accumulated work as a basis for their own independent philosophical writing. The notebook can be exported as a Word document. The Reading Desk does not outline, organize or draft assessed papers, and it does not synthesize a student's work for them.</p>
+          <p>The Philosophy Notebook holds the notes, questions, passages and reflections a student chooses to keep, each with its source; nothing enters it automatically. Entries can be revised, and their earlier versions remain, so the notebook records how a student's thinking develops.</p>
+          <p>Students can draw on this accumulated work in their own philosophical writing, and the notebook can be exported as a Word document. The Reading Desk does not outline, organize or draft assessed papers, and it does not synthesize a student's work for them.</p>
         </div>
+          <figure class="fig typeset entry-fig">
+            <p class="fig-label"><span class="who">Student's own work</span><span class="what">A Notebook entry, typeset</span></p>
+            <div class="panel notebook-view">
+              <p class="label">Earlier version</p>
+              <p class="entry earlier">The missing shade of blue seems to contradict Hume's copy principle.</p>
+              <p class="label">Revised</p>
+              <p class="entry">Perhaps the imagination can blend familiar shades to form the missing one. The idea would still depend on experience, even though it wouldn't be copied directly from an impression.</p>
+            </div>
+            <figcaption>Her reflection on the missing shade, before and after revision. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-entry.jpg">The entry in the application</a></figcaption>
+          </figure>
         </div>
         <figure class="fig">
-          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Application view</span></p>
-          <a href="assets/screenshots/reading-desk/rd-notebook-entry.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-entry.jpg" width="1536" height="840" loading="lazy" alt="A Philosophy Notebook entry in Part I: Perhaps the imagination can blend familiar shades to form the missing one. The idea would still depend on experience, even though it wouldn't be copied directly from an impression. Beneath it, its source, her note on EHU 2.8, and its earlier version: The missing shade of blue seems to contradict Hume's copy principle."></a>
-          <figcaption>One entry: her reflection on the missing shade, revised, with its source and its earlier version. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-entry.jpg">Full-size image</a></figcaption>
-        </figure>
-        <figure class="fig fig-wide">
-          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Synthetic Notebook export</span></p>
-          <a href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-export-pages.jpg" width="1719" height="747" loading="lazy" alt="Twelve pages of the Philosophy Notebook exported to Word, side by side in two rows: dense pages of reflections, each followed by its source, under the headings Part I, Epistemology and Metaphysics; Part II, Value Theory; and Part III, Political Theory."></a>
-          <figcaption>The whole notebook exported to Word: twelve pages, 44 entries across the course's three parts and all six philosophers, composed for the demonstration and shown as macOS Quick Look displays the document. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-export-pages-large.jpg">Larger image</a></figcaption>
+          <p class="fig-label"><span class="who">Student's own work</span><span class="what">Synthetic Notebook, exported to Word</span></p>
+          <a href="assets/screenshots/reading-desk/rd-notebook-export-page-1.jpg" tabindex="-1"><img src="assets/screenshots/reading-desk/rd-notebook-export-page-1.jpg" width="1360" height="1760" loading="lazy" alt="The first page of the exported Philosophy Notebook: the title, Philosophy Notebook, Demonstration Student, Modern Philosophy, exported 16 December 2026; then Part I, Epistemology and Metaphysics, with her revised reflection on the missing shade and, as its source, her private note on EHU 2.8 with her question; then two reflections on Locke's Essay, each followed by its source."></a>
+          <figcaption>The first of the exported document's twelve pages, as macOS Quick Look displays it; the entries were composed for the demonstration. <a class="fullsize" href="assets/screenshots/reading-desk/rd-notebook-export-page-1.jpg">Full-size image</a></figcaption>
         </figure>
       </div>
     </section>
@@ -375,7 +356,7 @@
     <div class="closing bone">
       <section id="status" aria-labelledby="status-h">
         <h2 id="status-h">What is built, and what is not yet established</h2>
-        <p>The reading, annotation, discussion, notebook and teaching environment, and its infrastructure for AI answering, have been implemented and tested as software using a demonstration course, and we plan to introduce it in Spring 2027. AI answering in the classroom awaits an institutionally approved model and service and the course instructor's acceptance, reading by reading, and the environment's educational effectiveness has not yet been studied.</p>
+        <p>The reading, annotation, discussion, notebook and teaching environment, with its infrastructure for AI answering, has been implemented and tested as software with a demonstration course, and we plan to introduce it in Spring 2027. Live AI answering is not yet active, and whether the environment helps students learn remains an open question.</p>
       </section>
       <section id="further" aria-labelledby="further-h">
         <h2 id="further-h">Further information</h2>

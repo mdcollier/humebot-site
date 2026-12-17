@@ -112,6 +112,9 @@ repository is copied here wholesale.
   to review and approval"), whose planned status the film's accompanying material states; the five main pages
   shortened, with fewer and larger images on the Reading Desk page, the six stages of inquiry, HumeBot's answer shown
   in part with the rest on request, one readable page of the Notebook's export in place of its twelve-page montage,
-  and the six reports nearer the top of the Research page. Every page address and section anchor is kept.
+  and the six reports nearer the top of the Research page. Every page address and section anchor is kept. Finally,
+  the film's annotation scene and the matching image recaptured with Hume's text clear of the reader's Contents bar,
+  and a few sentences corrected (the answer's status line, the privacy summary, the account of annotations and AI
+  explanations, the testing of the answering system, educational effectiveness, "the course text").
 
 Earlier versions, including the withdrawn brief, remain in this repository's history.
